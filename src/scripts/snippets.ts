@@ -311,6 +311,45 @@ function showmeTabs() {
   );
 }
 
+/** Features page nav: #buttona…#buttonz highlight (.glowbutton) the section #a…#z in view
+ *  and scroll to it when clicked. */
+function sectionNavSpy() {
+  if (!document.getElementById('buttona') || !document.getElementById('a')) return;
+  const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
+  const sections = letters.map((l) => document.getElementById(l)).filter(Boolean) as HTMLElement[];
+  const buttons = $$('[id^="button"]');
+  const highlight = (id: string) => {
+    buttons.forEach((b) => b.classList.remove('glowbutton'));
+    document.getElementById(`button${id}`)?.classList.add('glowbutton');
+  };
+  highlight('a');
+  const io = new IntersectionObserver(
+    (entries) => {
+      const hit = entries.find((e) => e.isIntersecting && e.intersectionRatio >= 0.22);
+      if (hit) highlight(hit.target.id);
+    },
+    { threshold: 0.22 },
+  );
+  sections.forEach((s) => io.observe(s));
+  buttons.forEach((b) =>
+    b.addEventListener('click', () => {
+      buttons.forEach((x) => x.classList.remove('glowbutton'));
+      b.classList.add('glowbutton');
+      const target = document.getElementById(b.id.replace('button', ''));
+      if (!target) return;
+      const from = window.scrollY;
+      const to = target.getBoundingClientRect().top + from;
+      const start = performance.now();
+      const step = (now: number) => {
+        const t = Math.min(1, (now - start) / 500);
+        window.scrollTo(0, from + (to - from) * (0.5 - Math.cos(t * Math.PI) / 2));
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }),
+  );
+}
+
 /** Sections/columns/containers with a `link` attribute are clickable (optional `newtab`). */
 function linkedSections() {
   document.addEventListener('click', (e) => {
@@ -361,4 +400,5 @@ export function initSnippets() {
   showmeTabs();
   linkedSections();
   accordionImageMaps();
+  sectionNavSpy();
 }

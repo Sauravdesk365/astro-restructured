@@ -1,0 +1,1041 @@
+{
+ "home": {
+  "checkedAt": "2026-12-21T19:51:35.013Z",
+  "widths": {
+   "320": {
+    "mismatch": 0.003,
+    "liveHeight": 20511,
+    "localHeight": 20511
+   },
+   "375": {
+    "mismatch": 0.004,
+    "liveHeight": 19575,
+    "localHeight": 19575
+   },
+   "390": {
+    "mismatch": 0.004,
+    "liveHeight": 19238,
+    "localHeight": 19238
+   },
+   "430": {
+    "mismatch": 0.005,
+    "liveHeight": 18860,
+    "localHeight": 18860
+   },
+   "768": {
+    "mismatch": 0.164,
+    "liveHeight": 15544,
+    "localHeight": 15544
+   },
+   "1024": {
+    "mismatch": 0.246,
+    "liveHeight": 14481,
+    "localHeight": 14481
+   },
+   "1280": {
+    "mismatch": 0.303,
+    "liveHeight": 12118,
+    "localHeight": 12118
+   },
+   "1440": {
+    "mismatch": 0.269,
+    "liveHeight": 12118,
+    "localHeight": 12118
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 12118,
+    "localHeight": 12118
+   }
+  },
+  "errors": {
+   "live": [
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "round-robin-ticket-assignment": {
+  "checkedAt": "2026-12-21T19:51:09.409Z",
+  "widths": {
+   "320": {
+    "mismatch": 0.132,
+    "liveHeight": 8245,
+    "localHeight": 8244
+   },
+   "375": {
+    "mismatch": 0.237,
+    "liveHeight": 7897,
+    "localHeight": 7897
+   },
+   "390": {
+    "mismatch": 0.03,
+    "liveHeight": 7842,
+    "localHeight": 7842
+   },
+   "430": {
+    "mismatch": 0.318,
+    "liveHeight": 7605,
+    "localHeight": 7605
+   },
+   "768": {
+    "mismatch": 0.027,
+    "liveHeight": 5319,
+    "localHeight": 5319
+   },
+   "1024": {
+    "mismatch": 0.221,
+    "liveHeight": 4876,
+    "localHeight": 4876
+   },
+   "1280": {
+    "mismatch": 0.155,
+    "liveHeight": 4360,
+    "localHeight": 4360
+   },
+   "1440": {
+    "mismatch": 0.138,
+    "liveHeight": 4360,
+    "localHeight": 4360
+   },
+   "1920": {
+    "mismatch": 0.223,
+    "liveHeight": 4360,
+    "localHeight": 4359
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "about": {
+  "checkedAt": "2026-12-21T19:02:35.812Z",
+  "widths": {
+   "1440": {
+    "mismatch": 0.203,
+    "liveHeight": 6638,
+    "localHeight": 6638
+   }
+  },
+  "errors": {
+   "live": [
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "jQuery is not defined",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "pricing": {
+  "checkedAt": "2026-12-21T19:52:37.252Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 33473,
+    "localHeight": 33473
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 31914,
+    "localHeight": 31914
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 31534,
+    "localHeight": 31534
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 30684,
+    "localHeight": 30684
+   },
+   "768": {
+    "mismatch": 0.435,
+    "liveHeight": 21967,
+    "localHeight": 21991
+   },
+   "1024": {
+    "mismatch": 0.464,
+    "liveHeight": 19358,
+    "localHeight": 19368
+   },
+   "1280": {
+    "mismatch": 0.005,
+    "liveHeight": 18583,
+    "localHeight": 18583
+   },
+   "1440": {
+    "mismatch": 0.005,
+    "liveHeight": 18583,
+    "localHeight": 18583
+   },
+   "1920": {
+    "mismatch": 0.003,
+    "liveHeight": 18583,
+    "localHeight": 18583
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'classList')",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": [
+    "Cannot read properties of null (reading 'classList')"
+   ]
+  }
+ },
+ "faq": {
+  "checkedAt": "2026-12-21T19:53:35.963Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 33208,
+    "localHeight": 33208
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 29364,
+    "localHeight": 29364
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 28642,
+    "localHeight": 28642
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 27141,
+    "localHeight": 27141
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 21649,
+    "localHeight": 21649
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 22173,
+    "localHeight": 22173
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 20681,
+    "localHeight": 20681
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 20681,
+    "localHeight": 20681
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 20681,
+    "localHeight": 20681
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
+   ]
+  }
+ },
+ "automated-help-desk": {
+  "checkedAt": "2026-12-21T19:54:30.038Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 17746,
+    "localHeight": 17746
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 16791,
+    "localHeight": 16791
+   },
+   "390": {
+    "mismatch": 0.016,
+    "liveHeight": 16569,
+    "localHeight": 16569
+   },
+   "430": {
+    "mismatch": 0.013,
+    "liveHeight": 16050,
+    "localHeight": 16050
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 11864,
+    "localHeight": 11864
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 10172,
+    "localHeight": 10172
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 9230,
+    "localHeight": 9230
+   },
+   "1440": {
+    "mismatch": 0.009,
+    "liveHeight": 9230,
+    "localHeight": 9230
+   },
+   "1920": {
+    "mismatch": 0.007,
+    "liveHeight": 9230,
+    "localHeight": 9230
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "features": {
+  "checkedAt": "2026-12-21T19:55:47.118Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 27282,
+    "localHeight": 27282
+   },
+   "375": {
+    "mismatch": 0.037,
+    "liveHeight": 25163,
+    "localHeight": 25163
+   },
+   "390": {
+    "mismatch": 0.108,
+    "liveHeight": 24665,
+    "localHeight": 24665
+   },
+   "430": {
+    "mismatch": 0.053,
+    "liveHeight": 23989,
+    "localHeight": 23989
+   },
+   "768": {
+    "mismatch": 4.856,
+    "liveHeight": 16652,
+    "localHeight": 16648
+   },
+   "1024": {
+    "mismatch": 4.874,
+    "liveHeight": 14379,
+    "localHeight": 14375
+   },
+   "1280": {
+    "mismatch": 4.18,
+    "liveHeight": 13529,
+    "localHeight": 13525
+   },
+   "1440": {
+    "mismatch": 3.721,
+    "liveHeight": 13529,
+    "localHeight": 13525
+   },
+   "1920": {
+    "mismatch": 2.8,
+    "liveHeight": 13529,
+    "localHeight": 13525
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "jQuery is not defined"
+   ]
+  }
+ },
+ "changelog-2026": {
+  "checkedAt": "2026-12-21T19:56:43.329Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 34660,
+    "localHeight": 34660
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 30644,
+    "localHeight": 30644
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 29713,
+    "localHeight": 29713
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 27976,
+    "localHeight": 27976
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 23646,
+    "localHeight": 23646
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 21271,
+    "localHeight": 21271
+   },
+   "1280": {
+    "mismatch": 0.001,
+    "liveHeight": 20278,
+    "localHeight": 20278
+   },
+   "1440": {
+    "mismatch": 0.001,
+    "liveHeight": 20278,
+    "localHeight": 20278
+   },
+   "1920": {
+    "mismatch": 0.001,
+    "liveHeight": 20278,
+    "localHeight": 20278
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "tikit-alternative": {
+  "checkedAt": "2026-12-21T19:57:46.290Z",
+  "widths": {
+   "320": {
+    "mismatch": 13.431,
+    "liveHeight": 11316,
+    "localHeight": 12060
+   },
+   "375": {
+    "mismatch": 16.817,
+    "liveHeight": 10286,
+    "localHeight": 11221
+   },
+   "390": {
+    "mismatch": 16.787,
+    "liveHeight": 10155,
+    "localHeight": 11089
+   },
+   "430": {
+    "mismatch": 16.276,
+    "liveHeight": 9698,
+    "localHeight": 10545
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 7680,
+    "localHeight": 7680
+   },
+   "1024": {
+    "mismatch": 0.718,
+    "liveHeight": 6883,
+    "localHeight": 6883
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 6332,
+    "localHeight": 6332
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 6332,
+    "localHeight": 6332
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 6332,
+    "localHeight": 6332
+   }
+  },
+  "errors": {
+   "live": [
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "jQuery is not defined",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
+   ]
+  }
+ },
+ "glossary__email-fetching": {
+  "checkedAt": "2026-12-21T19:59:34.615Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3848,
+    "localHeight": 3848
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3600,
+    "localHeight": 3600
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3547,
+    "localHeight": 3547
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3392,
+    "localHeight": 3392
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2491,
+    "localHeight": 2491
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2320,
+    "localHeight": 2320
+   },
+   "1280": {
+    "mismatch": 0.052,
+    "liveHeight": 1934,
+    "localHeight": 1934
+   },
+   "1440": {
+    "mismatch": 0.046,
+    "liveHeight": 1934,
+    "localHeight": 1934
+   },
+   "1920": {
+    "mismatch": 0.035,
+    "liveHeight": 1934,
+    "localHeight": 1934
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-notification": {
+  "checkedAt": "2026-12-21T19:59:36.976Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4170,
+    "localHeight": 4170
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 4025,
+    "localHeight": 4025
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3957,
+    "localHeight": 3957
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3797,
+    "localHeight": 3797
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2913,
+    "localHeight": 2913
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2747,
+    "localHeight": 2747
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2411,
+    "localHeight": 2411
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2411,
+    "localHeight": 2411
+   },
+   "1920": {
+    "mismatch": 0.028,
+    "liveHeight": 2411,
+    "localHeight": 2411
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-forwarding": {
+  "checkedAt": "2026-12-21T19:59:39.414Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4399,
+    "localHeight": 4399
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 4110,
+    "localHeight": 4110
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 4042,
+    "localHeight": 4042
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3858,
+    "localHeight": 3858
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2920,
+    "localHeight": 2920
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2855,
+    "localHeight": 2855
+   },
+   "1280": {
+    "mismatch": 0.04,
+    "liveHeight": 2495,
+    "localHeight": 2495
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2495,
+    "localHeight": 2495
+   },
+   "1920": {
+    "mismatch": 0.027,
+    "liveHeight": 2495,
+    "localHeight": 2495
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-templates": {
+  "checkedAt": "2026-12-21T20:01:22.877Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4279,
+    "localHeight": 4279
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 4086,
+    "localHeight": 4086
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 4065,
+    "localHeight": 4065
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3785,
+    "localHeight": 3785
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2919,
+    "localHeight": 2919
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2806,
+    "localHeight": 2806
+   },
+   "1280": {
+    "mismatch": 0.041,
+    "liveHeight": 2446,
+    "localHeight": 2446
+   },
+   "1440": {
+    "mismatch": 0.036,
+    "liveHeight": 2446,
+    "localHeight": 2446
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2446,
+    "localHeight": 2446
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-support": {
+  "checkedAt": "2026-12-21T20:01:25.582Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3767,
+    "localHeight": 3767
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3573,
+    "localHeight": 3573
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3527,
+    "localHeight": 3527
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3385,
+    "localHeight": 3385
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2824,
+    "localHeight": 2824
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2719,
+    "localHeight": 2719
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2331,
+    "localHeight": 2331
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2331,
+    "localHeight": 2331
+   },
+   "1920": {
+    "mismatch": 0.029,
+    "liveHeight": 2331,
+    "localHeight": 2331
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-ticketing": {
+  "checkedAt": "2026-12-21T20:01:27.785Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4234,
+    "localHeight": 4234
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3938,
+    "localHeight": 3938
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3917,
+    "localHeight": 3917
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3804,
+    "localHeight": 3804
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2888,
+    "localHeight": 2888
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2788,
+    "localHeight": 2788
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2376,
+    "localHeight": 2376
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2376,
+    "localHeight": 2376
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2376,
+    "localHeight": 2376
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__email-transcript": {
+  "checkedAt": "2026-12-21T20:03:11.304Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4145,
+    "localHeight": 4145
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3899,
+    "localHeight": 3899
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3804,
+    "localHeight": 3804
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3691,
+    "localHeight": 3691
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2846,
+    "localHeight": 2846
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2697,
+    "localHeight": 2697
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2333,
+    "localHeight": 2333
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2333,
+    "localHeight": 2333
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2333,
+    "localHeight": 2333
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__access-control": {
+  "checkedAt": "2026-12-21T20:03:15.389Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4247,
+    "localHeight": 4247
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 4052,
+    "localHeight": 4052
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 4008,
+    "localHeight": 4008
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3826,
+    "localHeight": 3826
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2888,
+    "localHeight": 2888
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2848,
+    "localHeight": 2848
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2512,
+    "localHeight": 2512
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2512,
+    "localHeight": 2512
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2512,
+    "localHeight": 2512
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__activity-log": {
+  "checkedAt": "2026-12-21T20:03:18.469Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3984,
+    "localHeight": 3984
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3854,
+    "localHeight": 3854
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3809,
+    "localHeight": 3809
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3697,
+    "localHeight": 3697
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2860,
+    "localHeight": 2860
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2765,
+    "localHeight": 2765
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2402,
+    "localHeight": 2402
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2402,
+    "localHeight": 2402
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2402,
+    "localHeight": 2402
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ }
+}

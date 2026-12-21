@@ -9,7 +9,7 @@ import { execFileSync } from 'node:child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const read = (f) => (fs.existsSync(path.join(ROOT, f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')) : {});
-const visual = read('_reference/visual/report.json');
+const visual = read('_reference/visual-report.json');
 const functional = read('_reference/functional-report.json');
 const overrides = read('verification-overrides.json'); // manual review outcomes, see below
 const DEVICES = { desktop: [1920, 1440, 1280], tablet: [1024, 768], mobile: [430, 390, 375, 320] };

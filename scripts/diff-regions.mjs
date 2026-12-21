@@ -1,5 +1,5 @@
 // Lists the vertical bands where a diff PNG (from visual-compare) has mismatching pixels.
-//   node scripts/diff-regions.mjs _reference/visual/home/1440-diff.png
+//   node scripts/diff-regions.mjs ~/Library/Caches/desk365-astro/visual/home/1440-diff.png
 import fs from 'node:fs';
 import { PNG } from 'pngjs';
 

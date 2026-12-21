@@ -176,9 +176,7 @@
     "/css/elementor/dialog.min.css"
   ],
   "animations": [],
-  "headScripts": [
-    "<script>\n    jQuery(document).ready(function($) {\n  const sections = document.querySelectorAll(\"[id='a'], [id='b'], [id='c'], [id='d'], [id='e'], [id='f'], [id='g'], [id='h'], [id='i'], [id='j'], [id='k'], [id='l'], [id='m'], [id='n'], [id='o'], [id='p'], [id='q'], [id='r'], [id='s'], [id='t'], [id='u'], [id='v'], [id='w'], [id='x'], [id='y'], [id='z']\");\n  const buttons = $(\"[id^='button']\");\n\n  buttons.removeClass(\"glowbutton\");\n  $(\"#buttona\").addClass(\"glowbutton\");\n\n  const observer = new IntersectionObserver((entries) => {\n    for (const entry of entries) {\n      if (entry.isIntersecting && entry.intersectionRatio >= 0.22) {\n        const sectionId = entry.target.id; // Use the section ID directly\n        const buttonId = `button${sectionId}`;\n        buttons.removeClass(\"glowbutton\");\n        $(`#${buttonId}`).addClass(\"glowbutton\");\n        break;\n      }\n    }\n  }, { threshold: 0.22 });\n\n  sections.forEach((section) => observer.observe(section));\n\n  window.addEventListener(\"scroll\", () => {\n    sections.forEach((section) => observer.observe(section));\n  });\n\n  buttons.click(function() {\n    buttons.removeClass(\"glowbutton\");\n    $(this).addClass(\"glowbutton\");\n\n    const sectionId = $(this).attr(\"id\").replace(\"button\", \"\");\n    const targetSection = $(`#${sectionId}`);\n    \n    $('html, body').animate({\n      scrollTop: targetSection.offset().top\n    }, 500);\n  });\n});\n\n</script>"
-  ],
+  "headScripts": [],
   "header": "header-42115",
   "footer": "footer-38995",
   "current": [],

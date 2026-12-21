@@ -181,9 +181,7 @@
     "/css/elementor/dialog.min.css"
   ],
   "animations": [],
-  "headScripts": [
-    "<script>\njQuery(document).ready(function($) {\n    $('.elementor-toggle .your-toggle-class').click(); // Replace 'your-toggle-class' with the actual class name\n});\n\n</script>"
-  ],
+  "headScripts": [],
   "header": "header-42115",
   "footer": "footer-38995",
   "current": [],

@@ -1,7 +1,8 @@
 // Screenshot-diff the live site against the local build, page by page and per viewport.
 //   node scripts/visual-compare.mjs [--local http://localhost:4322] [--widths 1440,768,390] slug [slug...]
 //   node scripts/visual-compare.mjs --all
-// Output: _reference/visual/<slug>/<width>-{live,local,diff}.png and _reference/visual/report.json
+// Output: <VISUAL_DIR>/<slug>/<width>-{live,local,diff}.png (see scripts/lib/paths.mjs)
+// and _reference/visual-report.json
 //
 // Runs an anonymous headless browser (no WordPress admin bar). Analytics, ads and the
 // cookie banner are blocked on both sites so tests don't pollute tracking and both
@@ -14,8 +15,8 @@ import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const OUT = path.join(ROOT, '_reference/visual');
-const REPORT = path.join(OUT, 'report.json');
+const OUT = VISUAL_DIR;
+const REPORT = VISUAL_REPORT;
 const args = process.argv.slice(2);
 const opt = (name, def) => {
   const i = args.indexOf(name);
@@ -107,12 +108,9 @@ function diff(aBuf, bBuf, outFile) {
 }
 
 const report = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
-const browser = await chromium.launch();
-
-async function compare(p) {
+async function compare(p, browser) {
   const dir = path.join(OUT, p.slug);
   fs.mkdirSync(dir, { recursive: true });
-  const shots = {};
   const errors = { live: [], local: [] };
   for (const [side, base] of [['live', 'https://www.desk365.io'], ['local', LOCAL]]) {
     // The fake clock is per context, so each page gets its own.
@@ -125,28 +123,27 @@ async function compare(p) {
     page.on('response', (r) => {
       if (side === 'local' && r.status() >= 400 && r.url().startsWith(LOCAL)) errors.local.push(`${r.status()} ${r.url()}`);
     });
-    if (process.env.VERBOSE) console.log(`  ${p.slug} ${side} goto`);
-    const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
-    if (side === 'live' && [403, 429].includes(res.status())) {
-      console.error(`STOP: live returned ${res.status()} for ${p.path}`);
-      process.exit(2);
-    }
-    await page.addStyleTag({ content: FREEZE });
-    shots[side] = {};
+    // Each width is a fresh load at that viewport, as a visitor on that device would get
+    // it (Elementor-style responsive behaviour initialises on load, not on resize).
     for (const w of WIDTHS) {
       await page.setViewportSize({ width: w, height: 900 });
-      await page.waitForTimeout(400);
       if (process.env.VERBOSE) console.log(`  ${p.slug} ${side} ${w}`);
+      const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
+      if (side === 'live' && [403, 429].includes(res.status())) {
+        console.error(`STOP: live returned ${res.status()} for ${p.path}`);
+        process.exit(2);
+      }
+      await page.addStyleTag({ content: FREEZE });
       await settle(page);
-      shots[side][w] = await page.screenshot({ fullPage: true });
+      // Written straight to disk: holding 18 full-page PNGs per page exhausts memory.
+      await page.screenshot({ fullPage: true, path: path.join(dir, `${w}-${side}.png`) });
     }
     await context.close();
   }
   report[p.slug] = { checkedAt: new Date().toISOString(), widths: {}, errors };
   for (const w of WIDTHS) {
-    fs.writeFileSync(path.join(dir, `${w}-live.png`), shots.live[w]);
-    fs.writeFileSync(path.join(dir, `${w}-local.png`), shots.local[w]);
-    report[p.slug].widths[w] = diff(shots.live[w], shots.local[w], path.join(dir, `${w}-diff.png`));
+    const read = (side) => fs.readFileSync(path.join(dir, `${w}-${side}.png`));
+    report[p.slug].widths[w] = diff(read('live'), read('local'), path.join(dir, `${w}-diff.png`));
   }
   const summary = WIDTHS.map((w) => {
     const r = report[p.slug].widths[w];
@@ -157,9 +154,24 @@ async function compare(p) {
 }
 const CONCURRENCY = +opt('--concurrency', '3');
 const queue = [...targets];
+// One browser per worker, relaunched if it crashes (very tall full-page captures can
+// take Chromium down); the page is retried once.
 await Promise.all(
   Array.from({ length: CONCURRENCY }, async () => {
-    while (queue.length) await compare(queue.shift()).catch((e) => console.log(`ERROR ${e.message.split('\n')[0]}`));
+    let browser = await chromium.launch();
+    while (queue.length) {
+      const p = queue.shift();
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        try {
+          if (!browser.isConnected()) browser = await chromium.launch();
+          await compare(p, browser);
+          break;
+        } catch (e) {
+          console.log(`ERROR ${p.slug} (attempt ${attempt}): ${e.message.split('\n')[0]}`);
+          if (!browser.isConnected()) browser = await chromium.launch();
+        }
+      }
+    }
+    await browser.close();
   }),
 );
-await browser.close();

@@ -1,0 +1,141 @@
+PASS home  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL round-robin-ticket-assignment  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL pricing  [megaMenu,megaMenuCloses,accordion,carousels,popupLink,mobileMenu] failed: accordion
+PASS faq  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL automated-help-desk  [megaMenu,megaMenuCloses,accordion,counter,popupLink,mobileMenu] failed: accordion
+FAIL features  [megaMenu,megaMenuCloses,carousels,mobileMenu] errors: js: jQuery is not defined
+PASS changelog-2026  [megaMenu,megaMenuCloses,toc,mobileMenu]
+PASS tikit-alternative  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS helprace-alternative  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS kayako-alternative  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+FAIL black-friday-offer  [megaMenu,megaMenuCloses,accordion,carousels,mobileMenu] failed: accordion errors: js: Cannot read properties of null (reading 'classList') | js: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'.
+PASS glossary__email-forwarding  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-fetching  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-notification  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-support  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-templates  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-ticketing  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__email-transcript  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__access-control  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__activity-log  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent-activity  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent-interaction  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__automations  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__backlog-tickets  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__billing-history  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent-collision  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent-escalation  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__agent-portal  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__api  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__average-first-response-time  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__average-resolution-time  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__average-time-taken-by-agents  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__channel  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__customer-portal  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__customer-satisfaction-survey-csat  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__escalation-management  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__exporting-tickets  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__first-call-resolution  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__first-contact-resolution-rate  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__help-desk  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__knowledge-base  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__merge-tickets  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__multi-brand-helpdesk  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__self-service  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__service-level-agreement  [megaMenu,megaMenuCloses,mobileMenu]
+PASS glossary__ticket-escalation  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__concurrent  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__mmro  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__cmcfc  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__intech  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__tuttnauer  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__hpsc  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__cckeys  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__toleco  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__cts-uk  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__desk365  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__omest  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__azured  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__spendcare  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__qsure  [megaMenu,megaMenuCloses,mobileMenu]
+PASS customers__jdatsg  [megaMenu,megaMenuCloses,mobileMenu]
+PASS desk365-review-methodology  [megaMenu,megaMenuCloses,mobileMenu]
+PASS changelog-2025  [megaMenu,megaMenuCloses,toc,mobileMenu]
+PASS changelog-2024  [megaMenu,megaMenuCloses,toc,mobileMenu]
+PASS industries  [megaMenu,megaMenuCloses,mobileMenu]
+PASS jp  [megaMenu,megaMenuCloses,mobileMenu]
+PASS ko  [megaMenu,megaMenuCloses,mobileMenu]
+PASS cn  [megaMenu,megaMenuCloses,mobileMenu]
+PASS pl  [megaMenu,megaMenuCloses,mobileMenu]
+PASS sv  [megaMenu,megaMenuCloses,mobileMenu]
+PASS pt  [megaMenu,megaMenuCloses,mobileMenu]
+PASS pt-br  [megaMenu,megaMenuCloses,mobileMenu]
+PASS es-latam  [megaMenu,megaMenuCloses,mobileMenu]
+PASS it  [megaMenu,megaMenuCloses,mobileMenu]
+PASS fr  [megaMenu,megaMenuCloses,mobileMenu]
+PASS es  [megaMenu,megaMenuCloses,mobileMenu]
+PASS nl  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL industries__msp  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion,popupLink
+PASS de  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL microsoft-teams-integration  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL microsoft-entra-id-sync-sso  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL microsoft-intune-integration  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+PASS ai-end-user-notice  [megaMenu,megaMenuCloses,mobileMenu]
+PASS sub-processors  [megaMenu,megaMenuCloses,mobileMenu]
+PASS ai-add-on-terms  [megaMenu,megaMenuCloses,mobileMenu]
+PASS privacy-policy  [megaMenu,megaMenuCloses,mobileMenu]
+PASS dpa  [megaMenu,megaMenuCloses,mobileMenu]
+PASS terms-of-service  [megaMenu,megaMenuCloses,mobileMenu]
+PASS support-bot  [megaMenu,megaMenuCloses,mobileMenu]
+PASS microsoft-teams-ai-agent  [megaMenu,megaMenuCloses,mobileMenu]
+PASS agent-bot  [megaMenu,megaMenuCloses,mobileMenu]
+PASS ai-agent  [megaMenu,megaMenuCloses,popupLink,mobileMenu]
+PASS security  [megaMenu,megaMenuCloses,mobileMenu]
+PASS about  [megaMenu,megaMenuCloses,counter,mobileMenu]
+PASS pylon-alternatives  [megaMenu,megaMenuCloses,mobileMenu]
+PASS wsdesk-alternative  [megaMenu,megaMenuCloses,mobileMenu]
+PASS faveo-helpdesk-alternatives  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL knowledge-base  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion errors: js: jQuery is not defined
+PASS industries__helpdesk-software-for-saas-companies  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS customers  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL alternatives  [megaMenu,megaMenuCloses,accordion,carousels,mobileMenu] failed: accordion
+PASS videos  [megaMenu,megaMenuCloses,video,mobileMenu]
+FAIL contact-management  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL asset-management  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL helpdesk-security  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL legal-helpdesk  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL it-help-desk  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL hr-helpdesk-software  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL facility-management-helpdesk  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL customer-support  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+FAIL industries__school-helpdesk-software  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion,popupLink
+FAIL partner-program  [megaMenu,megaMenuCloses,accordion,form,mobileMenu] failed: accordion
+FAIL helpdesk-time-tracking  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+FAIL tools__ai-email-writer  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+PASS glossary  [megaMenu,megaMenuCloses,video,mobileMenu]
+PASS industries__helpdesk-software-for-travel-hospitality  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-telecom  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-retail  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-real-estate  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-oil-and-energy  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-non-profit-ngo  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-manufacturing-industry  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-logistics  [megaMenu,megaMenuCloses,carousels,popupLink,mobileMenu]
+PASS industries__helpdesk-software-for-insurance-companies  [megaMenu,megaMenuCloses,carousels,counter,mobileMenu]
+PASS industries__helpdesk-software-for-government-organization  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS industries__helpdesk-software-for-e-commerce  [megaMenu,megaMenuCloses,carousels,counter,mobileMenu]
+PASS industries__helpdesk-software-for-banking-and-finance  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS sales-management-helpdesk  [megaMenu,megaMenuCloses,carousels,popupLink,mobileMenu]
+PASS industries__helpdesk-software-for-healthcare  [megaMenu,megaMenuCloses,carousels,mobileMenu]
+PASS glossary__net-promoter-score  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL sla-management  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+PASS glossary__advanced-web-form  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL draft-with-ai  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+PASS contact  [megaMenu,megaMenuCloses,mobileMenu]
+FAIL help-desk-customization  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion
+PASS request-demo  [megaMenu,megaMenuCloses,video,mobileMenu]
+PASS change-approval-management  [megaMenu,megaMenuCloses,popupLink,mobileMenu]
+FAIL helpdesk-notifications  [megaMenu,megaMenuCloses,accordion,mobileMenu] failed: accordion
+PASS watcher-and-share-to-features  [megaMenu,megaMenuCloses,popupLink,mobileMenu]
+FAIL helpdesk-reporting-analytics  [megaMenu,megaMenuCloses,accordion,popupLink,mobileMenu] failed: accordion

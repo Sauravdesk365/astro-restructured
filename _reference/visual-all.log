@@ -1,141 +1,35 @@
-round-robin-ticket-assignment  1920:0.223%(h 4360/4359) 1440:0.158% 1280:0.155% 1024:0.221% 768:0.027% 430:0.318% 390:0.03% 375:0.237% 320:0.132%(h 8245/8244)
-ERROR page.waitForTimeout: Target page, context or browser has been closed
-ERROR page.waitForTimeout: Target page, context or browser has been closed
-ERROR page.evaluate: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
-ERROR browser.newContext: Target page, context or browser has been closed
+round-robin-ticket-assignment  1920:0.223%(h 4360/4359) 1440:0.138% 1280:0.155% 1024:0.221% 768:0.027% 430:0.318% 390:0.03% 375:0.237% 320:0.132%(h 8245/8244)
+home  1920:0% 1440:0.269% 1280:0.303% 1024:0.246% 768:0.164% 430:0.005% 390:0.004% 375:0.004% 320:0.003%
+pricing  1920:0.003% 1440:0.005% 1280:0.005% 1024:0.464%(h 19358/19368) 768:0.435%(h 21967/21991) 430:0% 390:0% 375:0% 320:0%  LOCAL ERRORS: 1
+faq  1920:0% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%  LOCAL ERRORS: 1
+automated-help-desk  1920:0.007% 1440:0.009% 1280:0% 1024:0% 768:0% 430:0.013% 390:0.016% 375:0% 320:0%
+features  1920:2.8%(h 13529/13525) 1440:3.721%(h 13529/13525) 1280:4.18%(h 13529/13525) 1024:4.874%(h 14379/14375) 768:4.856%(h 16652/16648) 430:0.053% 390:0.108% 375:0.037% 320:0%  LOCAL ERRORS: 2
+changelog-2026  1920:0.001% 1440:0.001% 1280:0.001% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+tikit-alternative  1920:0% 1440:0% 1280:0% 1024:0.718% 768:0% 430:16.276%(h 9698/10545) 390:16.787%(h 10155/11089) 375:16.817%(h 10286/11221) 320:13.431%(h 11316/12060)  LOCAL ERRORS: 1
+ERROR black-friday-offer (attempt 1): browser.newContext: Protocol error (Target.createBrowserContext): Failed to create browser context.
+ERROR kayako-alternative (attempt 1): clock.runFor: Target page, context or browser has been closed
+ERROR helprace-alternative (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR black-friday-offer (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR kayako-alternative (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR helprace-alternative (attempt 2): browser.newContext: Target page, context or browser has been closed
+glossary__email-fetching  1920:0.035% 1440:0.046% 1280:0.052% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-notification  1920:0.028% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-forwarding  1920:0.027% 1440:0% 1280:0.04% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-templates  1920:0% 1440:0.036% 1280:0.041% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-support  1920:0.029% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-ticketing  1920:0% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-transcript  1920:0% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__access-control  1920:0% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__activity-log  1920:0% 1440:0% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+ERROR glossary__agent-interaction (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__agent-activity (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__automations (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__agent-interaction (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR glossary__agent-activity (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR glossary__automations (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR glossary__billing-history (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__agent (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__backlog-tickets (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+ERROR glossary__billing-history (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR glossary__agent (attempt 2): browser.newContext: Target page, context or browser has been closed
+ERROR glossary__backlog-tickets (attempt 2): browser.newContext: Target page, context or browser has been closed

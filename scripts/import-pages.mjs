@@ -92,6 +92,8 @@ const DROP_STYLE_IDS = /^(rocket-|wpr-|jetpack-|wp-emoji-styles|wp-img-auto-size
 // in src/scripts/snippets.ts. Returns replacement markup ('' = drop) or null (keep as is).
 function portScript(text) {
   if (/\[data-showme\]/.test(text) && /jQuery/.test(text)) return ''; // tabs: showmeTabs()
+  if (/const buttons = \$\("\[id\^='button'\]"\)/.test(text)) return ''; // section nav: sectionNavSpy()
+  if (/your-toggle-class/.test(text)) return ''; // placeholder selector, matches nothing on the live site either
   if (/\.elementor-section\[link\]/.test(text)) return ''; // clickable sections: linkedSections()
   if (/Accordion Image Map/.test(text)) {
     // Accordion items swap the image beside them: keep only the data.
@@ -390,6 +392,11 @@ for (const { url, pagePath, slug: fixedSlug } of entries) {
   const headScripts = [];
   $('head script').each((_, el) => {
     if (classifyScript($, el) !== 'keep') return;
+    const ported = portScript($(el).html() || '');
+    if (ported !== null) {
+      if (ported) headScripts.push(ported);
+      return;
+    }
     restoreScript($, el);
     headScripts.push($.html(el));
   });

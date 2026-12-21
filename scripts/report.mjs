@@ -7,7 +7,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const read = (f) => (fs.existsSync(path.join(ROOT, f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')) : {});
 const progress = read('progress.json');
-const visual = read('_reference/visual/report.json');
+const visual = read('_reference/visual-report.json');
 const functional = read('_reference/functional-report.json');
 const seo = read('_reference/seo-report.json');
 const overrides = read('verification-overrides.json');

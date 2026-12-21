@@ -1,11 +1,12 @@
 // Writes a side-by-side crop (live | local) of a band of a visual-compare result.
 //   node scripts/crop-compare.mjs <slug> <width> <y0> <y1> <out.png>
 import fs from 'node:fs';
+import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
 import path from 'node:path';
 import { PNG } from 'pngjs';
 
 const [slug, width, y0s, y1s, out] = process.argv.slice(2);
-const dir = path.resolve(import.meta.dirname, '../_reference/visual', slug);
+const dir = path.join(VISUAL_DIR, slug);
 const load = (n) => PNG.sync.read(fs.readFileSync(path.join(dir, `${width}-${n}.png`)));
 const live = load('live');
 const local = load('local');

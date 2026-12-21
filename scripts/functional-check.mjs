@@ -4,6 +4,7 @@
 // toggles, carousels, video overlays, counters, table of contents, popup action links, forms.
 // Writes _reference/functional-report.json.
 import fs from 'node:fs';
+import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 
@@ -20,7 +21,7 @@ const BLOCK = /googletagmanager|google-analytics|doubleclick|cookieyes|clarity\.
 const click = (loc) => loc.click({ timeout: 4000 }).catch(() => loc.click({ force: true, timeout: 4000 }));
 // Errors that also happen on the live site (recorded by visual-compare) are pre-existing,
 // as are requests for assets that are missing on the live site too.
-const liveReport = fs.existsSync(path.join(ROOT, '_reference/visual/report.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/visual/report.json'), 'utf8')) : {};
+const liveReport = fs.existsSync(VISUAL_REPORT) ? JSON.parse(fs.readFileSync(VISUAL_REPORT, 'utf8')) : {};
 const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
 const visible = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none'), sel);
 
@@ -53,7 +54,12 @@ async function check(browser, p) {
 
   // Accordions / toggles: first title opens its content.
   for (const type of ['accordion', 'toggle']) {
-    const title = page.locator(`.elementor-widget-${type} .elementor-tab-title`).first();
+    // Click an item that starts closed (accordions open their first item on load). Pinned by
+    // index: a :not(.elementor-active) locator would re-resolve to another item after the click.
+    const titles = page.locator(`.elementor-widget-${type} .elementor-tab-title`);
+    const index = await titles.evaluateAll((els) => els.findIndex((e) => !e.classList.contains('elementor-active') && e.getClientRects().length));
+    if (index < 0) continue;
+    const title = titles.nth(index);
     if (!(await title.count()) || !(await title.isVisible())) continue;
     await title.scrollIntoViewIfNeeded();
     await click(title);
@@ -109,7 +115,8 @@ async function check(browser, p) {
     });
     if (id) {
       await actionLink.scrollIntoViewIfNeeded();
-      await click(actionLink);
+      // Activate the link itself: overlaid elements (e.g. a play button) can sit on top of it.
+      await actionLink.evaluate((a) => a.click());
       await page.waitForTimeout(400);
       ok('popupLink', await visible(page, `#elementor-popup-modal-${id}`), `popup ${id}`);
       await page.keyboard.press('Escape');

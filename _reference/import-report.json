@@ -51,7 +51,7 @@
   "popups": 9,
   "sections": 2,
   "styles": 41,
-  "keptScripts": 1
+  "keptScripts": 0
  },
  {
   "slug": "changelog-2026",
@@ -888,7 +888,7 @@
   "popups": 10,
   "sections": 6,
   "styles": 45,
-  "keptScripts": 3
+  "keptScripts": 2
  },
  {
   "slug": "industries__helpdesk-software-for-saas-companies",
