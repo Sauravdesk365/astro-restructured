@@ -117,7 +117,7 @@
     "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
     "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2025/11/hero-1.png\" imagesrcset=\"/wp-content/uploads/2025/11/hero-1.png 1863w, /wp-content/uploads/2025/11/hero-1-300x242.png 300w, /wp-content/uploads/2025/11/hero-1-1024x826.png 1024w, /wp-content/uploads/2025/11/hero-1-768x620.png 768w, /wp-content/uploads/2025/11/hero-1-1536x1239.png 1536w\" imagesizes=\"(max-width: 1863px) 100vw, 1863px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

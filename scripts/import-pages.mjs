@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import * as cheerio from 'cheerio';
-import { assets, localAsset, makeRewriter, ORIGIN } from './lib/assets.mjs';
+import { addTrailingSlash, assets, localAsset, makeRewriter, ORIGIN } from './lib/assets.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const REF = path.join(ROOT, '_reference');
@@ -22,7 +22,14 @@ const urls = fs.readFileSync(path.join(REF, 'urls.txt'), 'utf8').trim().split('\
 const pagePaths = new Set(urls.map((u) => new URL(u).pathname));
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 
-const { rewrite, rewriteRootRelative } = makeRewriter(pagePaths);
+const rewriter = makeRewriter(pagePaths);
+const { rewriteRootRelative } = rewriter;
+// Rewrites URLs in markup, leaving JSON-LD untouched (structured data keeps its published URLs).
+const rewrite = (html) => {
+  const kept = [];
+  const masked = html.replace(/<script type="application\/ld\+json"[\s\S]*?<\/script>/g, (m) => `<!--@ldjson:${kept.push(m) - 1}-->`);
+  return rewriter.rewrite(masked).replace(/<!--@ldjson:(\d+)-->/g, (_, i) => kept[+i]);
+};
 const hash = (s) => crypto.createHash('md5').update(s).digest('hex').slice(0, 10);
 const write = (file, data) => {
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -155,6 +162,13 @@ function cleanFragment($, root, ctx) {
   root.find('noscript').each((_, el) => {
     const n = $(el);
     if (/^\s*<(img|iframe)|wpr-lazyload|rocket-lazyload/i.test(n.html() || '')) n.remove();
+  });
+  // Root-relative page links always end with a slash (WordPress redirected slash-less ones).
+  root.find('a[href^="/"], [link^="/"]').each((_, el) => {
+    for (const attr of ['href', 'link']) {
+      const v = $(el).attr(attr);
+      if (v && v.startsWith('/') && !v.startsWith('//')) $(el).attr(attr, addTrailingSlash(v.trim()));
+    }
   });
   // WP Rocket bookkeeping attributes (location hashes, lazy render markers).
   root.find('*').each((_, el) => {

@@ -128,7 +128,7 @@
     "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
     "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2021/08/Untitled-design-38.png\" imagesrcset=\"/wp-content/uploads/2021/08/Untitled-design-38.png 547w, /wp-content/uploads/2021/08/Untitled-design-38-300x86.png 300w\" imagesizes=\"(max-width: 547px) 100vw, 547px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

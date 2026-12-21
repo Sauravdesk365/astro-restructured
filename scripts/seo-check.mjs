@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
+import { addTrailingSlash } from './lib/assets.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -16,11 +17,15 @@ const only = process.argv.slice(2);
 
 const norm = (t) => (t || '').replace(/\s+/g, ' ').trim();
 // Links compare on path: absolute desk365.io URLs and root-relative ones are equivalent.
+// Trailing slashes are normalised: slash-less page links were made canonical on purpose.
 const normHref = (h) =>
-  (h || '')
-    .replace(/&amp;|&#0?38;/g, '&')
-    .replace(/^https?:\/\/(www\.)?desk365\.io(?=\/|$)/, '')
-    .replace(/^$/, '/');
+  addTrailingSlash(
+    (h || '')
+      .trim()
+      .replace(/&amp;|&#0?38;/g, '&')
+      .replace(/^https?:\/\/(www\.)?desk365\.io(?=\/|$)/, '')
+      .replace(/^$/, '/'),
+  );
 const IGNORED_META = /^(viewport|generator|msapplication-TileColor|theme-color|msapplication-TileImage)$/;
 
 function metas($) {

@@ -119,7 +119,7 @@
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2024/09/Desk-a.png\" imagesrcset=\"/wp-content/uploads/2024/09/Desk-a.png 433w, /wp-content/uploads/2024/09/Desk-a-292x300.png 292w\" imagesizes=\"(max-width: 433px) 100vw, 433px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

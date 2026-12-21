@@ -79,7 +79,7 @@
   ],
   "hints": [
     "<link href=\"https://fonts.gstatic.com\" crossorigin=\"\" rel=\"preconnect\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

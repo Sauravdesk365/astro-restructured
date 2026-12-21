@@ -131,7 +131,7 @@
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1024x607.png\" imagesrcset=\"/wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1024x607.png 1024w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-300x178.png 300w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-768x455.png 768w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1536x910.png 1536w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-2048x1213.png 2048w\" imagesizes=\"(max-width: 800px) 100vw, 800px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

@@ -67,6 +67,17 @@ export function localAsset(remote, baseUrl = ORIGIN) {
 // Assets -> local paths, in-scope pages -> root-relative paths, everything else untouched.
 // URL characters, stopping at HTML-escaped quotes inside JSON attributes (&quot; / &#039;).
 const URL_CHAR = `(?:(?!&quot;|&#0?39;|&#0?34;)[^"'\\s)<>,])`;
+// Adds the trailing slash to a page URL/path (not files, not WordPress endpoints),
+// keeping any query string or fragment.
+export function addTrailingSlash(url) {
+  if (/^[#?]/.test(url)) return url; // in-page anchors / query-only links
+  const i = url.search(/[?#]|&#0?38;|&amp;/);
+  const base = i < 0 ? url : url.slice(0, i);
+  const rest = i < 0 ? '' : url.slice(i);
+  const p = base.replace(/^https?:\/\/[^/]+/, '');
+  if (p.endsWith('/') || /\.[a-z0-9]{1,5}$/i.test(p) || /^\/(wp-|xmlrpc)/.test(p)) return url;
+  return (p === '' ? base + '/' : base + '/') + rest;
+}
 export const URL_RE = new RegExp(
   `https?:(?:\\\\?\\/){2}(?:www\\.)?desk365\\.io((?:\\\\?\\/)${URL_CHAR}*)?|https?:(?:\\\\?\\/){2}c0\\.wp\\.com(?:\\\\?\\/)${URL_CHAR}*`,
   'g',
@@ -81,8 +92,11 @@ function rewriteUrls(text) {
     if (local) out = local;
     else {
       const u = new URL(raw.replace(/&#0?38;|&amp;/g, '&'));
-      if (u.host.endsWith('desk365.io') && pagePaths.has(u.pathname)) {
-        out = raw.replace(/^https?:\/\/(www\.)?desk365\.io/, '');
+      if (u.host.endsWith('desk365.io')) {
+        // Page URLs always end with a slash (WordPress redirected slash-less ones).
+        const fixed = addTrailingSlash(raw);
+        if (pagePaths.has(addTrailingSlash(u.pathname))) out = fixed.replace(/^https?:\/\/(www\.)?desk365\.io/, '');
+        else if (fixed !== raw) out = fixed;
       }
     }
     if (!out) return match;

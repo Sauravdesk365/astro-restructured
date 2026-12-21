@@ -38,6 +38,39 @@
   outside the page sitemap (blog posts, categories…) stay absolute `https://www.desk365.io/…`.
 - **Deployment.** Fully static `dist/` → S3 + CloudFront (see `docs/DEPLOYMENT.md`).
 
+- **Behaviour parity notes.**
+  - Accordions open their first item on load (Elementor default); toggles start closed.
+  - Body JSON-LD stays where Elementor printed it (moving it changed `:last-child` margins).
+  - Tables of contents (changelog pages) are generated at build time: anchors + list, as
+    Elementor Pro's JS produced them; only collapse/active-item logic runs client side.
+  - The site's own page scripts that used jQuery (`[data-showme]` tabs, clickable
+    `[link]` sections, accordion image maps) are replaced by generic handlers in
+    `src/scripts/snippets.ts`; the importer swaps each script for data or removes it.
+  - Pre-existing JS errors on the live site (e.g. pricing's legacy `#buttton1` currency
+    script) are reproduced as-is where the code is carried over verbatim; they are logged as
+    "pre-existing" by the functional check, not treated as regressions.
+- **404 page.** The theme's `error-404` template is imported as the `404` entry and
+  rendered by `src/pages/404.astro` → `dist/404.html`.
+- **Redirects.** The 45 active Rank Math redirections are in `src/data/redirects.json` and
+  compiled into a CloudFront Function (`deploy/cloudfront-viewer-request.js`).
+- **Sitemaps / robots.** `page-sitemap.xml` reproduces Rank Math's output (same lastmod and
+  image entries); `sitemap_index.xml` also lists the blog's post/author sitemaps, served by
+  WordPress. `robots.txt` is identical to the original.
+
+## Verification method
+- `scripts/visual-compare.mjs`: anonymous headless Chromium, analytics/ads/cookie banner
+  blocked on both sites, Playwright fake clock paused (timers advance < 1 s, so rotators,
+  carousels and counters are compared in their initial state), images forced to load,
+  instant scrolling (the theme's `scroll-behavior:smooth` can't progress on a paused clock),
+  and the site header's sticky positioning neutralised for the full-page capture. Pass:
+  < 1 % pixel mismatch and ≤ 4 px height difference per width.
+- `scripts/functional-check.mjs`: menus, popups, accordions, carousels, video, counters,
+  TOC, forms, mobile menu, JS errors and failed requests on the local build.
+- `scripts/interaction-compare.mjs`: header mega menus and mobile-menu states, live vs local.
+- `scripts/seo-check.mjs`: offline parity of title/meta/canonical/hreflang/JSON-LD/headings/
+  alt text/links, and internal-link resolution.
+- `scripts/layout-diff.mjs`: finds the first element whose box differs (debugging aid).
+
 ## Open dependencies / known gaps
 | # | Item | Impact | Proposed resolution |
 |---|---|---|---|
@@ -46,8 +79,11 @@
 | 3 | cookie-law-info plugin's Google Consent Mode bridge (`gcm.min.js`) dropped | Consent-mode updates after the banner choice | Enable Google Consent Mode in the CookieYes dashboard (CookieYes script supports it natively) |
 | 4 | Blog posts, categories, other sitemaps (post-sitemap etc.) are out of scope | Links from these pages point to them | Keep WordPress serving them (CloudFront path behaviours to the WP origin) or migrate separately; sitemap index must list them |
 | 5 | Search forms (if any) used WordPress search `/?s=` | Site search | Point to the blog/WordPress host or a static search |
+| 6 | Three referenced images return 404 on the live site too (`Group-192.png`, `enhanced-2.png`, `sla-pause-2.png`) | Same broken images as today | Replace the references or upload the images |
+| 7 | Elementor form success/error messages use Elementor's defaults; custom messages configured in WordPress were not visible from the frontend | Partner form feedback text | Confirm the wording in the Elementor form settings |
 
 ## Environment notes
-- Homebrew `node@22` 22.24.0 bottle links against an older simdjson than the one installed
-  (upgrade on 2026-12-21). A from-source rebuild was started; meanwhile a checksum-verified
-  official Node 22.24.0 binary is used from the session scratchpad.
+- Node 22.24.0 (Homebrew `node@22`, rebuilt from source on 2026-12-21 because the bottle
+  linked against an older simdjson). Astro 7.4 requires Node ≥ 22.23.4.
+- Playwright Chromium is installed for the verification scripts (`npx playwright install chromium`).
+- CookieYes refuses non-production hosts ("website URL has changed" console error on localhost).

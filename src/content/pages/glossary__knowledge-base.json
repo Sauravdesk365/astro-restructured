@@ -119,7 +119,7 @@
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2026/11/glossary-knowledge-base-1024x411.png\" imagesrcset=\"/wp-content/uploads/2026/11/glossary-knowledge-base-1024x411.png 1024w, /wp-content/uploads/2026/11/glossary-knowledge-base-300x120.png 300w, /wp-content/uploads/2026/11/glossary-knowledge-base-768x308.png 768w, /wp-content/uploads/2026/11/glossary-knowledge-base-1536x616.png 1536w, /wp-content/uploads/2026/11/glossary-knowledge-base.png 1912w\" imagesizes=\"(max-width: 800px) 100vw, 800px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

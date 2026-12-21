@@ -115,7 +115,7 @@
   ],
   "hints": [
     "<link crossorigin=\"\" as=\"font\" href=\"https://6507e34c80ed81.app.lhr.life//fonts.googleapis.com/css2/vuuqz.woff2\" rel=\"preload\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

@@ -17,8 +17,8 @@ The full brief is in `PROMPT.md`. Work autonomously until every page is Complete
   that exist, throttle, and stop at the first 403/429 (see `scripts/fetch-assets.mjs`).
   Chrome is logged into WordPress, so the live site shows the admin bar there; automated
   comparisons use a separate anonymous headless browser.
-- System Node: if `node` fails to start, use the verified Node 22.24.0 binary noted in
-  `docs/DECISIONS.md` (Homebrew node@22 bottle/simdjson mismatch).
+- Verification needs `npm run build` then `npx astro preview --port 4322` (scripts default
+  to http://localhost:4322). Don't rebuild while a visual run is in progress.
 
 ## Pipeline
 ```
@@ -28,6 +28,9 @@ scripts/import-pages.mjs        snapshots → src/content/pages + src/templates 
 scripts/fetch-assets.mjs        mirrors CSS/fonts/media listed in _reference/assets.json → public/
 scripts/tracker.mjs             progress.json → PROGRESS.md
 scripts/visual-compare.mjs      screenshot diff live vs local (anonymous, analytics blocked)
+scripts/functional-check.mjs    interactive checks on the local build
+scripts/seo-check.mjs           offline SEO/content parity vs snapshots
+scripts/triage.mjs [--apply]    reports → per-device verdicts → progress.json
 ```
 Re-running the importer is safe and idempotent; hand edits belong in `src/scripts`,
 `src/components`, `src/layouts`, never in generated `src/content/pages` / `src/templates`

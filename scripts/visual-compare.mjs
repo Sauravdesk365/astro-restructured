@@ -125,6 +125,7 @@ async function compare(p) {
     page.on('response', (r) => {
       if (side === 'local' && r.status() >= 400 && r.url().startsWith(LOCAL)) errors.local.push(`${r.status()} ${r.url()}`);
     });
+    if (process.env.VERBOSE) console.log(`  ${p.slug} ${side} goto`);
     const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
     if (side === 'live' && [403, 429].includes(res.status())) {
       console.error(`STOP: live returned ${res.status()} for ${p.path}`);
@@ -135,6 +136,7 @@ async function compare(p) {
     for (const w of WIDTHS) {
       await page.setViewportSize({ width: w, height: 900 });
       await page.waitForTimeout(400);
+      if (process.env.VERBOSE) console.log(`  ${p.slug} ${side} ${w}`);
       await settle(page);
       shots[side][w] = await page.screenshot({ fullPage: true });
     }

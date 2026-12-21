@@ -131,7 +131,7 @@
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
     "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2025/10/facility.png.webp\" imagesrcset=\"/wp-content/uploads/2025/10/facility.png.webp 2560w, /wp-content/uploads/2025/10/facility-300x169.png.webp 300w, /wp-content/uploads/2025/10/facility-1024x576.png.webp 1024w, /wp-content/uploads/2025/10/facility-768x432.png.webp 768w, /wp-content/uploads/2025/10/facility-1536x864.png.webp 1536w, /wp-content/uploads/2025/10/facility-2048x1152.png.webp 2048w\" imagesizes=\"(max-width: 2560px) 100vw, 2560px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",

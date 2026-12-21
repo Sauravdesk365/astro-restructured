@@ -128,7 +128,7 @@
     "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
     "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
     "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2024/04/Mega-menu-icons-53-768x768.png\" imagesrcset=\"/wp-content/uploads/2024/04/Mega-menu-icons-53-768x768.png 768w, /wp-content/uploads/2024/04/Mega-menu-icons-53-300x300.png 300w, /wp-content/uploads/2024/04/Mega-menu-icons-53-150x150.png 150w, /wp-content/uploads/2024/04/Mega-menu-icons-53.png 875w\" imagesizes=\"(max-width: 768px) 100vw, 768px\" fetchpriority=\"high\">",
-    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+    "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
     "/css/inline/classic-theme-styles.css",
