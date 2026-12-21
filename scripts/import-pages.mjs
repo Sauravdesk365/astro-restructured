@@ -184,10 +184,7 @@ function cleanFragment($, root, ctx) {
       const ported = portScript($(el).html() || '');
       if (ported !== null) return void $(el).replaceWith(ported);
       restoreScript($, el);
-    } else if (kind === 'schema') {
-      ctx.schema.push(($(el).html() || '').trim());
-      $(el).remove();
-    } else $(el).remove();
+    } else if (kind !== 'schema') $(el).remove(); // JSON-LD stays where it was (it can affect :last-child styling)
   });
   root.find('style').each((_, el) => {
     const s = $(el);
@@ -322,9 +319,10 @@ const report = [];
 const outPages = path.join(ROOT, 'src/content/pages');
 fs.rmSync(outPages, { recursive: true, force: true });
 
-for (const url of urls) {
-  const pagePath = new URL(url).pathname;
-  const slug = slugOf(pagePath);
+// Sitemap pages plus the theme's 404 page (rendered by src/pages/404.astro).
+const entries = [...urls.map((url) => ({ url, pagePath: new URL(url).pathname })), { url: `${ORIGIN}/404/`, pagePath: '/404/', slug: '404' }];
+for (const { url, pagePath, slug: fixedSlug } of entries) {
+  const slug = fixedSlug ?? slugOf(pagePath);
   const file = path.join(REF, 'html', slug + '.html');
   if (!fs.existsSync(file)) {
     report.push({ slug, error: 'missing snapshot' });
@@ -392,7 +390,9 @@ for (const url of urls) {
   const current = [...stripCurrent($, headerEl), ...stripCurrent($, footerEl)];
 
   const sections = [];
-  const mainEl = body.find('main').first().length ? body.find('main').first() : body.find('[data-elementor-type="wp-page"]').first();
+  const mainEl = body.find('main').first().length
+    ? body.find('main').first()
+    : body.find('[data-elementor-type]:not([data-elementor-type="header"], [data-elementor-type="footer"], [data-elementor-type="popup"], [data-elementor-type="section"])').first();
   body.find('[data-elementor-type="section"]').each((_, el) => {
     const id = $(el).attr('data-elementor-id');
     const name = saveTemplate('section', id, rewrite($.html(el)));

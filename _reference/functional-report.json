@@ -1,0 +1,101 @@
+{
+ "home": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "mobileMenu": true
+  },
+  "errors": [],
+  "pass": true
+ },
+ "pricing": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "accordion": true,
+   "carousels": {
+    "pass": true,
+    "detail": "1/1"
+   },
+   "popupLink": {
+    "pass": true,
+    "detail": "popup 62929"
+   },
+   "mobileMenu": true
+  },
+  "errors": [
+   "js: Cannot read properties of null (reading 'classList')",
+   "js: writeEmbed is not defined"
+  ],
+  "pass": false
+ },
+ "changelog-2026": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "toc": {
+    "pass": true,
+    "detail": "12 links"
+   },
+   "mobileMenu": true
+  },
+  "errors": [],
+  "pass": true
+ },
+ "about": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "counter": {
+    "pass": true,
+    "detail": "7,000 / 7000"
+   },
+   "mobileMenu": true
+  },
+  "errors": [],
+  "pass": true
+ },
+ "alternatives": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "accordion": true,
+   "carousels": {
+    "pass": true,
+    "detail": "1/1"
+   },
+   "mobileMenu": true
+  },
+  "errors": [
+   "404 /wp-content/uploads/2024/06/Group-192.png"
+  ],
+  "pass": false
+ },
+ "partner-program": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "accordion": true,
+   "form": true,
+   "mobileMenu": true
+  },
+  "errors": [],
+  "pass": true
+ },
+ "draft-with-ai": {
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "accordion": true,
+   "popupLink": {
+    "pass": true,
+    "detail": "popup 37633"
+   },
+   "mobileMenu": true
+  },
+  "errors": [
+   "js: writeEmbed is not defined"
+  ],
+  "pass": false
+ }
+}

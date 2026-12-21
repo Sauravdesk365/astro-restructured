@@ -1,5 +1,5 @@
 // Elementor accordion and toggle widgets. Accordion closes the other items when one
-// opens; toggle items open independently. All items start closed (as on the frontend).
+// opens and starts with its first item open; toggle items open independently.
 import { slide } from '../utils';
 
 export function initAccordion(widget: HTMLElement, hidePrevious: boolean) {
@@ -14,6 +14,8 @@ export function initAccordion(widget: HTMLElement, hidePrevious: boolean) {
     if (animate) slide(content, open);
     else content.style.display = open ? 'block' : 'none';
   };
+  // Elementor opens the first accordion item on load (without animation); toggles start closed.
+  if (hidePrevious && titles.length) setState(titles[0], true, false);
   titles.forEach((title) => {
     const activate = () => {
       const open = !title.classList.contains('elementor-active');

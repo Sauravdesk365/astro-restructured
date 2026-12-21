@@ -104,7 +104,7 @@ export function showPopup(id: string | number) {
     content.classList.remove(s.exit_animation || '');
     content.classList.add(s.entrance_animation);
   }
-  if (s.prevent_scroll === 'yes') document.body.style.overflow = 'hidden';
+  if (s.prevent_scroll === 'yes') document.body.classList.add('dialog-prevent-scroll');
   if (!initialised.has(id)) {
     initialised.add(id);
     initWidgets(tpl);
@@ -119,6 +119,6 @@ export function closePopup(id: string | number) {
   const s = settings<PopupSettings>(templates.get(id)!, 'data-elementor-settings');
   modal.style.display = 'none';
   modal.querySelector('.dialog-message')!.replaceChildren();
-  if (s.prevent_scroll === 'yes') document.body.style.overflow = '';
+  if (s.prevent_scroll === 'yes') document.body.classList.remove('dialog-prevent-scroll');
   document.dispatchEvent(new CustomEvent('d365:popup-hide', { detail: { id } }));
 }

@@ -49,16 +49,16 @@ async function settle(page) {
     await page.clock.runFor(20);
     await page.waitForTimeout(100);
   }
-  await page.waitForLoadState('networkidle').catch(() => {});
+  await page.waitForLoadState('networkidle', { timeout: 4000 }).catch(() => {});
   // Scroll through the page so scroll-triggered states initialise.
   // A fixed number of steps keeps the fake-time sequence identical on both sites.
   const height = await page.evaluate(() => document.documentElement.scrollHeight);
   for (let i = 0; i <= 30; i++) {
-    await page.evaluate((top) => window.scrollTo(0, top), (height * i) / 30);
+    await page.evaluate((top) => window.scrollTo({ top, behavior: 'instant' }), (height * i) / 30);
     await page.waitForTimeout(60);
     await page.clock.runFor(5);
   }
-  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
   await page.waitForTimeout(300);
   await page.clock.runFor(100);
   await page.evaluate(() => {
@@ -71,12 +71,22 @@ async function settle(page) {
       if (img.dataset.lazySizes) img.sizes = img.dataset.lazySizes;
     });
     document.querySelectorAll('.elementor-popup-modal').forEach((m) => (m.style.display = 'none'));
-    window.scrollTo(0, 0);
+    // The theme sets scroll-behavior:smooth, which can't progress on a paused clock.
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    // Full-page captures stitch the page while position:fixed elements stay put, painting
+    // the sticky header mid-page. Put sticky elements back in normal flow (and drop their
+    // spacers) on both sites; a stylesheet rule, because Elementor's sticky script rewrites
+    // inline styles on resize.
+    const pin = document.createElement('style');
+    pin.textContent = '.elementor-location-header .elementor-sticky--active{position:relative!important;top:auto!important}.elementor-location-header .elementor-sticky__spacer{display:none!important}';
+    document.head.appendChild(pin);
   });
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 20_000 }).catch(() => {});
-  await page.clock.runFor(50);
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 20_000 }).catch(() => {});
-  await page.waitForTimeout(300);
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 6000 }).catch(() => {});
+  // Let animation-frame/throttled scroll handlers (e.g. Elementor sticky) settle at the top.
+  await page.evaluate(() => window.dispatchEvent(new Event('scroll')));
+  await page.clock.runFor(250);
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 3000 }).catch(() => {});
+  await page.waitForTimeout(200);
 }
 
 function diff(aBuf, bBuf, outFile) {
@@ -98,15 +108,16 @@ function diff(aBuf, bBuf, outFile) {
 
 const report = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
 const browser = await chromium.launch();
-const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
-await context.route('**/*', (route) => (BLOCK.test(route.request().url()) ? route.abort() : route.continue()));
 
-for (const p of targets) {
+async function compare(p) {
   const dir = path.join(OUT, p.slug);
   fs.mkdirSync(dir, { recursive: true });
   const shots = {};
   const errors = { live: [], local: [] };
   for (const [side, base] of [['live', 'https://www.desk365.io'], ['local', LOCAL]]) {
+    // The fake clock is per context, so each page gets its own.
+    const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+    await context.route('**/*', (route) => (BLOCK.test(route.request().url()) ? route.abort() : route.continue()));
     const page = await context.newPage();
     await page.clock.install({ time: new Date('2026-12-22T10:00:00Z') });
     await page.clock.pauseAt(new Date('2026-12-22T10:00:00.001Z')); // time moves only via runFor
@@ -127,7 +138,7 @@ for (const p of targets) {
       await settle(page);
       shots[side][w] = await page.screenshot({ fullPage: true });
     }
-    await page.close();
+    await context.close();
   }
   report[p.slug] = { checkedAt: new Date().toISOString(), widths: {}, errors };
   for (const w of WIDTHS) {
@@ -142,4 +153,11 @@ for (const p of targets) {
   console.log(`${p.slug}  ${summary}${errors.local.length ? '  LOCAL ERRORS: ' + errors.local.length : ''}`);
   fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
 }
+const CONCURRENCY = +opt('--concurrency', '3');
+const queue = [...targets];
+await Promise.all(
+  Array.from({ length: CONCURRENCY }, async () => {
+    while (queue.length) await compare(queue.shift()).catch((e) => console.log(`ERROR ${e.message.split('\n')[0]}`));
+  }),
+);
 await browser.close();

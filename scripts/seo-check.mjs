@@ -1,0 +1,118 @@
+// Offline SEO / content parity check: compares each built page (dist/) with the
+// original snapshot (_reference/html). No requests to the live site.
+//   node scripts/seo-check.mjs [slug...]      (default: all pages)
+// Checks: title, meta (description, robots, Open Graph, Twitter), canonical, hreflang,
+// JSON-LD, heading outline, image alt text, links, and that internal links resolve.
+// Writes _reference/seo-report.json; exits non-zero when any page fails.
+import fs from 'node:fs';
+import path from 'node:path';
+import * as cheerio from 'cheerio';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const DIST = path.join(ROOT, 'dist');
+const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
+const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
+const only = process.argv.slice(2);
+
+const norm = (t) => (t || '').replace(/\s+/g, ' ').trim();
+// Links compare on path: absolute desk365.io URLs and root-relative ones are equivalent.
+const normHref = (h) =>
+  (h || '')
+    .replace(/&amp;|&#0?38;/g, '&')
+    .replace(/^https?:\/\/(www\.)?desk365\.io(?=\/|$)/, '')
+    .replace(/^$/, '/');
+const IGNORED_META = /^(viewport|generator|msapplication-TileColor|theme-color|msapplication-TileImage)$/;
+
+function metas($) {
+  const out = {};
+  $('head meta').each((_, el) => {
+    const key = $(el).attr('name') || $(el).attr('property');
+    if (!key || IGNORED_META.test(key)) return;
+    out[key] = [...(out[key] || []), $(el).attr('content')];
+  });
+  return out;
+}
+const schema = ($) =>
+  $('script[type="application/ld+json"]')
+    .map((_, el) => {
+      try {
+        return JSON.stringify(JSON.parse($(el).html()));
+      } catch {
+        return norm($(el).html());
+      }
+    })
+    .get()
+    .sort();
+// Only page content: the shared header/footer/popups are checked once, through the home page.
+const content = ($) => $('main, [data-elementor-type="wp-page"]').first();
+const headings = ($) => content($).find('h1,h2,h3,h4,h5,h6').map((_, el) => `${el.tagName}:${norm($(el).text())}`).get();
+const alts = ($) => content($).find('img').map((_, el) => norm($(el).attr('alt'))).get().filter(Boolean).sort();
+// TOC anchors are generated at build time (Elementor added them with JS).
+const links = ($) => content($).find('a[href]').map((_, el) => normHref($(el).attr('href'))).get().filter((h) => !h.startsWith('#elementor-toc__')).sort();
+// Paths served outside this project (blog on WordPress, see docs/DECISIONS.md #4) and
+// assets that are also missing on the live site.
+const OUT_OF_SCOPE = /^\/blog(\/|$)/;
+const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
+
+function diffList(a, b) {
+  const count = (arr) => arr.reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map());
+  const ca = count(a);
+  const cb = count(b);
+  const missing = [...ca].filter(([k, n]) => (cb.get(k) || 0) < n).map(([k]) => k);
+  const extra = [...cb].filter(([k, n]) => (ca.get(k) || 0) < n).map(([k]) => k);
+  return missing.length || extra.length ? { missing: missing.slice(0, 10), extra: extra.slice(0, 10) } : null;
+}
+
+function resolves(href) {
+  const p = decodeURIComponent(href.trim().split('#')[0].split('?')[0]);
+  if (OUT_OF_SCOPE.test(p) || missingOnLive.has(p)) return true;
+  if (!p.startsWith('/') || p.startsWith('//')) return true;
+  const file = path.join(DIST, p);
+  return fs.existsSync(p.endsWith('/') ? path.join(file, 'index.html') : file) || fs.existsSync(path.join(file, 'index.html'));
+}
+
+const report = {};
+let failed = 0;
+for (const url of urls) {
+  const p = new URL(url).pathname;
+  const slug = slugOf(p);
+  if (only.length && !only.includes(slug)) continue;
+  const built = path.join(DIST, p, 'index.html');
+  if (!fs.existsSync(built)) {
+    report[slug] = { pass: false, problems: { build: 'page missing from dist' } };
+    failed++;
+    continue;
+  }
+  const a = cheerio.load(fs.readFileSync(path.join(ROOT, '_reference/html', slug + '.html'), 'utf8'));
+  const b = cheerio.load(fs.readFileSync(built, 'utf8'));
+  const problems = {};
+  if (norm(a('title').text()) !== norm(b('title').text())) problems.title = [a('title').text(), b('title').text()];
+  const ma = metas(a);
+  const mb = metas(b);
+  for (const k of new Set([...Object.keys(ma), ...Object.keys(mb)])) {
+    if (JSON.stringify(ma[k]) !== JSON.stringify(mb[k])) (problems.meta ??= {})[k] = [ma[k], mb[k]];
+  }
+  const canon = (c) => c('link[rel="canonical"]').attr('href');
+  if (canon(a) !== canon(b)) problems.canonical = [canon(a), canon(b)];
+  const hreflang = (c) => c('link[rel="alternate"][hreflang]').map((_, el) => `${c(el).attr('hreflang')} ${c(el).attr('href')}`).get().sort();
+  const h = diffList(hreflang(a), hreflang(b));
+  if (h) problems.hreflang = h;
+  const s = diffList(schema(a), schema(b));
+  if (s) problems.schema = s;
+  if (JSON.stringify(headings(a)) !== JSON.stringify(headings(b))) problems.headings = diffList(headings(a), headings(b)) ?? 'order differs';
+  const al = diffList(alts(a), alts(b));
+  if (al) problems.alt = al;
+  const ln = diffList(links(a), links(b));
+  if (ln) problems.links = ln;
+  const broken = [...new Set(b('a[href], link[href], img[src], script[src]').map((_, el) => b(el).attr('href') || b(el).attr('src')).get())].filter((x) => !resolves(x));
+  if (broken.length) problems.brokenInternal = broken.slice(0, 15);
+  const external = [...new Set(b('a[href]').map((_, el) => b(el).attr('href').trim()).get())].filter((x) => OUT_OF_SCOPE.test(x.split('#')[0]));
+  const pass = Object.keys(problems).length === 0;
+  if (!pass) failed++;
+  report[slug] = { pass, problems, outOfScopeLinks: external };
+}
+fs.writeFileSync(path.join(ROOT, '_reference/seo-report.json'), JSON.stringify(report, null, 1));
+const total = Object.keys(report).length;
+console.log(`SEO/content parity: ${total - failed}/${total} pages pass`);
+for (const [slug, r] of Object.entries(report)) if (!r.pass) console.log(`  ${slug}: ${Object.keys(r.problems).join(', ')}`);
+process.exitCode = failed ? 1 : 0;

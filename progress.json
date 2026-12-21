@@ -1,11 +1,11 @@
 {
  "home": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/",
   "path": "/",
@@ -13,12 +13,12 @@
   "template": "Home"
  },
  "round-robin-ticket-assignment": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/round-robin-ticket-assignment/",
   "path": "/round-robin-ticket-assignment/",
@@ -26,12 +26,12 @@
   "template": "Feature / solution"
  },
  "pricing": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/pricing/",
   "path": "/pricing/",
@@ -39,12 +39,12 @@
   "template": "Pricing"
  },
  "faq": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/faq/",
   "path": "/faq/",
@@ -52,12 +52,12 @@
   "template": "Company / resource"
  },
  "automated-help-desk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/automated-help-desk/",
   "path": "/automated-help-desk/",
@@ -65,12 +65,12 @@
   "template": "Feature / solution"
  },
  "features": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/features/",
   "path": "/features/",
@@ -78,12 +78,12 @@
   "template": "Feature / solution"
  },
  "changelog-2026": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/changelog-2026/",
   "path": "/changelog-2026/",
@@ -91,12 +91,12 @@
   "template": "Changelog"
  },
  "tikit-alternative": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/tikit-alternative/",
   "path": "/tikit-alternative/",
@@ -104,12 +104,12 @@
   "template": "Alternative / comparison"
  },
  "helprace-alternative": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/helprace-alternative/",
   "path": "/helprace-alternative/",
@@ -117,12 +117,12 @@
   "template": "Alternative / comparison"
  },
  "kayako-alternative": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/kayako-alternative/",
   "path": "/kayako-alternative/",
@@ -130,12 +130,12 @@
   "template": "Alternative / comparison"
  },
  "black-friday-offer": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/black-friday-offer/",
   "path": "/black-friday-offer/",
@@ -143,12 +143,12 @@
   "template": "Pricing"
  },
  "glossary__email-forwarding": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-forwarding/",
   "path": "/glossary/email-forwarding/",
@@ -156,12 +156,12 @@
   "template": "Glossary term"
  },
  "glossary__email-fetching": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-fetching/",
   "path": "/glossary/email-fetching/",
@@ -169,12 +169,12 @@
   "template": "Glossary term"
  },
  "glossary__email-notification": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-notification/",
   "path": "/glossary/email-notification/",
@@ -182,12 +182,12 @@
   "template": "Glossary term"
  },
  "glossary__email-support": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-support/",
   "path": "/glossary/email-support/",
@@ -195,12 +195,12 @@
   "template": "Glossary term"
  },
  "glossary__email-templates": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-templates/",
   "path": "/glossary/email-templates/",
@@ -208,12 +208,12 @@
   "template": "Glossary term"
  },
  "glossary__email-ticketing": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-ticketing/",
   "path": "/glossary/email-ticketing/",
@@ -221,12 +221,12 @@
   "template": "Glossary term"
  },
  "glossary__email-transcript": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-transcript/",
   "path": "/glossary/email-transcript/",
@@ -234,12 +234,12 @@
   "template": "Glossary term"
  },
  "glossary__access-control": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/access-control/",
   "path": "/glossary/access-control/",
@@ -247,12 +247,12 @@
   "template": "Glossary term"
  },
  "glossary__activity-log": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/activity-log/",
   "path": "/glossary/activity-log/",
@@ -260,12 +260,12 @@
   "template": "Glossary term"
  },
  "glossary__agent-activity": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-activity/",
   "path": "/glossary/agent-activity/",
@@ -273,12 +273,12 @@
   "template": "Glossary term"
  },
  "glossary__agent-interaction": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-interaction/",
   "path": "/glossary/agent-interaction/",
@@ -286,12 +286,12 @@
   "template": "Glossary term"
  },
  "glossary__automations": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/automations/",
   "path": "/glossary/automations/",
@@ -299,12 +299,12 @@
   "template": "Glossary term"
  },
  "glossary__backlog-tickets": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/backlog-tickets/",
   "path": "/glossary/backlog-tickets/",
@@ -312,12 +312,12 @@
   "template": "Glossary term"
  },
  "glossary__billing-history": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/billing-history/",
   "path": "/glossary/billing-history/",
@@ -325,12 +325,12 @@
   "template": "Glossary term"
  },
  "glossary__agent": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent/",
   "path": "/glossary/agent/",
@@ -338,12 +338,12 @@
   "template": "Glossary term"
  },
  "glossary__agent-collision": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-collision/",
   "path": "/glossary/agent-collision/",
@@ -351,12 +351,12 @@
   "template": "Glossary term"
  },
  "glossary__agent-escalation": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-escalation/",
   "path": "/glossary/agent-escalation/",
@@ -364,12 +364,12 @@
   "template": "Glossary term"
  },
  "glossary__agent-portal": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-portal/",
   "path": "/glossary/agent-portal/",
@@ -377,12 +377,12 @@
   "template": "Glossary term"
  },
  "glossary__api": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/api/",
   "path": "/glossary/api/",
@@ -390,12 +390,12 @@
   "template": "Glossary term"
  },
  "glossary__average-first-response-time": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-first-response-time/",
   "path": "/glossary/average-first-response-time/",
@@ -403,12 +403,12 @@
   "template": "Glossary term"
  },
  "glossary__average-resolution-time": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-resolution-time/",
   "path": "/glossary/average-resolution-time/",
@@ -416,12 +416,12 @@
   "template": "Glossary term"
  },
  "glossary__average-time-taken-by-agents": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-time-taken-by-agents/",
   "path": "/glossary/average-time-taken-by-agents/",
@@ -429,12 +429,12 @@
   "template": "Glossary term"
  },
  "glossary__channel": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/channel/",
   "path": "/glossary/channel/",
@@ -442,12 +442,12 @@
   "template": "Glossary term"
  },
  "glossary__customer-portal": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/customer-portal/",
   "path": "/glossary/customer-portal/",
@@ -455,12 +455,12 @@
   "template": "Glossary term"
  },
  "glossary__customer-satisfaction-survey-csat": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/customer-satisfaction-survey-csat/",
   "path": "/glossary/customer-satisfaction-survey-csat/",
@@ -468,12 +468,12 @@
   "template": "Glossary term"
  },
  "glossary__escalation-management": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/escalation-management/",
   "path": "/glossary/escalation-management/",
@@ -481,12 +481,12 @@
   "template": "Glossary term"
  },
  "glossary__exporting-tickets": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/exporting-tickets/",
   "path": "/glossary/exporting-tickets/",
@@ -494,12 +494,12 @@
   "template": "Glossary term"
  },
  "glossary__first-call-resolution": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/first-call-resolution/",
   "path": "/glossary/first-call-resolution/",
@@ -507,12 +507,12 @@
   "template": "Glossary term"
  },
  "glossary__first-contact-resolution-rate": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/first-contact-resolution-rate/",
   "path": "/glossary/first-contact-resolution-rate/",
@@ -520,12 +520,12 @@
   "template": "Glossary term"
  },
  "glossary__help-desk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/help-desk/",
   "path": "/glossary/help-desk/",
@@ -533,12 +533,12 @@
   "template": "Glossary term"
  },
  "glossary__knowledge-base": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/knowledge-base/",
   "path": "/glossary/knowledge-base/",
@@ -546,12 +546,12 @@
   "template": "Glossary term"
  },
  "glossary__merge-tickets": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/merge-tickets/",
   "path": "/glossary/merge-tickets/",
@@ -559,12 +559,12 @@
   "template": "Glossary term"
  },
  "glossary__multi-brand-helpdesk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/multi-brand-helpdesk/",
   "path": "/glossary/multi-brand-helpdesk/",
@@ -572,12 +572,12 @@
   "template": "Glossary term"
  },
  "glossary__self-service": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/self-service/",
   "path": "/glossary/self-service/",
@@ -585,12 +585,12 @@
   "template": "Glossary term"
  },
  "glossary__service-level-agreement": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/service-level-agreement/",
   "path": "/glossary/service-level-agreement/",
@@ -598,12 +598,12 @@
   "template": "Glossary term"
  },
  "glossary__ticket-escalation": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/ticket-escalation/",
   "path": "/glossary/ticket-escalation/",
@@ -611,12 +611,12 @@
   "template": "Glossary term"
  },
  "customers__concurrent": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/concurrent/",
   "path": "/customers/concurrent/",
@@ -624,12 +624,12 @@
   "template": "Customer story"
  },
  "customers__mmro": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/mmro/",
   "path": "/customers/mmro/",
@@ -637,12 +637,12 @@
   "template": "Customer story"
  },
  "customers__cmcfc": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/cmcfc/",
   "path": "/customers/cmcfc/",
@@ -650,12 +650,12 @@
   "template": "Customer story"
  },
  "customers__intech": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/intech/",
   "path": "/customers/intech/",
@@ -663,12 +663,12 @@
   "template": "Customer story"
  },
  "customers__tuttnauer": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/tuttnauer/",
   "path": "/customers/tuttnauer/",
@@ -676,12 +676,12 @@
   "template": "Customer story"
  },
  "customers__hpsc": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/hpsc/",
   "path": "/customers/hpsc/",
@@ -689,12 +689,12 @@
   "template": "Customer story"
  },
  "customers__cckeys": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/cckeys/",
   "path": "/customers/cckeys/",
@@ -702,12 +702,12 @@
   "template": "Customer story"
  },
  "customers__toleco": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/toleco/",
   "path": "/customers/toleco/",
@@ -715,12 +715,12 @@
   "template": "Customer story"
  },
  "customers__cts-uk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/cts-uk/",
   "path": "/customers/cts-uk/",
@@ -728,12 +728,12 @@
   "template": "Customer story"
  },
  "customers__desk365": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/desk365/",
   "path": "/customers/desk365/",
@@ -741,12 +741,12 @@
   "template": "Customer story"
  },
  "customers__omest": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/omest/",
   "path": "/customers/omest/",
@@ -754,12 +754,12 @@
   "template": "Customer story"
  },
  "customers__azured": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/azured/",
   "path": "/customers/azured/",
@@ -767,12 +767,12 @@
   "template": "Customer story"
  },
  "customers__spendcare": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/spendcare/",
   "path": "/customers/spendcare/",
@@ -780,12 +780,12 @@
   "template": "Customer story"
  },
  "customers__qsure": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/qsure/",
   "path": "/customers/qsure/",
@@ -793,12 +793,12 @@
   "template": "Customer story"
  },
  "customers__jdatsg": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/jdatsg/",
   "path": "/customers/jdatsg/",
@@ -806,12 +806,12 @@
   "template": "Customer story"
  },
  "desk365-review-methodology": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/desk365-review-methodology/",
   "path": "/desk365-review-methodology/",
@@ -819,12 +819,12 @@
   "template": "Legal / policy"
  },
  "changelog-2025": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/changelog-2025/",
   "path": "/changelog-2025/",
@@ -832,12 +832,12 @@
   "template": "Changelog"
  },
  "changelog-2024": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/changelog-2024/",
   "path": "/changelog-2024/",
@@ -845,12 +845,12 @@
   "template": "Changelog"
  },
  "industries": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/",
   "path": "/industries/",
@@ -858,12 +858,12 @@
   "template": "Industries index"
  },
  "jp": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/jp/",
   "path": "/jp/",
@@ -871,12 +871,12 @@
   "template": "Localized home"
  },
  "ko": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/ko/",
   "path": "/ko/",
@@ -884,12 +884,12 @@
   "template": "Localized home"
  },
  "cn": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/cn/",
   "path": "/cn/",
@@ -897,12 +897,12 @@
   "template": "Localized home"
  },
  "pl": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/pl/",
   "path": "/pl/",
@@ -910,12 +910,12 @@
   "template": "Localized home"
  },
  "sv": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/sv/",
   "path": "/sv/",
@@ -923,12 +923,12 @@
   "template": "Localized home"
  },
  "pt": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/pt/",
   "path": "/pt/",
@@ -936,12 +936,12 @@
   "template": "Localized home"
  },
  "pt-br": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/pt-br/",
   "path": "/pt-br/",
@@ -949,12 +949,12 @@
   "template": "Localized home"
  },
  "es-latam": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/es-latam/",
   "path": "/es-latam/",
@@ -962,12 +962,12 @@
   "template": "Localized home"
  },
  "it": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/it/",
   "path": "/it/",
@@ -975,12 +975,12 @@
   "template": "Localized home"
  },
  "fr": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/fr/",
   "path": "/fr/",
@@ -988,12 +988,12 @@
   "template": "Localized home"
  },
  "es": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/es/",
   "path": "/es/",
@@ -1001,12 +1001,12 @@
   "template": "Localized home"
  },
  "nl": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/nl/",
   "path": "/nl/",
@@ -1014,12 +1014,12 @@
   "template": "Localized home"
  },
  "industries__msp": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/msp/",
   "path": "/industries/msp/",
@@ -1027,12 +1027,12 @@
   "template": "Industry"
  },
  "de": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/de/",
   "path": "/de/",
@@ -1040,12 +1040,12 @@
   "template": "Localized home"
  },
  "microsoft-teams-integration": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/microsoft-teams-integration/",
   "path": "/microsoft-teams-integration/",
@@ -1053,12 +1053,12 @@
   "template": "Feature / solution"
  },
  "microsoft-entra-id-sync-sso": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/microsoft-entra-id-sync-sso/",
   "path": "/microsoft-entra-id-sync-sso/",
@@ -1066,12 +1066,12 @@
   "template": "Feature / solution"
  },
  "microsoft-intune-integration": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/microsoft-intune-integration/",
   "path": "/microsoft-intune-integration/",
@@ -1079,12 +1079,12 @@
   "template": "Feature / solution"
  },
  "ai-end-user-notice": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/ai-end-user-notice/",
   "path": "/ai-end-user-notice/",
@@ -1092,12 +1092,12 @@
   "template": "Legal / policy"
  },
  "sub-processors": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/sub-processors/",
   "path": "/sub-processors/",
@@ -1105,12 +1105,12 @@
   "template": "Legal / policy"
  },
  "ai-add-on-terms": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/ai-add-on-terms/",
   "path": "/ai-add-on-terms/",
@@ -1118,12 +1118,12 @@
   "template": "Legal / policy"
  },
  "privacy-policy": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/privacy-policy/",
   "path": "/privacy-policy/",
@@ -1131,12 +1131,12 @@
   "template": "Legal / policy"
  },
  "dpa": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/dpa/",
   "path": "/dpa/",
@@ -1144,12 +1144,12 @@
   "template": "Legal / policy"
  },
  "terms-of-service": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/terms-of-service/",
   "path": "/terms-of-service/",
@@ -1157,12 +1157,12 @@
   "template": "Legal / policy"
  },
  "support-bot": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/support-bot/",
   "path": "/support-bot/",
@@ -1170,12 +1170,12 @@
   "template": "Feature / solution"
  },
  "microsoft-teams-ai-agent": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/microsoft-teams-ai-agent/",
   "path": "/microsoft-teams-ai-agent/",
@@ -1183,12 +1183,12 @@
   "template": "Feature / solution"
  },
  "agent-bot": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/agent-bot/",
   "path": "/agent-bot/",
@@ -1196,12 +1196,12 @@
   "template": "Feature / solution"
  },
  "ai-agent": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/ai-agent/",
   "path": "/ai-agent/",
@@ -1209,12 +1209,12 @@
   "template": "Feature / solution"
  },
  "security": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/security/",
   "path": "/security/",
@@ -1222,12 +1222,12 @@
   "template": "Company / resource"
  },
  "about": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/about/",
   "path": "/about/",
@@ -1235,12 +1235,12 @@
   "template": "Company / resource"
  },
  "pylon-alternatives": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/pylon-alternatives/",
   "path": "/pylon-alternatives/",
@@ -1248,12 +1248,12 @@
   "template": "Alternative / comparison"
  },
  "wsdesk-alternative": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/wsdesk-alternative/",
   "path": "/wsdesk-alternative/",
@@ -1261,12 +1261,12 @@
   "template": "Alternative / comparison"
  },
  "faveo-helpdesk-alternatives": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/faveo-helpdesk-alternatives/",
   "path": "/faveo-helpdesk-alternatives/",
@@ -1274,12 +1274,12 @@
   "template": "Alternative / comparison"
  },
  "knowledge-base": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/knowledge-base/",
   "path": "/knowledge-base/",
@@ -1287,12 +1287,12 @@
   "template": "Company / resource"
  },
  "industries__helpdesk-software-for-saas-companies": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-saas-companies/",
   "path": "/industries/helpdesk-software-for-saas-companies/",
@@ -1300,12 +1300,12 @@
   "template": "Industry"
  },
  "customers": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customers/",
   "path": "/customers/",
@@ -1313,12 +1313,12 @@
   "template": "Customers index"
  },
  "alternatives": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/alternatives/",
   "path": "/alternatives/",
@@ -1326,12 +1326,12 @@
   "template": "Alternative / comparison"
  },
  "videos": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/videos/",
   "path": "/videos/",
@@ -1339,12 +1339,12 @@
   "template": "Company / resource"
  },
  "contact-management": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/contact-management/",
   "path": "/contact-management/",
@@ -1352,12 +1352,12 @@
   "template": "Feature / solution"
  },
  "asset-management": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/asset-management/",
   "path": "/asset-management/",
@@ -1365,12 +1365,12 @@
   "template": "Feature / solution"
  },
  "helpdesk-security": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-security/",
   "path": "/helpdesk-security/",
@@ -1378,12 +1378,12 @@
   "template": "Feature / solution"
  },
  "legal-helpdesk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/legal-helpdesk/",
   "path": "/legal-helpdesk/",
@@ -1391,12 +1391,12 @@
   "template": "Feature / solution"
  },
  "it-help-desk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/it-help-desk/",
   "path": "/it-help-desk/",
@@ -1404,12 +1404,12 @@
   "template": "Feature / solution"
  },
  "hr-helpdesk-software": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/hr-helpdesk-software/",
   "path": "/hr-helpdesk-software/",
@@ -1417,12 +1417,12 @@
   "template": "Feature / solution"
  },
  "facility-management-helpdesk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/facility-management-helpdesk/",
   "path": "/facility-management-helpdesk/",
@@ -1430,12 +1430,12 @@
   "template": "Feature / solution"
  },
  "customer-support": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/customer-support/",
   "path": "/customer-support/",
@@ -1443,12 +1443,12 @@
   "template": "Feature / solution"
  },
  "industries__school-helpdesk-software": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/school-helpdesk-software/",
   "path": "/industries/school-helpdesk-software/",
@@ -1456,12 +1456,12 @@
   "template": "Industry"
  },
  "partner-program": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/partner-program/",
   "path": "/partner-program/",
@@ -1469,12 +1469,12 @@
   "template": "Contact / form"
  },
  "helpdesk-time-tracking": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-time-tracking/",
   "path": "/helpdesk-time-tracking/",
@@ -1482,12 +1482,12 @@
   "template": "Feature / solution"
  },
  "tools__ai-email-writer": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/tools/ai-email-writer/",
   "path": "/tools/ai-email-writer/",
@@ -1495,12 +1495,12 @@
   "template": "Company / resource"
  },
  "glossary": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/",
   "path": "/glossary/",
@@ -1508,12 +1508,12 @@
   "template": "Glossary index"
  },
  "industries__helpdesk-software-for-travel-hospitality": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-travel-hospitality/",
   "path": "/industries/helpdesk-software-for-travel-hospitality/",
@@ -1521,12 +1521,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-telecom": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-telecom/",
   "path": "/industries/helpdesk-software-for-telecom/",
@@ -1534,12 +1534,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-retail": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-retail/",
   "path": "/industries/helpdesk-software-for-retail/",
@@ -1547,12 +1547,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-real-estate": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-real-estate/",
   "path": "/industries/helpdesk-software-for-real-estate/",
@@ -1560,12 +1560,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-oil-and-energy": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-oil-and-energy/",
   "path": "/industries/helpdesk-software-for-oil-and-energy/",
@@ -1573,12 +1573,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-non-profit-ngo": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-non-profit-ngo/",
   "path": "/industries/helpdesk-software-for-non-profit-ngo/",
@@ -1586,12 +1586,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-manufacturing-industry": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-manufacturing-industry/",
   "path": "/industries/helpdesk-software-for-manufacturing-industry/",
@@ -1599,12 +1599,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-logistics": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-logistics/",
   "path": "/industries/helpdesk-software-for-logistics/",
@@ -1612,12 +1612,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-insurance-companies": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-insurance-companies/",
   "path": "/industries/helpdesk-software-for-insurance-companies/",
@@ -1625,12 +1625,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-government-organization": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-government-organization/",
   "path": "/industries/helpdesk-software-for-government-organization/",
@@ -1638,12 +1638,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-e-commerce": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-e-commerce/",
   "path": "/industries/helpdesk-software-for-e-commerce/",
@@ -1651,12 +1651,12 @@
   "template": "Industry"
  },
  "industries__helpdesk-software-for-banking-and-finance": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/",
   "path": "/industries/helpdesk-software-for-banking-and-finance/",
@@ -1664,12 +1664,12 @@
   "template": "Industry"
  },
  "sales-management-helpdesk": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/sales-management-helpdesk/",
   "path": "/sales-management-helpdesk/",
@@ -1677,12 +1677,12 @@
   "template": "Feature / solution"
  },
  "industries__helpdesk-software-for-healthcare": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-healthcare/",
   "path": "/industries/helpdesk-software-for-healthcare/",
@@ -1690,12 +1690,12 @@
   "template": "Industry"
  },
  "glossary__net-promoter-score": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/net-promoter-score/",
   "path": "/glossary/net-promoter-score/",
@@ -1703,12 +1703,12 @@
   "template": "Glossary term"
  },
  "sla-management": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/sla-management/",
   "path": "/sla-management/",
@@ -1716,12 +1716,12 @@
   "template": "Feature / solution"
  },
  "glossary__advanced-web-form": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/glossary/advanced-web-form/",
   "path": "/glossary/advanced-web-form/",
@@ -1729,12 +1729,12 @@
   "template": "Glossary term"
  },
  "draft-with-ai": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/draft-with-ai/",
   "path": "/draft-with-ai/",
@@ -1742,12 +1742,12 @@
   "template": "Feature / solution"
  },
  "contact": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/contact/",
   "path": "/contact/",
@@ -1755,12 +1755,12 @@
   "template": "Contact / form"
  },
  "help-desk-customization": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/help-desk-customization/",
   "path": "/help-desk-customization/",
@@ -1768,12 +1768,12 @@
   "template": "Feature / solution"
  },
  "request-demo": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/request-demo/",
   "path": "/request-demo/",
@@ -1781,12 +1781,12 @@
   "template": "Contact / form"
  },
  "change-approval-management": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/change-approval-management/",
   "path": "/change-approval-management/",
@@ -1794,12 +1794,12 @@
   "template": "Feature / solution"
  },
  "helpdesk-notifications": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-notifications/",
   "path": "/helpdesk-notifications/",
@@ -1807,12 +1807,12 @@
   "template": "Feature / solution"
  },
  "watcher-and-share-to-features": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/watcher-and-share-to-features/",
   "path": "/watcher-and-share-to-features/",
@@ -1820,12 +1820,12 @@
   "template": "Feature / solution"
  },
  "helpdesk-reporting-analytics": {
-  "status": "Implemented",
+  "status": "Under Review",
   "desktop": "Pending",
   "tablet": "Pending",
   "mobile": "Pending",
   "functionality": "Pending",
-  "seo": "Pending",
+  "seo": "Pass",
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-reporting-analytics/",
   "path": "/helpdesk-reporting-analytics/",

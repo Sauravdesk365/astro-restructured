@@ -24,7 +24,7 @@
   "popups": 10,
   "sections": 1,
   "styles": 44,
-  "keptScripts": 4
+  "keptScripts": 5
  },
  {
   "slug": "faq",
@@ -42,7 +42,7 @@
   "popups": 10,
   "sections": 5,
   "styles": 45,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "features",
@@ -96,7 +96,7 @@
   "popups": 9,
   "sections": 2,
   "styles": 42,
-  "keptScripts": 4
+  "keptScripts": 5
  },
  {
   "slug": "glossary__email-forwarding",
@@ -708,7 +708,7 @@
   "popups": 11,
   "sections": 5,
   "styles": 46,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "de",
@@ -726,7 +726,7 @@
   "popups": 10,
   "sections": 4,
   "styles": 44,
-  "keptScripts": 2
+  "keptScripts": 3
  },
  {
   "slug": "microsoft-entra-id-sync-sso",
@@ -735,7 +735,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 43,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "microsoft-intune-integration",
@@ -744,7 +744,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 43,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "ai-end-user-notice",
@@ -807,7 +807,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 42,
-  "keptScripts": 1
+  "keptScripts": 2
  },
  {
   "slug": "microsoft-teams-ai-agent",
@@ -816,7 +816,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 42,
-  "keptScripts": 1
+  "keptScripts": 2
  },
  {
   "slug": "agent-bot",
@@ -825,7 +825,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 42,
-  "keptScripts": 1
+  "keptScripts": 2
  },
  {
   "slug": "ai-agent",
@@ -834,7 +834,7 @@
   "popups": 10,
   "sections": 4,
   "styles": 44,
-  "keptScripts": 2
+  "keptScripts": 3
  },
  {
   "slug": "security",
@@ -888,7 +888,7 @@
   "popups": 10,
   "sections": 6,
   "styles": 45,
-  "keptScripts": 2
+  "keptScripts": 3
  },
  {
   "slug": "industries__helpdesk-software-for-saas-companies",
@@ -933,7 +933,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 42,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "asset-management",
@@ -942,7 +942,7 @@
   "popups": 11,
   "sections": 5,
   "styles": 45,
-  "keptScripts": 1
+  "keptScripts": 2
  },
  {
   "slug": "helpdesk-security",
@@ -951,7 +951,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 42,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "legal-helpdesk",
@@ -960,7 +960,7 @@
   "popups": 10,
   "sections": 5,
   "styles": 44,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "it-help-desk",
@@ -969,7 +969,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 43,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "hr-helpdesk-software",
@@ -978,7 +978,7 @@
   "popups": 9,
   "sections": 4,
   "styles": 43,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "facility-management-helpdesk",
@@ -987,7 +987,7 @@
   "popups": 10,
   "sections": 5,
   "styles": 44,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "customer-support",
@@ -996,7 +996,7 @@
   "popups": 9,
   "sections": 5,
   "styles": 43,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "industries__school-helpdesk-software",
@@ -1005,7 +1005,7 @@
   "popups": 11,
   "sections": 4,
   "styles": 45,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "partner-program",
@@ -1014,7 +1014,7 @@
   "popups": 9,
   "sections": 4,
   "styles": 42,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "helpdesk-time-tracking",
@@ -1023,7 +1023,7 @@
   "popups": 10,
   "sections": 5,
   "styles": 44,
-  "keptScripts": 0
+  "keptScripts": 1
  },
  {
   "slug": "tools__ai-email-writer",
@@ -1032,7 +1032,7 @@
   "popups": 10,
   "sections": 0,
   "styles": 40,
-  "keptScripts": 1
+  "keptScripts": 2
  },
  {
   "slug": "glossary",
@@ -1267,5 +1267,14 @@
   "sections": 2,
   "styles": 40,
   "keptScripts": 1
+ },
+ {
+  "slug": "404",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
  }
 ]

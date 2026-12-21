@@ -1,0 +1,9 @@
+---
+// The theme's 404 page (Elementor "error-404" template), served as dist/404.html.
+import { getEntry } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+
+const entry = await getEntry('pages', '404');
+if (!entry) throw new Error('Missing 404 page content');
+---
+<PageLayout page={entry.data} />
