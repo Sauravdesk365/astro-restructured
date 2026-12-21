@@ -7,6 +7,15 @@ https://www.desk365.io/page-sitemap.xml), built with Astro and no CMS or WordPre
 - **Architecture & decisions:** [docs/DECISIONS.md](docs/DECISIONS.md)
 - **Deployment (S3 + CloudFront):** [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
 
+## Shareable preview
+Every push to `main` builds a preview and publishes it with GitHub Pages
+(`.github/workflows/pages.yml`): **https://sauravdesk365.github.io/desk365_astro/**
+
+The preview is the same site with three differences: it is served under `/desk365_astro/`
+(URLs are rebased by `scripts/preview-rebase.mjs`), it is `noindex` with a `Disallow: /`
+robots.txt so it never competes with www.desk365.io in search, and analytics/ads/cookie-banner
+tags are left out. Links to the blog go to the live site. Forms don't submit from the preview.
+
 ## Local development
 ```sh
 npm install

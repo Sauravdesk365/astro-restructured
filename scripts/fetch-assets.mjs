@@ -65,8 +65,11 @@ do {
     const isCss = local.endsWith('.css');
     if (missing[local]) continue;
     if (fs.existsSync(file)) {
-      if (isCss) localizeCss(fs.readFileSync(file, 'utf8'), remote); // re-register nested assets
-      continue;
+      if (!isCss) continue;
+      // A stored stylesheet is already localized; if it points at local files that are
+      // missing (e.g. an interrupted run), download it again to re-register them.
+      const refs = [...fs.readFileSync(file, 'utf8').matchAll(/url\(\s*['"]?(\/[^'")]+)/g)].map((m) => m[1].split(/[?#]/)[0]);
+      if (refs.every((r) => fs.existsSync(path.join(PUBLIC, decodeURIComponent(r))) || missing[r])) continue;
     }
     const res = await get(remote);
     if (!res.ok) {

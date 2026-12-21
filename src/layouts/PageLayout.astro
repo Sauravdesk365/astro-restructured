@@ -10,7 +10,11 @@ interface Props {
   page: CollectionEntry<'pages'>['data'];
 }
 const { page } = Astro.props;
-const { seo } = page;
+// Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
+const preview = process.env.PREVIEW === '1';
+const seo = preview
+  ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
+  : page.seo;
 ---
 <!doctype html>
 <html lang={seo.lang} dir={seo.dir} prefix="og: https://ogp.me/ns#">
@@ -26,9 +30,13 @@ const { seo } = page;
 		<Fragment set:html={page.headScripts.join('\n')} />
 	</head>
 	<body class={page.bodyClass}>
-		<!-- Google Tag Manager (noscript) -->
-		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5THKF8Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-		<!-- End Google Tag Manager (noscript) -->
+		{!preview && (
+			<>
+				<!-- Google Tag Manager (noscript) -->
+				<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5THKF8Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+				<!-- End Google Tag Manager (noscript) -->
+			</>
+		)}
 		{page.header && <ElementorTemplate name={page.header} current={page.current} />}
 		<Fragment set:html={pageBody(page.slug)} />
 		{page.footer && <ElementorTemplate name={page.footer} current={page.current} />}

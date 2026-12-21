@@ -1,7 +1,10 @@
 ---
 // Google Ads / Google Tag Manager tags and the CookieYes banner, as on the original site.
 // (The WordPress cookie-law-info plugin bridge is not carried over; see docs/DECISIONS.md.)
+// Left out of shareable preview builds (PREVIEW=1) so previews don't pollute tracking.
+const preview = process.env.PREVIEW === '1';
 ---
+{!preview && (<>
 <script is:inline>
 	  window.dataLayer = window.dataLayer || [];
 	  function gtag(){dataLayer.push(arguments);}
@@ -31,3 +34,4 @@ new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-5THKF8Z');</script>
+</>)}
