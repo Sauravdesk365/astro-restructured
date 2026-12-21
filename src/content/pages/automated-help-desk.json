@@ -1,0 +1,209 @@
+{
+  "slug": "automated-help-desk",
+  "path": "/automated-help-desk/",
+  "url": "https://www.desk365.io/automated-help-desk/",
+  "bodyClass": "wp-singular page-template-default page page-id-35592 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-35592",
+  "seo": {
+    "lang": "en-US",
+    "dir": "ltr",
+    "title": "Automated Help Desk Solution | Desk365",
+    "canonical": "https://www.desk365.io/automated-help-desk/",
+    "metas": [
+      {
+        "name": "description",
+        "content": "Desk365 is an automated help desk solution designed to streamline support operations by prioritizing and automatically assigning support tickets to the agents."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "article"
+      },
+      {
+        "property": "og:title",
+        "content": "Automated Help Desk Solution | Desk365"
+      },
+      {
+        "property": "og:description",
+        "content": "Desk365 is an automated help desk solution designed to streamline support operations by prioritizing and automatically assigning support tickets to the agents."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.desk365.io/automated-help-desk/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Desk365"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-12-21T06:40:40+00:00"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20820.png"
+      },
+      {
+        "property": "og:image:secure_url",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20820.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1402"
+      },
+      {
+        "property": "og:image:height",
+        "content": "935"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Desk365 automation rule editor"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Automated Help Desk Solution | Desk365"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Desk365 is an automated help desk solution designed to streamline support operations by prioritizing and automatically assigning support tickets to the agents."
+      },
+      {
+        "name": "twitter:site",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:creator",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20820.png"
+      },
+      {
+        "name": "twitter:label1",
+        "content": "Time to read"
+      },
+      {
+        "name": "twitter:data1",
+        "content": "4 minutes"
+      },
+      {
+        "name": "msapplication-TileImage",
+        "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+      }
+    ],
+    "alternates": [],
+    "prev": null,
+    "next": null
+  },
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/automated-help-desk/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/automated-help-desk/\",\"name\":\"Features-automation\"}}]}]}",
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What are automations in Desk365?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Desk365 automation allows you to define rules that automatically trigger actions when tickets are created, updated, or reach specific time-based conditions. This helps reduce manual work and ensures tickets are handled consistently.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"What can I automate in Desk365?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>You can automate ticket\\u00a0assignment, prioritization,\\u00a0notifications\\u00a0and status updates.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"How do rule executions work?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Automation rules are evaluated in order, and the first matching rule can be\\u00a0executed\\u00a0or all matching rules can run, depending on your configuration. You can reorder rules using drag and drop.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can I control how tickets are assigned to agents?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Desk365 supports round-robin and load-based assignment rules to distribute tickets evenly across agents or groups and prevent overload.<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Are automations suitable for small teams as well as large teams?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Absolutely. Automation helps small teams save time and scale efficiently, while larger teams\\u00a0benefit\\u00a0from consistency, workload balancing, and improved SLA adherence.\\u00a0<\\/p>\"}}]}"
+  ],
+  "hints": [
+    "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn.snitcher.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+    "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1024x607.png\" imagesrcset=\"/wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1024x607.png 1024w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-300x178.png 300w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-768x455.png 768w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-1536x910.png 1536w, /wp-content/uploads/2026/02/Asset-Types-and-Fields-1-2048x1213.png 2048w\" imagesizes=\"(max-width: 800px) 100vw, 800px\" fetchpriority=\"high\">",
+    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+  ],
+  "styles": [
+    "/css/inline/classic-theme-styles.css",
+    "/css/inline/global-styles.css",
+    "/css/theme/style.min.css",
+    "/css/theme/theme.min.css",
+    "/css/elementor/frontend.min.css",
+    "/css/elementor/post-55.css",
+    "/css/elementor/post-66787.css",
+    "/css/elementor/post-42245.css",
+    "/css/elementor/widget-image.min.css",
+    "/css/elementor-pro/sticky.min.css",
+    "/css/elementor/widget-icon-list.min.css",
+    "/css/elementor/widget-heading.min.css",
+    "/css/elementor/widget-divider.min.css",
+    "/css/elementor-pro/popup.min.css",
+    "/css/elementor/widget-video.min.css",
+    "/css/elementor/elementor-icons.min.css",
+    "/css/elementor/post-37610.css",
+    "/css/elementor/e-animation-grow.min.css",
+    "/css/elementor/widget-icon-box.min.css",
+    "/css/elementor/widget-counter.min.css",
+    "/css/elementor/widget-accordion.min.css",
+    "/css/elementor/post-35592.css",
+    "/css/elementor/post-42115.css",
+    "/css/elementor/post-38995.css",
+    "/css/elementor/post-46792.css",
+    "/css/elementor/post-43020.css",
+    "/css/elementor/post-43016.css",
+    "/css/elementor/post-42229.css",
+    "/css/elementor/post-42136.css",
+    "/css/elementor/post-42132.css",
+    "/css/elementor/post-42123.css",
+    "/css/fonts/roboto.css",
+    "/css/fonts/robotoslab.css",
+    "/css/fonts/montserrat.css",
+    "/css/fonts/inter.css",
+    "/css/elementor/fontawesome.min.css",
+    "/css/elementor/solid.min.css",
+    "/css/elementor/brands.min.css",
+    "/css/inline/snippet-afa4272537.css",
+    "/css/elementor/post-50023.css",
+    "/css/elementor/post-69696.css",
+    "/css/elementor/post-80588.css",
+    "/css/elementor/post-78872.css",
+    "/css/elementor/widget-spacer.min.css",
+    "/css/elementor/dialog.min.css"
+  ],
+  "animations": [],
+  "headScripts": [],
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "current": [],
+  "sections": [
+    "section-50023",
+    "section-63672",
+    "section-69696.v2",
+    "section-80588",
+    "section-78872"
+  ],
+  "popups": [
+    "popup-66787",
+    "popup-42245",
+    "popup-37610",
+    "popup-46792",
+    "popup-43020",
+    "popup-43016",
+    "popup-42229",
+    "popup-42136",
+    "popup-42132",
+    "popup-42123"
+  ],
+  "mainTag": "main"
+}

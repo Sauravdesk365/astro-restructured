@@ -1,0 +1,22 @@
+---
+// Rank Math SEO output carried over verbatim: title, meta, canonical, hreflang, JSON-LD.
+interface Props {
+  seo: {
+    title: string;
+    canonical: string | null;
+    metas: Record<string, string | undefined>[];
+    alternates: { hreflang: string; href: string }[];
+    prev: string | null;
+    next: string | null;
+  };
+  schema: string[];
+}
+const { seo, schema } = Astro.props;
+---
+<title>{seo.title}</title>
+{seo.metas.map((m) => (m.name ? <meta name={m.name} content={m.content} /> : <meta property={m.property} content={m.content} />))}
+{seo.canonical && <link rel="canonical" href={seo.canonical} />}
+{seo.prev && <link rel="prev" href={seo.prev} />}
+{seo.next && <link rel="next" href={seo.next} />}
+{seo.alternates.map((a) => <link rel="alternate" href={a.href} hreflang={a.hreflang} />)}
+{schema.map((json) => <script type="application/ld+json" set:html={json} />)}

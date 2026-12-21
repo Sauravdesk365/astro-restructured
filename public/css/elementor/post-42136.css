@@ -1,0 +1,72 @@
+.elementor-42136 .elementor-element.elementor-element-4062793d{padding:0px 0px 0px 0px;}.elementor-42136 .elementor-element.elementor-element-7bf7f911 > .elementor-element-populated, .elementor-42136 .elementor-element.elementor-element-7bf7f911 > .elementor-element-populated > .elementor-background-overlay, .elementor-42136 .elementor-element.elementor-element-7bf7f911 > .elementor-background-slideshow{border-radius:10px 10px 10px 10px;}.elementor-42136 .elementor-element.elementor-element-7bf7f911 > .elementor-element-populated{margin:15px 15px 15px 15px;--e-column-margin-right:15px;--e-column-margin-left:15px;padding:0px 0px 0px 0px;}.elementor-42136 .elementor-element.elementor-element-4560fa5c > .elementor-widget-container{padding:0px 0px 0px 0px;}#elementor-popup-modal-42136 .dialog-message{width:390px;height:auto;}#elementor-popup-modal-42136{justify-content:center;align-items:flex-start;}#elementor-popup-modal-42136 .dialog-widget-content{border-style:solid;border-width:2px 2px 2px 2px;border-color:#4E65E4;border-radius:10px 10px 10px 10px;box-shadow:0px 4px 8px 0px rgba(157, 159, 172, 0.4);margin:63px 0px 0px 500px;}/* Start custom CSS for html, class: .elementor-element-4560fa5c */.d365fc-card {
+    display: flex;
+    align-items: flex-start;
+    padding: 8px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    font-family: Roboto, Arial, sans-serif;
+    margin-bottom: 12px;
+}
+
+.d365fc-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.d365fc-icon {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+}
+
+.d365fc-icon img {
+    display: block;
+    width: 36px !important;
+    height: 36px !important;
+    object-fit: contain;
+}
+
+.d365fc-content {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.d365fc-title {
+    position: relative;
+    margin: 0;
+    padding: 0 24px 0 0;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;      /* was 19px */
+    color: #333333;
+}
+
+.d365fc-arrow {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    opacity: 0;
+    transform: translateY(-50%) rotate(0deg);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.d365fc-description {
+    margin: 2px 0 0;
+    font-size: 12px;
+    line-height: 16px;      /* was 18px */
+    color: #666666;
+}
+
+.d365fc-card:hover {
+    background-color: #EBEDF8;
+}
+
+.d365fc-card:hover .d365fc-arrow {
+    opacity: 1;
+    transform: translateY(-50%) rotate(-45deg);
+}/* End custom CSS */

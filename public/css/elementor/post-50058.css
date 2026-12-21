@@ -1,0 +1,41 @@
+.elementor-50058 .elementor-element.elementor-element-57445789.elementor-column > .elementor-widget-wrap{justify-content:flex-end;}.elementor-50058 .elementor-element.elementor-element-57445789 > .elementor-element-populated{padding:0px 4px 0px 0px;}.elementor-50058 .elementor-element.elementor-element-4761b096 .elementor-button{background-color:#82B212;font-family:"Roboto";font-size:16px;font-weight:600;fill:var( --e-global-color-c23bdaa );color:var( --e-global-color-c23bdaa );border-style:solid;border-width:3px 3px 3px 3px;border-color:#82B212;padding:15px 20px 15px 20px;}.elementor-50058 .elementor-element.elementor-element-4761b096 .elementor-button:hover, .elementor-50058 .elementor-element.elementor-element-4761b096 .elementor-button:focus{background-color:#567315;color:var( --e-global-color-c23bdaa );border-color:#567315;}.elementor-50058 .elementor-element.elementor-element-4761b096{width:auto;max-width:auto;z-index:2;}.elementor-50058 .elementor-element.elementor-element-4761b096 > .elementor-widget-container{margin:0% 0% 0% 0%;}.elementor-50058 .elementor-element.elementor-element-4761b096 .elementor-button:hover svg, .elementor-50058 .elementor-element.elementor-element-4761b096 .elementor-button:focus svg{fill:var( --e-global-color-c23bdaa );}.elementor-50058 .elementor-element.elementor-element-4fbacc37 > .elementor-element-populated{padding:0px 0px 0px 4px;}.elementor-50058 .elementor-element.elementor-element-2aa44219 .elementor-button{background-color:var( --e-global-color-c23bdaa );font-family:"Roboto";font-size:16px;font-weight:600;fill:#82B212;color:#82B212;border-style:solid;border-width:0px 0px 0px 0px;border-color:#82B212;border-radius:5px 5px 5px 5px;padding:16px 28px 16px 28px;}.elementor-50058 .elementor-element.elementor-element-2aa44219 .elementor-button:hover, .elementor-50058 .elementor-element.elementor-element-2aa44219 .elementor-button:focus{background-color:var( --e-global-color-c23bdaa );color:#82B212;}.elementor-50058 .elementor-element.elementor-element-2aa44219{width:auto;max-width:auto;z-index:2;}.elementor-50058 .elementor-element.elementor-element-2aa44219 > .elementor-widget-container{margin:0% 0% 0% 0%;}.elementor-50058 .elementor-element.elementor-element-2aa44219 .elementor-button:hover svg, .elementor-50058 .elementor-element.elementor-element-2aa44219 .elementor-button:focus svg{fill:#82B212;}@media(max-width:1024px){.elementor-50058 .elementor-element.elementor-element-4761b096 > .elementor-widget-container{margin:0px 04px 0px 0px;}.elementor-50058 .elementor-element.elementor-element-2aa44219 > .elementor-widget-container{margin:0px 0px 0px 04px;}}@media(max-width:767px){.elementor-50058 .elementor-element.elementor-element-57445789.elementor-column > .elementor-widget-wrap{justify-content:center;}.elementor-50058 .elementor-element.elementor-element-4761b096 > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-50058 .elementor-element.elementor-element-4fbacc37.elementor-column > .elementor-widget-wrap{justify-content:center;}.elementor-50058 .elementor-element.elementor-element-4fbacc37 > .elementor-element-populated{padding:8px 0px 0px 0px;}.elementor-50058 .elementor-element.elementor-element-2aa44219 > .elementor-widget-container{margin:0px 0px 0px 0px;}}/* Start custom CSS for button, class: .elementor-element-2aa44219 */#bupr {
+    border: 2px solid #82B212;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border 0.1s, font-weight 0.1s, border-radius 0.1s;
+    position: relative; /* Add this */
+    color : #82B212 !important;
+margin-right: 1px !important;
+    
+}
+
+
+
+#bupr::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    transition: border 0.1s;
+    pointer-events: none;
+}
+
+#bupr .elementor-button-text {
+    font-weight: 500 !important;
+    color: #82B212 !important; 
+    
+}
+
+#bupr:hover::after {
+    border-color: #82B212;
+    border-width: 3px;
+}
+
+#bupr:hover .elementor-button-text {
+    font-weight: 600 !important;
+    color: #82B212 !important;
+}/* End custom CSS */

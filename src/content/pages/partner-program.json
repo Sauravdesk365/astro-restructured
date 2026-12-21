@@ -1,0 +1,198 @@
+{
+  "slug": "partner-program",
+  "path": "/partner-program/",
+  "url": "https://www.desk365.io/partner-program/",
+  "bodyClass": "wp-singular page-template page-template-elementor_header_footer page page-id-3793 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-template-full-width elementor-kit-55 elementor-page elementor-page-3793",
+  "seo": {
+    "lang": "en-US",
+    "dir": "ltr",
+    "title": "Desk365 Partner Program | Join Us",
+    "canonical": "https://www.desk365.io/partner-program/",
+    "metas": [
+      {
+        "name": "description",
+        "content": "Sign up for our partner program and enjoy one-time commission and recurring commissions. Don't miss out."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "article"
+      },
+      {
+        "property": "og:title",
+        "content": "Desk365 Partner Program | Join Us"
+      },
+      {
+        "property": "og:description",
+        "content": "Sign up for our partner program and enjoy one-time commission and recurring commissions. Don't miss out."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.desk365.io/partner-program/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Desk365"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-11-25T10:27:05+00:00"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/03/image-340.png"
+      },
+      {
+        "property": "og:image:secure_url",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/03/image-340.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1440"
+      },
+      {
+        "property": "og:image:height",
+        "content": "740"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Concurrent logo"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Desk365 Partner Program | Join Us"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Sign up for our partner program and enjoy one-time commission and recurring commissions. Don't miss out."
+      },
+      {
+        "name": "twitter:site",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:creator",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/03/image-340.png"
+      },
+      {
+        "name": "twitter:label1",
+        "content": "Time to read"
+      },
+      {
+        "name": "twitter:data1",
+        "content": "1 minute"
+      },
+      {
+        "name": "msapplication-TileImage",
+        "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+      }
+    ],
+    "alternates": [],
+    "prev": null,
+    "next": null
+  },
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/partner-program/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/partner-program/\",\"name\":\"Partner Program\"}}]}]}",
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is the Desk365 Partner Program?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>The Desk365 Partner Program enables resellers, consultants, and technology companies to sell, integrate, and implement Desk365 while earning recurring revenue.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Who can join the Desk365 Partner Program?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Managed service providers, Microsoft partners, IT consultants, SaaS vendors, and system integrators can join the Desk365 Partner Program.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Do partners receive revenue sharing?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Desk365 partners can earn revenue through license sales, implementation services, and ongoing customer support offerings.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does Desk365 support technology integrations?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Technology partners can build integrations with Desk365 to create joint solutions for customers.\\u00a0<\\/p>\"}}]}"
+  ],
+  "hints": [
+    "<link href=\"https://www.gstatic.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.google.com\" rel=\"dns-prefetch\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2024/10/Group-192.webp\" fetchpriority=\"high\">",
+    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+  ],
+  "styles": [
+    "/css/inline/classic-theme-styles.css",
+    "/css/inline/global-styles.css",
+    "/css/theme/style.min.css",
+    "/css/theme/theme.min.css",
+    "/css/elementor/frontend.min.css",
+    "/css/elementor/post-55.css",
+    "/css/elementor/post-66787.css",
+    "/css/elementor/post-42245.css",
+    "/css/elementor/widget-image.min.css",
+    "/css/elementor-pro/sticky.min.css",
+    "/css/elementor/widget-icon-list.min.css",
+    "/css/elementor/widget-heading.min.css",
+    "/css/elementor/widget-divider.min.css",
+    "/css/elementor-pro/popup.min.css",
+    "/css/elementor/widget-video.min.css",
+    "/css/elementor/elementor-icons.min.css",
+    "/css/elementor/widget-icon-box.min.css",
+    "/css/elementor/widget-spacer.min.css",
+    "/css/elementor-pro/widget-form.min.css",
+    "/css/elementor/widget-accordion.min.css",
+    "/css/elementor/post-3793.css",
+    "/css/elementor/post-42115.css",
+    "/css/elementor/post-38995.css",
+    "/css/elementor/post-46792.css",
+    "/css/elementor/post-43020.css",
+    "/css/elementor/post-43016.css",
+    "/css/elementor/post-42229.css",
+    "/css/elementor/post-42136.css",
+    "/css/elementor/post-42132.css",
+    "/css/elementor/post-42123.css",
+    "/css/fonts/roboto.css",
+    "/css/fonts/robotoslab.css",
+    "/css/fonts/montserrat.css",
+    "/css/fonts/inter.css",
+    "/css/elementor/fontawesome.min.css",
+    "/css/elementor/solid.min.css",
+    "/css/elementor/brands.min.css",
+    "/css/inline/snippet-afa4272537.css",
+    "/css/elementor/post-69696.css",
+    "/css/elementor/post-80588.css",
+    "/css/elementor/post-78872.css",
+    "/css/elementor/dialog.min.css"
+  ],
+  "animations": [],
+  "headScripts": [],
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "current": [],
+  "sections": [
+    "section-63672",
+    "section-69696.v2",
+    "section-80588",
+    "section-78872"
+  ],
+  "popups": [
+    "popup-66787",
+    "popup-42245",
+    "popup-46792",
+    "popup-43020",
+    "popup-43016",
+    "popup-42229",
+    "popup-42136",
+    "popup-42132",
+    "popup-42123"
+  ],
+  "mainTag": "div"
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "ai-end-user-notice",
+  "path": "/ai-end-user-notice/",
+  "url": "https://www.desk365.io/ai-end-user-notice/",
+  "bodyClass": "wp-singular page-template-default page page-id-81106 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-81106",
+  "seo": {
+    "lang": "en-US",
+    "dir": "ltr",
+    "title": "AI End-user Notice | Desk365",
+    "canonical": "https://www.desk365.io/ai-end-user-notice/",
+    "metas": [
+      {
+        "name": "description",
+        "content": "Read the Desk365 AI End-user Notice explaining how AI features generate responses, their limitations, and how your data is handled."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "article"
+      },
+      {
+        "property": "og:title",
+        "content": "AI End-user Notice | Desk365"
+      },
+      {
+        "property": "og:description",
+        "content": "Read the Desk365 AI End-user Notice explaining how AI features generate responses, their limitations, and how your data is handled."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.desk365.io/ai-end-user-notice/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Desk365"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-12-01T16:37:56+00:00"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+      },
+      {
+        "property": "og:image:secure_url",
+        "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "875"
+      },
+      {
+        "property": "og:image:height",
+        "content": "875"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Data security illustration"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "AI End-user Notice | Desk365"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Read the Desk365 AI End-user Notice explaining how AI features generate responses, their limitations, and how your data is handled."
+      },
+      {
+        "name": "twitter:site",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:creator",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+      },
+      {
+        "name": "twitter:label1",
+        "content": "Time to read"
+      },
+      {
+        "name": "twitter:data1",
+        "content": "1 minute"
+      },
+      {
+        "name": "msapplication-TileImage",
+        "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+      }
+    ],
+    "alternates": [],
+    "prev": null,
+    "next": null
+  },
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/ai-end-user-notice/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/ai-end-user-notice/\",\"name\":\"ai-end-user-notice\"}}]}]}"
+  ],
+  "hints": [
+    "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+    "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2024/04/Mega-menu-icons-53-768x768.png\" imagesrcset=\"/wp-content/uploads/2024/04/Mega-menu-icons-53-768x768.png 768w, /wp-content/uploads/2024/04/Mega-menu-icons-53-300x300.png 300w, /wp-content/uploads/2024/04/Mega-menu-icons-53-150x150.png 150w, /wp-content/uploads/2024/04/Mega-menu-icons-53.png 875w\" imagesizes=\"(max-width: 768px) 100vw, 768px\" fetchpriority=\"high\">",
+    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+  ],
+  "styles": [
+    "/css/inline/classic-theme-styles.css",
+    "/css/inline/global-styles.css",
+    "/css/theme/style.min.css",
+    "/css/theme/theme.min.css",
+    "/css/elementor/frontend.min.css",
+    "/css/elementor/post-55.css",
+    "/css/elementor/post-66787.css",
+    "/css/elementor/post-42245.css",
+    "/css/elementor/widget-image.min.css",
+    "/css/elementor-pro/sticky.min.css",
+    "/css/elementor/widget-icon-list.min.css",
+    "/css/elementor/widget-heading.min.css",
+    "/css/elementor/widget-divider.min.css",
+    "/css/elementor-pro/popup.min.css",
+    "/css/elementor/widget-video.min.css",
+    "/css/elementor/elementor-icons.min.css",
+    "/css/elementor/post-81106.css",
+    "/css/elementor/post-42115.css",
+    "/css/elementor/post-38995.css",
+    "/css/elementor/post-46792.css",
+    "/css/elementor/post-43020.css",
+    "/css/elementor/post-43016.css",
+    "/css/elementor/post-42229.css",
+    "/css/elementor/post-42136.css",
+    "/css/elementor/post-42132.css",
+    "/css/elementor/post-42123.css",
+    "/css/fonts/roboto.css",
+    "/css/fonts/robotoslab.css",
+    "/css/fonts/montserrat.css",
+    "/css/fonts/inter.css",
+    "/css/elementor/fontawesome.min.css",
+    "/css/elementor/solid.min.css",
+    "/css/elementor/brands.min.css",
+    "/css/inline/snippet-afa4272537.css",
+    "/css/elementor/dialog.min.css"
+  ],
+  "animations": [],
+  "headScripts": [],
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "current": [],
+  "sections": [],
+  "popups": [
+    "popup-66787",
+    "popup-42245",
+    "popup-46792",
+    "popup-43020",
+    "popup-43016",
+    "popup-42229",
+    "popup-42136",
+    "popup-42132",
+    "popup-42123"
+  ],
+  "mainTag": "main"
+}

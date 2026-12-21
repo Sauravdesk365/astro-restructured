@@ -1,0 +1,29 @@
+.elementor-45867 .elementor-element.elementor-element-4a35bdb5 > .elementor-container{max-width:500px;}.elementor-45867 .elementor-element.elementor-element-4a35bdb5{padding:80px 0px 50px 0px;}.elementor-45867 .elementor-element.elementor-element-6a052733:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap, .elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#282C81;}.elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-element-populated{border-style:solid;border-width:3px 3px 3px 3px;border-color:#B7B9E4;transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:40px 24px 30px 24px;}.elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-element-populated, .elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-element-populated > .elementor-background-overlay, .elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-background-slideshow{border-radius:16px 16px 16px 16px;}.elementor-45867 .elementor-element.elementor-element-6a052733 > .elementor-element-populated > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-45867 .elementor-element.elementor-element-236ed664 > .elementor-widget-container{padding:0px 0px 0px 0px;}body:not(.rtl) .elementor-45867 .elementor-element.elementor-element-236ed664{left:-0.667px;}body.rtl .elementor-45867 .elementor-element.elementor-element-236ed664{right:-0.667px;}.elementor-45867 .elementor-element.elementor-element-236ed664{top:-60px;}.elementor-45867 .elementor-element.elementor-element-236ed664 img{width:22%;}.elementor-45867 .elementor-element.elementor-element-e8acbe9 > .elementor-widget-container{padding:10px 0px 5px 0px;}.elementor-45867 .elementor-element.elementor-element-e8acbe9{text-align:start;}.elementor-45867 .elementor-element.elementor-element-e8acbe9 .elementor-heading-title{font-family:"Roboto";font-size:22px;font-weight:700;line-height:32px;color:#E5E7FF;}.elementor-45867 .elementor-element.elementor-element-2342f5f4 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-45867 .elementor-element.elementor-element-2342f5f4{text-align:start;font-family:"Roboto";font-size:16px;font-weight:400;line-height:24px;color:#C6CBFE;}.elementor-45867 .elementor-element.elementor-element-44f937f6 > .elementor-element-populated{padding:0px 0px 0px 0px;}.elementor-45867 .elementor-element.elementor-element-373aed40 > .elementor-widget-container{margin:0px 0px -10px 0px;}.elementor-45867 .elementor-element.elementor-element-373aed40{text-align:start;}.elementor-45867 .elementor-element.elementor-element-373aed40 .elementor-heading-title{font-family:"Roboto";font-size:16px;font-weight:600;color:#E5E7FF;}.elementor-45867 .elementor-element.elementor-element-3c374ed9 > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-45867 .elementor-element.elementor-element-3c374ed9{text-align:start;}.elementor-45867 .elementor-element.elementor-element-3c374ed9 .elementor-heading-title{font-family:"Inter";font-size:13px;font-weight:300;color:#E5E7FF;}.elementor-45867 .elementor-element.elementor-element-51378b4b > .elementor-element-populated{padding:0px 0px 0px 0px;}.elementor-45867 .elementor-element.elementor-element-2de230f > .elementor-widget-container{margin:0px 0px -10px 0px;}.elementor-45867 .elementor-element.elementor-element-2de230f{text-align:end;}.elementor-45867 .elementor-element.elementor-element-2de230f .elementor-heading-title{font-family:"Roboto";font-size:16px;font-weight:300;color:#E5E7FF80;}.elementor-45867 .elementor-element.elementor-element-7b4a42f2 > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-45867 .elementor-element.elementor-element-7b4a42f2{text-align:end;}.elementor-45867 .elementor-element.elementor-element-7b4a42f2 .elementor-heading-title{font-family:"Inter";font-size:13px;font-weight:300;color:#E5E7FF;}@media(max-width:767px){.elementor-45867 .elementor-element.elementor-element-44f937f6{width:50%;}.elementor-45867 .elementor-element.elementor-element-51378b4b{width:50%;}}/* Start custom CSS for image, class: .elementor-element-236ed664 */.elementor-45867 .elementor-element.elementor-element-236ed664 img {
+    border-radius: 0%; /* Ensure the image is round */
+    filter: drop-shadow(0px 4px 32px rgba(255, 255, 255, 0.35));
+}/* End custom CSS */
+/* Start custom CSS for heading, class: .elementor-element-e8acbe9 */#testim:hover {
+    color: #D67557;
+}/* End custom CSS */
+/* Start custom CSS for text-editor, class: .elementor-element-2342f5f4 */#expand-link {
+    cursor: pointer;
+    text-decoration: underline; /* Ensures text is underlined, making it clear it's clickable */
+    display: block; /* Changes display to block to make it start on a new line */
+    color: #e5e7ff; /* Light blue color for the link */
+    font-weight: 500;
+    margin-top: 0; /* Removes any default top margin */
+    padding-top: 0; /* Ensures there's no padding adding space */
+}
+
+p {
+    margin-bottom: 0; /* Removes default bottom margin from paragraphs */
+}
+
+
+
+.elementor-45867 .elementor-element.elementor-element-2342f5f4 {
+    min-height: 218px; /* This needs to be assigned to a specific class or ID */
+}/* End custom CSS */
+/* Start custom CSS for heading, class: .elementor-element-3c374ed9 */.elementor-45867 .elementor-element.elementor-element-3c374ed9 {
+    min-height: 26px;
+}/* End custom CSS */

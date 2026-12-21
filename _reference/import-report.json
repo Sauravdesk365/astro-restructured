@@ -1,0 +1,1271 @@
+[
+ {
+  "slug": "home",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 4,
+  "styles": 42,
+  "keptScripts": 4
+ },
+ {
+  "slug": "round-robin-ticket-assignment",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 1
+ },
+ {
+  "slug": "pricing",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 1,
+  "styles": 44,
+  "keptScripts": 4
+ },
+ {
+  "slug": "faq",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 2
+ },
+ {
+  "slug": "automated-help-desk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 5,
+  "styles": 45,
+  "keptScripts": 0
+ },
+ {
+  "slug": "features",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 41,
+  "keptScripts": 1
+ },
+ {
+  "slug": "changelog-2026",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
+ },
+ {
+  "slug": "tikit-alternative",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 11,
+  "styles": 52,
+  "keptScripts": 0
+ },
+ {
+  "slug": "helprace-alternative",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 8,
+  "styles": 50,
+  "keptScripts": 0
+ },
+ {
+  "slug": "kayako-alternative",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 8,
+  "styles": 50,
+  "keptScripts": 0
+ },
+ {
+  "slug": "black-friday-offer",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 42,
+  "keptScripts": 4
+ },
+ {
+  "slug": "glossary__email-forwarding",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-fetching",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-notification",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-support",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-templates",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-ticketing",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__email-transcript",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__access-control",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__activity-log",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent-activity",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent-interaction",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__automations",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__backlog-tickets",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__billing-history",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent-collision",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent-escalation",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__agent-portal",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__api",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__average-first-response-time",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__average-resolution-time",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__average-time-taken-by-agents",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__channel",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__customer-portal",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__customer-satisfaction-survey-csat",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__escalation-management",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__exporting-tickets",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__first-call-resolution",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__first-contact-resolution-rate",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__help-desk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__knowledge-base",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__merge-tickets",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__multi-brand-helpdesk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__self-service",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__service-level-agreement",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__ticket-escalation",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "customers__concurrent",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__mmro",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__cmcfc",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__intech",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__tuttnauer",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__hpsc",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__cckeys",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__toleco",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__cts-uk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__desk365",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__omest",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__azured",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__spendcare",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__qsure",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "customers__jdatsg",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 1
+ },
+ {
+  "slug": "desk365-review-methodology",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
+ },
+ {
+  "slug": "changelog-2025",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
+ },
+ {
+  "slug": "changelog-2024",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 36,
+  "keptScripts": 2
+ },
+ {
+  "slug": "jp",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "ko",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "cn",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "pl",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "sv",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "pt",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "pt-br",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "es-latam",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "it",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "fr",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "es",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "nl",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "industries__msp",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 11,
+  "sections": 5,
+  "styles": 46,
+  "keptScripts": 0
+ },
+ {
+  "slug": "de",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 39,
+  "keptScripts": 5
+ },
+ {
+  "slug": "microsoft-teams-integration",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 4,
+  "styles": 44,
+  "keptScripts": 2
+ },
+ {
+  "slug": "microsoft-entra-id-sync-sso",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 43,
+  "keptScripts": 0
+ },
+ {
+  "slug": "microsoft-intune-integration",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 43,
+  "keptScripts": 0
+ },
+ {
+  "slug": "ai-end-user-notice",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 35,
+  "keptScripts": 0
+ },
+ {
+  "slug": "sub-processors",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 36,
+  "keptScripts": 0
+ },
+ {
+  "slug": "ai-add-on-terms",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 35,
+  "keptScripts": 0
+ },
+ {
+  "slug": "privacy-policy",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 35,
+  "keptScripts": 0
+ },
+ {
+  "slug": "dpa",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 35,
+  "keptScripts": 0
+ },
+ {
+  "slug": "terms-of-service",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 35,
+  "keptScripts": 0
+ },
+ {
+  "slug": "support-bot",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 42,
+  "keptScripts": 1
+ },
+ {
+  "slug": "microsoft-teams-ai-agent",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 42,
+  "keptScripts": 1
+ },
+ {
+  "slug": "agent-bot",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 42,
+  "keptScripts": 1
+ },
+ {
+  "slug": "ai-agent",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 4,
+  "styles": 44,
+  "keptScripts": 2
+ },
+ {
+  "slug": "security",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "about",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "pylon-alternatives",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 38,
+  "keptScripts": 1
+ },
+ {
+  "slug": "wsdesk-alternative",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 3,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "faveo-helpdesk-alternatives",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 38,
+  "keptScripts": 0
+ },
+ {
+  "slug": "knowledge-base",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 6,
+  "styles": 45,
+  "keptScripts": 2
+ },
+ {
+  "slug": "industries__helpdesk-software-for-saas-companies",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 3,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "customers",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 3,
+  "styles": 39,
+  "keptScripts": 0
+ },
+ {
+  "slug": "alternatives",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "videos",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 38,
+  "keptScripts": 0
+ },
+ {
+  "slug": "contact-management",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "asset-management",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 11,
+  "sections": 5,
+  "styles": 45,
+  "keptScripts": 1
+ },
+ {
+  "slug": "helpdesk-security",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "legal-helpdesk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 5,
+  "styles": 44,
+  "keptScripts": 0
+ },
+ {
+  "slug": "it-help-desk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 43,
+  "keptScripts": 0
+ },
+ {
+  "slug": "hr-helpdesk-software",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 4,
+  "styles": 43,
+  "keptScripts": 0
+ },
+ {
+  "slug": "facility-management-helpdesk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 5,
+  "styles": 44,
+  "keptScripts": 0
+ },
+ {
+  "slug": "customer-support",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 5,
+  "styles": 43,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__school-helpdesk-software",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 11,
+  "sections": 4,
+  "styles": 45,
+  "keptScripts": 0
+ },
+ {
+  "slug": "partner-program",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 4,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "helpdesk-time-tracking",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 5,
+  "styles": 44,
+  "keptScripts": 0
+ },
+ {
+  "slug": "tools__ai-email-writer",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 0,
+  "styles": 40,
+  "keptScripts": 1
+ },
+ {
+  "slug": "glossary",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 38,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-travel-hospitality",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 3,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-telecom",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-retail",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-real-estate",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-oil-and-energy",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-non-profit-ngo",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-manufacturing-industry",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-logistics",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 14,
+  "sections": 2,
+  "styles": 47,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-insurance-companies",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-government-organization",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-e-commerce",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-banking-and-finance",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 1,
+  "styles": 41,
+  "keptScripts": 0
+ },
+ {
+  "slug": "sales-management-helpdesk",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 12,
+  "sections": 1,
+  "styles": 45,
+  "keptScripts": 0
+ },
+ {
+  "slug": "industries__helpdesk-software-for-healthcare",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 42,
+  "keptScripts": 0
+ },
+ {
+  "slug": "glossary__net-promoter-score",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "sla-management",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 1
+ },
+ {
+  "slug": "glossary__advanced-web-form",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 37,
+  "keptScripts": 0
+ },
+ {
+  "slug": "draft-with-ai",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 1
+ },
+ {
+  "slug": "contact",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 0,
+  "styles": 38,
+  "keptScripts": 0
+ },
+ {
+  "slug": "help-desk-customization",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 41,
+  "keptScripts": 1
+ },
+ {
+  "slug": "request-demo",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 37,
+  "keptScripts": 1
+ },
+ {
+  "slug": "change-approval-management",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "helpdesk-notifications",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 9,
+  "sections": 2,
+  "styles": 39,
+  "keptScripts": 1
+ },
+ {
+  "slug": "watcher-and-share-to-features",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 11,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 0
+ },
+ {
+  "slug": "helpdesk-reporting-analytics",
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "popups": 10,
+  "sections": 2,
+  "styles": 40,
+  "keptScripts": 1
+ }
+]

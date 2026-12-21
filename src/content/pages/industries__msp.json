@@ -1,0 +1,210 @@
+{
+  "slug": "industries__msp",
+  "path": "/industries/msp/",
+  "url": "https://www.desk365.io/industries/msp/",
+  "bodyClass": "wp-singular page-template-default page page-id-41289 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41289",
+  "seo": {
+    "lang": "en-US",
+    "dir": "ltr",
+    "title": "Helpdesk Software for MSPs | Desk365",
+    "canonical": "https://www.desk365.io/industries/msp/",
+    "metas": [
+      {
+        "name": "description",
+        "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "article"
+      },
+      {
+        "property": "og:title",
+        "content": "Helpdesk Software for MSPs | Desk365"
+      },
+      {
+        "property": "og:description",
+        "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.desk365.io/industries/msp/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Desk365"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-12-15T10:45:31+00:00"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+      },
+      {
+        "property": "og:image:secure_url",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "519"
+      },
+      {
+        "property": "og:image:height",
+        "content": "470"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Managed service provider illustration"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Helpdesk Software for MSPs | Desk365"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+      },
+      {
+        "name": "twitter:site",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:creator",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+      },
+      {
+        "name": "twitter:label1",
+        "content": "Time to read"
+      },
+      {
+        "name": "twitter:data1",
+        "content": "3 minutes"
+      },
+      {
+        "name": "msapplication-TileImage",
+        "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+      }
+    ],
+    "alternates": [],
+    "prev": null,
+    "next": null
+  },
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/industries/msp/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/industries/msp/\",\"name\":\"Helpdesk for MSPs\"}}]}]}",
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can Desk365 manage multiple clients?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span class=\\\"TextRun SCXW176373589 BCX8\\\" lang=\\\"EN-US\\\" xml:lang=\\\"EN-US\\\" data-contrast=\\\"none\\\"><span class=\\\"NormalTextRun SCXW176373589 BCX8\\\">Yes. Organize tickets by customer,\\u00a0<\\/span><span class=\\\"NormalTextRun SCXW176373589 BCX8\\\">maintain<\\/span><span class=\\\"NormalTextRun SCXW176373589 BCX8\\\">\\u00a0separate contacts and companies, and configure customer-specific workflows, SLAs, and automation rules from a single helpdesk.<\\/span><\\/span><span class=\\\"EOP Selected SCXW176373589 BCX8\\\" data-ccp-props=\\\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\\\">\\u00a0<\\/span><\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can each customer have different SLA policies?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span class=\\\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW45757700 BCX8\\\">Absolutely<\\/span><span class=\\\"NormalTextRun SCXW45757700 BCX8\\\">. Configure unique response and\\u00a0<\\/span><span class=\\\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW45757700 BCX8\\\">resolution<\\/span><span class=\\\"NormalTextRun SCXW45757700 BCX8\\\">\\u00a0targets, escalation rules, business hours, and priorities for every customer or managed service contract.<\\/span><\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can Desk365 automate repetitive support tasks?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span class=\\\"TextRun SCXW109971271 BCX8\\\" lang=\\\"EN-US\\\" xml:lang=\\\"EN-US\\\" data-contrast=\\\"none\\\"><span class=\\\"NormalTextRun SCXW109971271 BCX8\\\">Yes. Automate ticket routing, technician assignment, notifications, approvals, escalations, recurring tickets, and workflow actions to improve efficiency.<\\/span><\\/span><span class=\\\"EOP Selected SCXW109971271 BCX8\\\" data-ccp-props=\\\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\\\">\\u00a0<\\/span><\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can multiple technicians collaborate on tickets?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span class=\\\"TextRun SCXW159346616 BCX8\\\" lang=\\\"EN-US\\\" xml:lang=\\\"EN-US\\\" data-contrast=\\\"none\\\"><span class=\\\"NormalTextRun SCXW159346616 BCX8\\\">Yes. Assign tickets across teams, collaborate using private notes, share ownership, and\\u00a0<\\/span><span class=\\\"NormalTextRun SCXW159346616 BCX8\\\">maintain<\\/span><span class=\\\"NormalTextRun SCXW159346616 BCX8\\\">\\u00a0a complete audit trail for every customer interaction.<\\/span><\\/span><span class=\\\"EOP Selected SCXW159346616 BCX8\\\" data-ccp-props=\\\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\\\">\\u00a0<\\/span><\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does Desk365 integrate with our existing tools?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span class=\\\"TextRun SCXW248807982 BCX8\\\" lang=\\\"EN-US\\\" xml:lang=\\\"EN-US\\\" data-contrast=\\\"none\\\"><span class=\\\"NormalTextRun SCXW248807982 BCX8\\\">Yes. Desk365 integrates with Microsoft Teams, Microsoft 365, Microsoft Entra ID, Power Automate, Zapier, and REST APIs, making it easy to fit into your existing MSP technology stack.<\\/span><\\/span><span class=\\\"EOP Selected SCXW248807982 BCX8\\\" data-ccp-props=\\\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:240,&quot;335559739&quot;:240}\\\">\\u00a0<\\/span><\\/p>\"}}]}"
+  ],
+  "hints": [
+    "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+    "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2026/08/Frame-21550.png\" imagesrcset=\"/wp-content/uploads/2026/08/Frame-21550.png 519w, /wp-content/uploads/2026/08/Frame-21550-300x272.png 300w\" imagesizes=\"(max-width: 519px) 100vw, 519px\" fetchpriority=\"high\">",
+    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+  ],
+  "styles": [
+    "/css/inline/classic-theme-styles.css",
+    "/css/inline/global-styles.css",
+    "/css/theme/style.min.css",
+    "/css/theme/theme.min.css",
+    "/css/elementor/frontend.min.css",
+    "/css/elementor/post-55.css",
+    "/css/elementor/post-66787.css",
+    "/css/elementor/post-42245.css",
+    "/css/elementor/widget-image.min.css",
+    "/css/elementor-pro/sticky.min.css",
+    "/css/elementor/widget-icon-list.min.css",
+    "/css/elementor/widget-heading.min.css",
+    "/css/elementor/widget-divider.min.css",
+    "/css/elementor-pro/popup.min.css",
+    "/css/elementor/widget-video.min.css",
+    "/css/elementor/elementor-icons.min.css",
+    "/css/elementor/post-69786.css",
+    "/css/elementor/post-43016.css",
+    "/css/elementor/post-62193.css",
+    "/css/elementor/e-animation-grow.min.css",
+    "/css/elementor/widget-icon-box.min.css",
+    "/css/elementor/widget-accordion.min.css",
+    "/css/elementor/post-41289.css",
+    "/css/elementor/post-42115.css",
+    "/css/elementor/post-38995.css",
+    "/css/elementor/post-46792.css",
+    "/css/elementor/post-43020.css",
+    "/css/elementor/post-42229.css",
+    "/css/elementor/post-42136.css",
+    "/css/elementor/post-42132.css",
+    "/css/elementor/post-42123.css",
+    "/css/fonts/roboto.css",
+    "/css/fonts/robotoslab.css",
+    "/css/fonts/montserrat.css",
+    "/css/fonts/inter.css",
+    "/css/elementor/fontawesome.min.css",
+    "/css/elementor/solid.min.css",
+    "/css/elementor/brands.min.css",
+    "/css/inline/snippet-afa4272537.css",
+    "/css/elementor/post-50023.css",
+    "/css/elementor/post-81905.css",
+    "/css/elementor/post-69696.css",
+    "/css/elementor/post-80588.css",
+    "/css/elementor/post-78872.css",
+    "/css/elementor/widget-spacer.min.css",
+    "/css/elementor/dialog.min.css"
+  ],
+  "animations": [],
+  "headScripts": [],
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "current": [],
+  "sections": [
+    "section-50023",
+    "section-81905",
+    "section-69696.v2",
+    "section-80588",
+    "section-78872"
+  ],
+  "popups": [
+    "popup-66787",
+    "popup-42245",
+    "popup-69786",
+    "popup-43016",
+    "popup-62193",
+    "popup-46792",
+    "popup-43020",
+    "popup-42229",
+    "popup-42136",
+    "popup-42132",
+    "popup-42123"
+  ],
+  "mainTag": "main"
+}

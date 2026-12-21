@@ -1,0 +1,14 @@
+.elementor-46044 .elementor-element.elementor-element-78ad3923 > .elementor-container{max-width:1150px;}.elementor-46044 .elementor-element.elementor-element-78ad3923{padding:40px 0px 10px 0px;}.elementor-46044 .elementor-element.elementor-element-623e56d3 > .elementor-element-populated{padding:0px 0px 0px 0px;}.elementor-46044 .elementor-element.elementor-element-608d00e .swiper-pagination-bullet-active, .elementor-46044 .elementor-element.elementor-element-608d00e .swiper-pagination-progressbar-fill{background-color:#282C81;}.elementor-46044 .elementor-element.elementor-element-608d00e .swiper-pagination-fraction{color:#282C81;}.elementor-46044 .elementor-element.elementor-element-608d00e > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-46044 .elementor-element.elementor-element-608d00e.elementor-arrows-yes .elementor-main-swiper{width:calc( 100% - 40px );}.elementor-46044 .elementor-element.elementor-element-608d00e .elementor-main-swiper{width:100%;}.elementor-46044 .elementor-element.elementor-element-608d00e .elementor-swiper-button{font-size:0px;}.elementor-46044 .elementor-element.elementor-element-608d00e .swiper-pagination-bullet{height:8px;width:8px;}.elementor-46044 .elementor-element.elementor-element-608d00e .swiper-horizontal .swiper-pagination-progressbar{height:8px;}.elementor-46044 .elementor-element.elementor-element-608d00e .swiper-pagination-bullet:not(.swiper-pagination-bullet-active){background-color:#E5E7FF;opacity:1;}/* Start custom CSS for section, class: .elementor-element-78ad3923 */.elementor-element .swiper .swiper-pagination-bullets.swiper-pagination-horizontal
+{
+    bottom: 55px;
+}
+
+@media (max-width: 768px) { /* Adjust the max-width value as needed for your specific mobile breakpoint */
+    .elementor-element .swiper .swiper-pagination-bullets.swiper-pagination-horizontal {
+        bottom: 55px;
+    }
+}/* End custom CSS */
+/* Start custom CSS */.elementor-element .swiper .swiper-pagination-bullets.swiper-pagination-horizontal
+{
+    bottom: 55px;
+}/* End custom CSS */

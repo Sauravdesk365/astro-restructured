@@ -1,0 +1,51 @@
+.elementor-42245 .elementor-element.elementor-element-2f7062d9 > .elementor-background-overlay{background-color:#11070700;opacity:0.5;}.elementor-42245 .elementor-element.elementor-element-2f7062d9{border-style:none;}.elementor-42245 .elementor-element.elementor-element-2f7062d9, .elementor-42245 .elementor-element.elementor-element-2f7062d9 > .elementor-background-overlay{border-radius:12px 12px 12px 12px;}#elementor-popup-modal-42245{background-color:#F4F5FF29;justify-content:center;align-items:center;pointer-events:all;}#elementor-popup-modal-42245 .dialog-message{width:640px;height:auto;}#elementor-popup-modal-42245 .dialog-widget-content{border-style:none;border-radius:12px 12px 12px 12px;}@media(max-width:1024px){.elementor-42245 .elementor-element.elementor-element-2f7062d9, .elementor-42245 .elementor-element.elementor-element-2f7062d9 > .elementor-background-overlay{border-radius:12px 12px 12px 12px;}.elementor-42245 .elementor-element.elementor-element-2f7062d9{padding:20px 0px 0px 0px;}#elementor-popup-modal-42245{align-items:flex-start;}#elementor-popup-modal-42245 .dialog-widget-content{border-radius:12px 12px 12px 12px;margin:53px 0px 0px 0px;}}@media(max-width:767px){.elementor-42245 .elementor-element.elementor-element-2f7062d9, .elementor-42245 .elementor-element.elementor-element-2f7062d9 > .elementor-background-overlay{border-radius:12px 12px 12px 12px;}.elementor-42245 .elementor-element.elementor-element-2f7062d9{margin-top:0px;margin-bottom:0px;padding:6px 0px 0px 0px;}#elementor-popup-modal-42245 .dialog-message{width:353px;padding:0px 0px 0px 0px;}#elementor-popup-modal-42245{align-items:flex-start;}#elementor-popup-modal-42245 .dialog-widget-content{border-radius:12px 12px 12px 12px;margin:60px 0px 0px 0px;}}/* Start custom CSS *//* Set a max-height for the popup content and enable scrolling */
+.mo-pop .elementor-widget-wrap {
+    max-height: 80vh; /* Adjust this value as needed */
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+/* Ensure the body doesn't scroll when the popup is active */
+body.elementor-popup-active {
+    overflow: hidden;
+}
+
+/* Customize the scrollbar for the popup content */
+.mo-pop .elementor-widget-wrap::-webkit-scrollbar {
+    width: 5px;
+}
+
+/* Customize scrollbar thumb - rounded corners and adjustable length */
+.mo-pop .elementor-widget-wrap::-webkit-scrollbar-thumb {
+    background-color: #e9ecfd; /* Customize scrollbar color */
+    border-radius: 10px;
+    min-height: 20px; /* Adjust this value to control the minimum height of the scrollbar thumb */
+}
+
+/* Customize scrollbar track - rounded corners */
+.mo-pop .elementor-widget-wrap::-webkit-scrollbar-track {
+    background-color: #f1f1f1; /* Customize scrollbar track color */
+    border-radius: 10px; /* Add border-radius to make the track corners rounded */
+}
+/* Keep all accordion contents hidden by default */
+
+.elementor-42245 #elementor-tab-title-8601, .elementor-42245 #elementor-tab-content-8601
+{
+    display: none !important
+}
+.elementor-42245 #elementor-tab-title-8602 {
+    display: flex;
+    align-items: center; /* Centers the items vertically in the container */
+}
+
+.elementor-42245 #elementor-tab-title-8602 .elementor-accordion-icon {
+    margin-right: -5px; /* Adjust spacing between the icon and the title as needed */
+}
+
+.elementor-42245 #elementor-tab-title-8602
+{
+    margin-left: -6px
+}
+.elementor-42245 #elementor-tab-title-2171, .elementor-42245 #elementor-tab-content-2171
+{
+    display: none !important
+}/* End custom CSS */

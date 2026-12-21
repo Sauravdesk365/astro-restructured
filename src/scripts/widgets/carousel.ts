@@ -1,0 +1,89 @@
+// Elementor image carousel and Elementor Pro testimonial carousel, on Swiper 8
+// (the version Elementor's markup and CSS target). Option mapping follows
+// Elementor's own handlers; per-device values apply at <=767 / <=1024 / desktop.
+import Swiper from 'swiper';
+import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper';
+import type { SwiperOptions } from 'swiper/types';
+import { settings, type Device } from '../utils';
+
+Swiper.use([Autoplay, EffectFade, Navigation, Pagination]);
+
+type S = Record<string, any>;
+const devices: Device[] = ['mobile', 'tablet', 'desktop'];
+const deviceKey = (key: string, d: Device) => (d === 'desktop' ? key : `${key}_${d}`);
+// Elementor inheritance: a device without its own value uses the next larger device.
+const inherit = (s: S, key: string, d: Device) => {
+  for (const dev of devices.slice(devices.indexOf(d))) {
+    const v = s[deviceKey(key, dev)];
+    if (v !== undefined && v !== '' && !(v && typeof v === 'object' && v.size === '')) return v;
+  }
+  return undefined;
+};
+
+function withBreakpoints(base: SwiperOptions, perDevice: (d: Device) => SwiperOptions): SwiperOptions {
+  return { ...base, ...perDevice('mobile'), breakpoints: { 768: perDevice('tablet'), 1025: perDevice('desktop') } };
+}
+
+function autoplay(s: S, swiperEl: HTMLElement, opts: SwiperOptions) {
+  if (s.autoplay !== 'yes') return;
+  opts.autoplay = { delay: s.autoplay_speed ?? 5000, disableOnInteraction: s.pause_on_interaction === 'yes' };
+}
+
+function pauseOnHover(s: S, el: HTMLElement, swiper: Swiper) {
+  if (s.autoplay !== 'yes' || s.pause_on_hover !== 'yes') return;
+  el.addEventListener('mouseenter', () => swiper.autoplay?.stop());
+  el.addEventListener('mouseleave', () => swiper.autoplay?.start());
+}
+
+function imageCarousel(widget: HTMLElement) {
+  const s = settings(widget);
+  const el = widget.querySelector<HTMLElement>('.elementor-image-carousel-wrapper, .swiper');
+  if (!el) return;
+  const slides = el.querySelectorAll('.swiper-slide').length;
+  const desktop = +s.slides_to_show || 3;
+  const single = desktop === 1;
+  const defaults: Record<Device, number> = { desktop, tablet: single ? 1 : 2, mobile: 1 };
+  const show = (d: Device) => (d === 'desktop' ? desktop : +s[deviceKey('slides_to_show', d)] || defaults[d]);
+  const scroll = (d: Device) => +(inherit(s, 'slides_to_scroll', d) ?? 1) || 1;
+  const nav = s.navigation ?? 'both';
+  const opts: SwiperOptions = withBreakpoints(
+    { loop: s.infinite === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
+    (d) => ({ slidesPerView: show(d), ...(single ? {} : { slidesPerGroup: scroll(d) }) }),
+  );
+  if (single) {
+    opts.effect = s.effect ?? 'slide';
+    if (opts.effect === 'fade') opts.fadeEffect = { crossFade: true };
+  }
+  if (s.image_spacing_custom?.size !== undefined && s.image_spacing_custom.size !== '') opts.spaceBetween = +s.image_spacing_custom.size;
+  if (opts.loop) opts.loopedSlides = slides;
+  autoplay(s, el, opts);
+  if (nav === 'arrows' || nav === 'both') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
+  if (nav === 'dots' || nav === 'both') opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: 'bullets', clickable: true };
+  pauseOnHover(s, el, new Swiper(el, opts));
+}
+
+function testimonialCarousel(widget: HTMLElement) {
+  const s = settings(widget);
+  const el = widget.querySelector<HTMLElement>('.elementor-main-swiper, .swiper');
+  if (!el) return;
+  const slides = el.querySelectorAll('.swiper-slide').length;
+  const perView = (d: Device) => Math.min(slides, +(inherit(s, 'slides_per_view', d) ?? 1) || 1);
+  const space = (d: Device) => {
+    const v = s[deviceKey('space_between', d)] ?? s.space_between;
+    return v && v.size !== '' ? +v.size : 10;
+  };
+  const opts: SwiperOptions = withBreakpoints(
+    { loop: s.loop === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
+    (d) => ({ slidesPerView: perView(d), slidesPerGroup: +(inherit(s, 'slides_to_scroll', d) ?? 1) || 1, spaceBetween: space(d) }),
+  );
+  if (opts.loop) opts.loopedSlides = slides;
+  autoplay(s, el, opts);
+  if (s.show_arrows === 'yes') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
+  if (s.pagination) opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: s.pagination, clickable: true };
+  pauseOnHover(s, el, new Swiper(el, opts));
+}
+
+export function initCarousel(widget: HTMLElement) {
+  if (widget.matches('.elementor-widget-image-carousel')) imageCarousel(widget);
+  else testimonialCarousel(widget);
+}

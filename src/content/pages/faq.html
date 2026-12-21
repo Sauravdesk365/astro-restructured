@@ -1,0 +1,3001 @@
+<main id="content" class="site-main post-74171 page type-page status-publish hentry" role="main">
+		<div class="page-content">
+				<div data-elementor-type="wp-page" data-elementor-id="74171" class="elementor elementor-74171" data-elementor-post-type="page">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-2f7acbd elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2f7acbd" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a3ea129 background-animate" data-id="a3ea129" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-873826b elementor-widget elementor-widget-heading" data-id="873826b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">Frequently Asked Questions</h1>				</div>
+				</div>
+				<div class="elementor-element elementor-element-a7158c7 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="a7158c7" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Find answers to commonly asked questions about our platform, features, and services.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-5186308 elementor-widget elementor-widget-html" data-id="5186308" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<!--
+  Desk365 FAQ hero search
+  Where: Elementor > FAQ page > hero (dark blue) container.
+         Drag an "HTML" widget directly BELOW the subtitle text
+         ("Find answers to commonly asked questions...") and paste this
+         whole snippet into it.
+
+  What it does:
+  - Search field styled to match the supplied design.
+  - As you type, a dropdown lists matching questions from ALL tabs
+    (matches question text and answer text).
+  - Picking a result switches to the right tab, opens the question,
+    scrolls to it and briefly highlights it.
+  - Keyboard: Up/Down to move, Enter to open, Esc to close.
+-->
+
+<div class="d365-faq-search" role="search">
+  <label for="d365-faq-search-input" class="d365-sr-only">Search frequently asked questions</label>
+  <div class="d365-faq-search__field">
+    <svg class="d365-faq-search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"></circle>
+      <line x1="15.4" y1="15.4" x2="21" y2="21" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"></line>
+    </svg>
+    <input id="d365-faq-search-input" class="d365-faq-search__input" type="search" placeholder="Search..." autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="d365-faq-search-results">
+  </div>
+  <ul id="d365-faq-search-results" class="d365-faq-search__results" role="listbox" hidden=""></ul>
+</div>
+
+<style>
+  .d365-faq-search {
+    position: relative;
+    z-index: 45; /* above the sticky FAQ tabs bar (40) */
+    width: 100%;
+    max-width: 600px;
+    margin: 32px auto 0;
+    text-align: left;
+    font-family: inherit;
+  }
+  .d365-faq-search__field { position: relative; }
+
+  .d365-faq-search__icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    width: 16px;
+    height: 16px;
+    transform: translateY(-50%);
+    color: #B3AED3;
+    pointer-events: none;
+  }
+
+  /* Higher specificity than theme/Elementor input defaults */
+  .d365-faq-search .d365-faq-search__input {
+    display: block;
+    width: 100%;
+    height: 50px;
+    margin: 0;
+    padding: 0 18px 0 48px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 2px solid #8A83C2;
+    border-radius: 6px;
+    box-shadow: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 16px; /* 16px stops iOS from zooming on focus */
+    line-height: normal;
+    color: #1F1F47;
+    -webkit-appearance: none;
+    appearance: none;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .d365-faq-search .d365-faq-search__input::placeholder { color: #B9B4D9; opacity: 1; }
+  .d365-faq-search .d365-faq-search__input:focus {
+    border-color: #6C63C9;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, .28);
+  }
+  .d365-faq-search .d365-faq-search__input::-webkit-search-decoration { -webkit-appearance: none; }
+
+  /* Results dropdown */
+  .d365-faq-search__results {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    max-height: 360px;
+    margin: 0;
+    padding: 6px;
+    overflow-y: auto;
+    list-style: none;
+    background: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 14px 36px rgba(16, 16, 64, .28);
+  }
+  .d365-faq-search__results[hidden] { display: none; }
+
+  .d365-faq-search__item {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #1F1F47;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .d365-faq-search__item::before { content: none; }
+  .d365-faq-search__item:hover,
+  .d365-faq-search__item.is-active { background: #F1F0FA; }
+  .d365-faq-search__meta {
+    display: block;
+    margin-top: 2px;
+    font-size: 12px;
+    color: #6B6890;
+  }
+  .d365-faq-search__item mark {
+    padding: 0 1px;
+    border-radius: 2px;
+    background: #E4E1FB;
+    color: inherit;
+  }
+  .d365-faq-search__empty {
+    padding: 12px;
+    font-size: 14px;
+    color: #6B6890;
+    cursor: default;
+  }
+
+  /* Flash on the question the user jumped to */
+  .d365-faq-hit { animation: d365FaqHit 2.4s ease; border-radius: 6px; }
+  @keyframes d365FaqHit {
+    0%, 35% { background-color: #E4E1FB; box-shadow: 0 0 0 6px #E4E1FB; }
+    100%    { background-color: transparent; box-shadow: 0 0 0 6px transparent; }
+  }
+
+  .d365-sr-only {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0);
+    white-space: nowrap; border: 0;
+  }
+
+  @media (max-width: 767px) {
+    .d365-faq-search { margin-top: 24px; }
+    .d365-faq-search .d365-faq-search__input { height: 46px; }
+  }
+</style>
+
+<script>
+(function () {
+  /* ---- Settings ---------------------------------------------------------- */
+  var MAX_RESULTS   = 8;    // how many results to list
+  var HEADER_OFFSET = 120;  // px kept clear above the question (sticky header)
+  /* ----------------------------------------------------------------------- */
+
+  function init() {
+    var input = document.getElementById('d365-faq-search-input');
+    var list  = document.getElementById('d365-faq-search-results');
+    if (!input || !list) return;
+    var root = input.closest('.d365-faq-search');
+
+    var index = [];
+    var results = [];
+    var active = -1;
+
+    function norm(s) { return (s || '').replace(/\s+/g, ' ').trim(); }
+    function esc(s) {
+      return s.replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function escRe(s) { return s.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&'); }
+
+    /* Tabs: in-page links like #pricing whose target exists */
+    function getTabs() {
+      var map = {};
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        var id = (a.getAttribute('href') || '').slice(1);
+        if (!id || map[id] || root.contains(a)) return;
+        var target = document.getElementById(id);
+        if (target && !target.contains(a)) map[id] = { link: a, panel: target, label: norm(a.textContent) };
+      });
+      return map;
+    }
+
+    // outermost linked section wins (tab "Pricing" over sidebar "Plans and pricing")
+    function panelFor(el, tabs) {
+      var hit = null;
+      for (var p = el.parentElement; p; p = p.parentElement) {
+        if (p.id && tabs[p.id] && tabs[p.id].panel === p) hit = tabs[p.id];
+      }
+      return hit;
+    }
+
+    function isChrome(el) {
+      return !!el.closest('header, footer, nav, script, style, noscript, .elementor-location-header, .elementor-location-footer, .elementor-popup-modal');
+    }
+
+    /* Find every FAQ question on the page (text ending in "?") */
+    function buildIndex() {
+      var tabs = getTabs();
+      var hasTabs = Object.keys(tabs).length > 0;
+      var candidates = document.body.querySelectorAll('h1,h2,h3,h4,h5,h6,p,span,div,a,button,summary,dt,strong,b,li,label');
+      var found = [];
+
+      candidates.forEach(function (el) {
+        if (root.contains(el) || isChrome(el)) return;
+        var t = norm(el.textContent);
+        if (t.length < 8 || t.length > 260 || t.slice(-1) !== '?') return;
+        // keep the innermost element holding the question text
+        for (var i = 0; i < el.children.length; i++) {
+          if (norm(el.children[i].textContent) === t) return;
+        }
+        var tab = panelFor(el, tabs);
+        if (hasTabs && !tab) return;
+        found.push({ el: el, q: t, tab: tab });
+      });
+
+      // de-duplicate by question text inside the same tab
+      var seen = {};
+      found = found.filter(function (r) {
+        var k = (r.tab ? r.tab.panel.id : '') + '|' + r.q.toLowerCase();
+        if (seen[k]) return false;
+        seen[k] = true;
+        return true;
+      });
+
+      var els = found.map(function (r) { return r.el; });
+      function countIn(node) {
+        var n = 0;
+        for (var i = 0; i < els.length; i++) if (node.contains(els[i])) n++;
+        return n;
+      }
+
+      found.forEach(function (r) {
+        // the item = largest ancestor that holds only this one question
+        var item = r.el;
+        var stop = r.tab ? r.tab.panel : document.body;
+        for (var p = r.el.parentElement; p && p !== stop; p = p.parentElement) {
+          if (countIn(p) === 1) item = p; else break;
+        }
+        r.item = item;
+        r.a = norm(item.textContent).replace(r.q, '').trim();
+
+        // nearest sub-heading before the question, e.g. "Plans and pricing"
+        var sub = '';
+        var scope = r.tab ? r.tab.panel : document.body;
+        scope.querySelectorAll('h3, h4').forEach(function (h) {
+          if (h.compareDocumentPosition(r.el) & Node.DOCUMENT_POSITION_FOLLOWING && !h.contains(r.el)) {
+            var ht = norm(h.textContent);
+            if (ht && ht.slice(-1) !== '?') sub = ht;
+          }
+        });
+        var parts = [];
+        if (r.tab && r.tab.label) parts.push(r.tab.label);
+        if (sub && sub !== (r.tab && r.tab.label)) parts.push(sub);
+        r.meta = parts.join(' › ');
+        r.ql = r.q.toLowerCase();
+        r.al = r.a.toLowerCase();
+      });
+
+      index = found;
+    }
+
+    function search(query) {
+      var q = norm(query).toLowerCase();
+      if (q.length < 2) return [];
+      var terms = q.split(' ').filter(Boolean);
+      var out = [];
+      index.forEach(function (r) {
+        var score = 0;
+        for (var i = 0; i < terms.length; i++) {
+          var inQ = r.ql.indexOf(terms[i]) !== -1;
+          var inA = r.al.indexOf(terms[i]) !== -1;
+          if (!inQ && !inA) return;
+          score += inQ ? 10 : 1;
+        }
+        if (r.ql.indexOf(q) !== -1) score += 100;
+        out.push({ r: r, score: score });
+      });
+      out.sort(function (x, y) { return y.score - x.score; });
+      return out.slice(0, MAX_RESULTS).map(function (x) { return x.r; });
+    }
+
+    function highlight(text, query) {
+      var terms = norm(query).split(' ').filter(function (t) { return t.length > 1; });
+      var html = esc(text);
+      if (!terms.length) return html;
+      var re = new RegExp('(' + terms.map(function (t) { return escRe(esc(t)); }).join('|') + ')', 'gi');
+      return html.replace(re, '<mark>$1</mark>');
+    }
+
+    function setOpen(open) {
+      list.hidden = !open;
+      input.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open) { active = -1; input.removeAttribute('aria-activedescendant'); }
+    }
+
+    function render() {
+      var query = input.value;
+      if (norm(query).length < 2) { list.innerHTML = ''; setOpen(false); return; }
+      results = search(query);
+      active = -1;
+      if (!results.length) {
+        list.innerHTML = '<li class="d365-faq-search__empty" role="option" aria-disabled="true">No matching questions. Try a different word.</li>';
+      } else {
+        list.innerHTML = results.map(function (r, i) {
+          return '<li class="d365-faq-search__item" role="option" id="d365-faq-opt-' + i + '" data-i="' + i + '">' +
+            highlight(r.q, query) +
+            (r.meta ? '<span class="d365-faq-search__meta">' + esc(r.meta) + '</span>' : '') +
+            '</li>';
+        }).join('');
+      }
+      setOpen(true);
+    }
+
+    function setActive(i) {
+      var items = list.querySelectorAll('.d365-faq-search__item');
+      if (!items.length) return;
+      active = (i + items.length) % items.length;
+      items.forEach(function (li, n) { li.classList.toggle('is-active', n === active); });
+      input.setAttribute('aria-activedescendant', items[active].id);
+      items[active].scrollIntoView({ block: 'nearest' });
+    }
+
+    function isAnswerVisible(r) {
+      var nodes = r.item.querySelectorAll('*');
+      for (var i = 0; i < nodes.length; i++) {
+        var e = nodes[i];
+        if (e.contains(r.el) || r.el.contains(e) || !norm(e.textContent)) continue;
+        if (e.offsetHeight > 0 && getComputedStyle(e).visibility !== 'hidden') return true;
+      }
+      return false;
+    }
+
+    function expand(r) {
+      var details = r.el.closest('details');
+      if (details && r.item.contains(details)) { details.open = true; return; }
+      var toggle = r.el.closest('[aria-expanded], summary, button, [role="button"], a') || r.el;
+      if (!r.item.contains(toggle) && toggle !== r.el) toggle = r.el;
+      var state = toggle.getAttribute('aria-expanded');
+      if (state === 'true') return;
+      if (state === 'false' || !isAnswerVisible(r)) toggle.click();
+    }
+
+    // clear the sticky header + sticky tabs bar so the question isn't hidden
+    function stickyOffset(r) {
+      var off = HEADER_OFFSET;
+      for (var bar = r.tab && r.tab.link; bar && bar !== document.body; bar = bar.parentElement) {
+        var cs = getComputedStyle(bar);
+        if (cs.position === 'sticky' || cs.position === 'fixed') {
+          return Math.max(off, (parseFloat(cs.top) || 0) + bar.offsetHeight + 16);
+        }
+      }
+      return off;
+    }
+
+    function go(r) {
+      setOpen(false);
+      input.blur();
+      if (r.tab && r.tab.panel.offsetHeight === 0) {
+        var y = window.scrollY;
+        r.tab.link.click();
+        window.scrollTo(0, y); // stop the hash link from jumping
+      }
+      setTimeout(function () {
+        expand(r);
+        setTimeout(function () {
+          var top = r.item.getBoundingClientRect().top + window.scrollY - stickyOffset(r);
+          window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+          r.item.classList.remove('d365-faq-hit');
+          void r.item.offsetWidth;
+          r.item.classList.add('d365-faq-hit');
+          setTimeout(function () { r.item.classList.remove('d365-faq-hit'); }, 2500);
+        }, 120);
+      }, 150);
+    }
+
+    input.addEventListener('focus', function () {
+      buildIndex();
+      if (norm(input.value).length >= 2) render();
+    });
+    input.addEventListener('input', function () {
+      if (!index.length) buildIndex();
+      render();
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (list.hidden) render(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (results.length && !list.hidden) go(results[active >= 0 ? active : 0]);
+      }
+      else if (e.key === 'Escape') { setOpen(false); }
+    });
+    list.addEventListener('mousedown', function (e) {
+      var li = e.target.closest('.d365-faq-search__item');
+      if (!li) return;
+      e.preventDefault();
+      go(results[+li.getAttribute('data-i')]);
+    });
+    document.addEventListener('click', function (e) {
+      if (!root.contains(e.target)) setOpen(false);
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-d0cbc0c elementor-widget elementor-widget-spacer" data-id="d0cbc0c" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-9c65d73 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="9c65d73" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-aa80b92" data-id="aa80b92" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-b361967 elementor-widget elementor-widget-html" data-id="b361967" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<!-- ============================================================
+     Desk365 FAQ Page — self-contained block for WordPress
+     Paste this whole block into a Custom HTML block (Gutenberg)
+     or a Text/Custom HTML widget. No external dependencies.
+     ============================================================ -->
+<section id="desk365-faq">
+
+<style>
+#desk365-faq {
+  --k7v2q-ink: #23262f;
+  --k7v2q-muted: #6b7280;
+  --k7v2q-accent: #423bd1;
+  --k7v2q-border: #e6e8ee;
+  --k7v2q-panel: #eef0f4;
+  --k7v2q-nav-bg: #f7f7fa;
+  --k7v2q-white: #ffffff;
+  --k7v2q-maxw: 1180px;
+  --k7v2q-navh: 58px;
+  --k7v2q-nav-top: 70px;
+  --k7v2q-nav-rendered-h: 58px;
+  --k7v2q-scroll-gap: 30px;
+
+  /* Table of Contents tokens — sourced from the site's own computed styles */
+  --desk365-faq-toc-bg: #F4F4F4;
+  --desk365-faq-toc-border: #CCD0E6;
+  --desk365-faq-toc-header-color: #282C81;
+  --desk365-faq-toc-toggle-color: #282C81;
+  --desk365-faq-toc-item-hover: #000000;
+  --desk365-faq-toc-item-active: #000000;
+  --desk365-faq-toc-marker-size: 4px;
+  --desk365-faq-toc-radius: 5px;
+  --desk365-faq-toc-body-max-height: 1000px;
+  --desk365-faq-toc-font: "roboto";
+
+  font-family: roboto;
+  color: var(--k7v2q-ink);
+  background: var(--k7v2q-white);
+  line-height: 1.55;
+  box-sizing: border-box;
+}
+#desk365-faq *, #desk365-faq *::before, #desk365-faq *::after { box-sizing: inherit; }
+#desk365-faq a { text-decoration: none; color: inherit; }
+#desk365-faq [role="button"] { cursor: pointer; }
+.k7v2q-nav-inner,
+.desk365-faq-toc-body ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Sticky top nav ---------- */
+.k7v2q-nav {
+  position: sticky;
+  top: var(--k7v2q-nav-top);
+  z-index: 40;
+  background: var(--k7v2q-nav-bg);
+  border-bottom: 1px solid var(--k7v2q-border);
+}
+.k7v2q-nav-inner {
+  max-width: var(--k7v2q-maxw);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.k7v2q-nav-item { flex: 0 0 auto; }
+.k7v2q-nav-link {
+  display: flex;
+  align-items: center;
+  height: var(--k7v2q-navh);
+  padding: 0 16px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #6b7280;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color .15s ease, border-color .15s ease;
+}
+.k7v2q-nav-link:hover { color: var(--k7v2q-ink); }
+.k7v2q-nav-link.is-active {
+  color: var(--k7v2q-accent);
+  border-bottom-color: var(--k7v2q-accent);
+}
+
+/* ---------- Layout ---------- */
+.k7v2q-layout {
+  max-width: var(--k7v2q-maxw);
+  margin: 0 auto;
+  padding: 32px 20px 90px;
+  display: grid;
+  grid-template-columns: 285px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* ---------- Table of Contents card ---------- */
+.desk365-faq-toc {
+  position: sticky;
+  top: calc(var(--k7v2q-nav-top) + var(--k7v2q-nav-rendered-h) + var(--k7v2q-scroll-gap));
+  font-family: roboto;
+  background-color: var(--desk365-faq-toc-bg);
+  border: 1px solid var(--desk365-faq-toc-border);
+  border-radius: var(--desk365-faq-toc-radius);
+  padding: 16px 28px 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: min-height .4s;
+}
+.desk365-faq-toc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  padding-bottom:10px;
+}
+.desk365-faq-toc-head span:first-child {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--desk365-faq-toc-header-color);
+  letter-spacing: -.01em
+}
+.desk365-faq-toc-toggle {
+  color: var(--desk365-faq-toc-toggle-color);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .18s ease;
+  flex: 0 0 auto;
+}
+.desk365-faq-toc.is-collapsed .desk365-faq-toc-toggle { transform: rotate(180deg); }
+.desk365-faq-toc-collapsible {
+  max-height: var(--desk365-faq-toc-body-max-height);
+
+  transition: max-height .4s ease;
+}
+.desk365-faq-toc.is-collapsed .desk365-faq-toc-collapsible { max-height: 0; }
+.desk365-faq-toc-divider {
+  border: none;
+  border-top: 1px solid var(--desk365-faq-toc-border);
+  margin: 20px 0;
+}
+
+.desk365-faq-toc-body li { margin: 0 0 20px; }
+.desk365-faq-toc-body li:last-child { margin-bottom: 0; }
+.desk365-faq-toc-link {
+  position: relative;
+  margin-top:18px;
+  margin-bottom:18px;
+  display: block;
+  padding-left: 18px;
+  font-size: 15px;
+  line-height: 1;
+  color: var(--k7v2q-ink);
+  font-weight: 400;
+}
+.desk365-faq-toc-link::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 8px;
+  width: var(--desk365-faq-toc-marker-size);
+  height: var(--desk365-faq-toc-marker-size);
+  border-radius: 50%;
+  background: var(--k7v2q-ink);
+}
+.desk365-faq-toc-link:hover { color: var(--desk365-faq-toc-item-hover); }
+.desk365-faq-toc-link.is-current {
+  color: var(--desk365-faq-toc-item-active);
+  font-weight: 700;
+}
+.desk365-faq-toc-empty {
+  font-size: 14px;
+  color: var(--k7v2q-muted);
+  font-style: italic;
+}
+
+/* ---------- Content / sections ---------- */
+.k7v2q-content { min-width: 0; }
+.k7v2q-section {
+  scroll-margin-top: 0 !important;
+  margin-bottom: 60px;
+
+  /* This border is also the JS section-change threshold:
+     the top-nav active underline changes when this divider
+     crosses the TOC/content reference line. */
+  border-bottom: 1px solid #4444;
+
+  padding-bottom: 40px;
+}
+.k7v2q-section:last-child { margin-bottom: 0; }
+#desk365-faq h2.k7v2q-section-title {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color:#444963 !important ;
+  margin: 0 0 40px !important;
+}
+.k7v2q-subsection {
+  scroll-margin-top: 0 !important;
+  margin-bottom: 34px;
+}
+.k7v2q-subsection:last-child { margin-bottom: 0; }
+#desk365-faq h3.k7v2q-subheading {
+  font-size: 18px !important ;
+  font-weight: 700;
+  color: var(--k7v2q-muted) !important;
+  margin: 0 0 24px;
+}
+
+/* ---------- FAQ accordion ---------- */
+.k7v2q-accordion { display: flex; flex-direction: column; gap: 10px; }
+.k7v2q-faq-item {
+  border: 1px solid var(--k7v2q-border);
+  border-radius: 10px;
+  background: var(--k7v2q-white);
+  overflow: hidden;
+}
+.k7v2q-faq-item.is-open {
+  background: var(--k7v2q-panel);
+  border-color: var(--k7v2q-panel);
+}
+.k7v2q-faq-q {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+  padding: 16px 20px;
+  cursor: pointer;
+  color: #14171f;
+  font-weight: 400;
+  font-size: 15.5px;
+  outline-offset: -2px;
+}
+.k7v2q-faq-q:focus-visible {
+  outline: 2px solid var(--k7v2q-muted);
+}
+.k7v2q-faq-item.is-open .k7v2q-faq-q { color: #14171f; }
+.k7v2q-caret {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  width: 14px;
+  height: 14px;
+  position: relative;
+  color: var(--k7v2q-muted);
+}
+.k7v2q-faq-item.is-open .k7v2q-caret { color: #23262f; }
+.k7v2q-caret::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .18s ease;
+}
+.k7v2q-faq-item.is-open .k7v2q-caret::before { transform: rotate(45deg); }
+.k7v2q-q-text {
+  flex: 1 1 auto;
+  font-weight: 400;
+  transition: font-weight .25s ease;
+}
+.k7v2q-faq-item.is-open .k7v2q-q-text { font-weight: 600; }
+.k7v2q-faq-a {
+  display: none;
+  padding: 0 20px 18px 46px;
+  color: var(--k7v2q-muted);
+  font-size: 14.5px;
+}
+.k7v2q-faq-item.is-open .k7v2q-faq-a { display: block; }
+.k7v2q-faq-a p { margin: 0 0 10px; }
+.k7v2q-faq-a p:last-child { margin-bottom: 0; }
+
+
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  /* Mobile only: the desktop site header offset (70px) is not needed here.
+     Keep the FAQ nav flush with the top of the mobile viewport. */
+  #desk365-faq {
+    --k7v2q-nav-top: 0px;
+  }
+
+  .k7v2q-nav {
+    top: 0 !important;
+  }
+
+  .k7v2q-layout { grid-template-columns: 1fr; }
+  .desk365-faq-toc {
+    display: none;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  #desk365-faq * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* ---------- Answer content: lists, links, tables, section notes ---------- */
+.k7v2q-faq-a ul { margin: 0 0 10px; padding-left: 18px; }
+.k7v2q-faq-a ul:last-child { margin-bottom: 0; }
+.k7v2q-faq-a li { margin: 0 0 6px; }
+.k7v2q-faq-a li:last-child { margin-bottom: 0; }
+.k7v2q-faq-a strong,
+.k7v2q-intro strong { color: var(--k7v2q-ink); font-weight: 600; }
+#desk365-faq .k7v2q-faq-a a,
+#desk365-faq .k7v2q-intro a {
+color: var(--k7v2q-accent);
+text-decoration: underline;
+text-underline-offset: 2px;
+}
+.k7v2q-intro { color: var(--k7v2q-muted); font-size: 14.5px; }
+.k7v2q-intro p { margin: 0 0 14px; }
+.k7v2q-table-wrap {
+overflow-x: auto;
+margin: 4px 0 12px;
+border: 1px solid var(--k7v2q-border);
+border-radius: 8px;
+background: var(--k7v2q-white);
+}
+.k7v2q-table-wrap:last-child { margin-bottom: 0; }
+#desk365-faq table.k7v2q-table {
+width: 100%;
+margin: 0;
+border: 0;
+border-collapse: collapse;
+font-size: 13.5px;
+line-height: 1.45;
+}
+#desk365-faq .k7v2q-table th,
+#desk365-faq .k7v2q-table td {
+padding: 9px 12px;
+text-align: left;
+vertical-align: top;
+border: 0;
+border-bottom: 1px solid var(--k7v2q-border);
+background: transparent;
+}
+#desk365-faq .k7v2q-table th {
+background: var(--k7v2q-nav-bg);
+color: var(--k7v2q-ink);
+font-weight: 600;
+}
+#desk365-faq .k7v2q-table td:first-child { color: var(--k7v2q-ink); }
+#desk365-faq .k7v2q-table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 900px) {
+#desk365-faq table.k7v2q-table { min-width: 520px; }
+.k7v2q-faq-a .k7v2q-table-wrap { -webkit-overflow-scrolling: touch; }
+}
+
+</style>
+
+<nav class="k7v2q-nav" aria-label="Desk365 FAQ categories">
+  <ul class="k7v2q-nav-inner">
+<li class="k7v2q-nav-item"><a href="#what-is-desk365" class="k7v2q-nav-link" data-target="what-is-desk365">What is Desk365</a></li>
+<li class="k7v2q-nav-item"><a href="#who-desk365-is-for" class="k7v2q-nav-link" data-target="who-desk365-is-for">Who It’s For</a></li>
+<li class="k7v2q-nav-item"><a href="#features" class="k7v2q-nav-link" data-target="features">Features</a></li>
+<li class="k7v2q-nav-item"><a href="#ai-agent-credits" class="k7v2q-nav-link" data-target="ai-agent-credits">AI Credits</a></li>
+<li class="k7v2q-nav-item"><a href="#pricing-and-plans" class="k7v2q-nav-link" data-target="pricing-and-plans">Pricing</a></li>
+<li class="k7v2q-nav-item"><a href="#integrations-and-api" class="k7v2q-nav-link" data-target="integrations-and-api">Integrations</a></li>
+<li class="k7v2q-nav-item"><a href="#security-compliance-and-hosting" class="k7v2q-nav-link" data-target="security-compliance-and-hosting">Security</a></li>
+<li class="k7v2q-nav-item"><a href="#competitors-and-switching" class="k7v2q-nav-link" data-target="competitors-and-switching">Comparisons</a></li>
+<li class="k7v2q-nav-item"><a href="#reviews-setup-limits-and-support" class="k7v2q-nav-link" data-target="reviews-setup-limits-and-support">Support</a></li>
+<li class="k7v2q-nav-item"><a href="#how-to-questions" class="k7v2q-nav-link" data-target="how-to-questions">How-to</a></li>
+<li class="k7v2q-nav-item"><a href="#questions-by-role" class="k7v2q-nav-link" data-target="questions-by-role">By Role</a></li>
+</ul>
+</nav>
+
+<div class="k7v2q-layout">
+
+  <aside class="desk365-faq-toc" id="desk365-faq-toc">
+    <div class="desk365-faq-toc-head" id="desk365-faq-toc-head" role="button" tabindex="0" aria-expanded="true" aria-controls="desk365-faq-toc-collapsible">
+      <span id="desk365-faq-toc-heading">What is Desk365</span>
+      <span class="desk365-faq-toc-toggle" aria-hidden="true">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 7.5L6 3.5L10 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </span>
+    </div>
+    <div class="desk365-faq-toc-collapsible" id="desk365-faq-toc-collapsible">
+      <hr class="desk365-faq-toc-divider">
+      <div class="desk365-faq-toc-body" id="desk365-faq-toc-body">
+        <div class="desk365-faq-toc-empty">Loading contents…</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="k7v2q-content">
+
+<section class="k7v2q-section" id="what-is-desk365" data-nav-label="What is Desk365">
+<h2 class="k7v2q-section-title">What is Desk365</h2>
+
+<div class="k7v2q-subsection" id="about-desk365" data-toc-title="About Desk365" data-parent="what-is-desk365">
+<h3 class="k7v2q-subheading">About Desk365</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What is Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 is a cloud helpdesk and ticketing platform built for teams that work in Microsoft 365. It turns requests from email, Microsoft Teams, a support portal, web forms and a web widget into tickets in one queue. It covers customer support, IT, HR and facilities in one workspace, including IT asset management and AI agents.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Who founded Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 was founded in 2020 by Kumar Krishnasami, its CEO, and is made by Kani Technologies Inc. More than 7,000 businesses in over 60+ countries use it.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="what-it-does" data-toc-title="What it does" data-parent="what-is-desk365">
+<h3 class="k7v2q-subheading">What it does</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What does Desk365 do?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 handles the full ticket lifecycle:</p>
+<ul>
+<li><strong>Capture:</strong> turns email, Microsoft Teams messages, support portal requests, web forms and web widget submissions into tickets.</li>
+<li><strong>Route:</strong> assigns each ticket automatically with automation rules, round robin or load-based assignment.</li>
+<li><strong>Track:</strong> measures every ticket against SLA response and resolution targets.</li>
+<li><strong>Resolve:</strong> gives agents canned responses, AI drafting and a knowledge base.</li>
+<li><strong>Report:</strong> shows ticket trends, agent and group performance, SLA and CSAT results.</li>
+</ul>
+<p>Higher plans add change and approval management, IT asset management and HIPAA-ready controls.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 work without Microsoft 365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Email, portal, web form and widget ticketing work with any productivity suite. The Microsoft integrations (Teams, Entra ID, Intune, Copilot) are extras, not requirements.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="who-desk365-is-for" data-nav-label="Who It’s For">
+<h2 class="k7v2q-section-title">Who Desk365 is for</h2>
+
+<div class="k7v2q-subsection" id="teams-and-use-cases" data-toc-title="Teams and use cases" data-parent="who-desk365-is-for">
+<h3 class="k7v2q-subheading">Teams and use cases</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Which teams use Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Internal IT helpdesks, customer support teams, HR, facilities and MSPs. Customers span 15+ industries, including healthcare, government, education, banking, legal and manufacturing.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can several teams use one Desk365 account separately?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Put each team in its own group and give agents a custom role with Group Only Access, so they see only their group’s tickets and tickets assigned to them. Custom roles are available on every plan. Custom departments for grouping contacts require Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 handle internal and external support side by side?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Use separate groups, ticket forms and roles for each queue. Channel Controls turn email, Teams, portal, web form or widget on or off, and contact permissions set what end users can do in the portal and Teams.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="size-and-organization-type" data-toc-title="Size and organization type" data-parent="who-desk365-is-for">
+<h3 class="k7v2q-subheading">Size and organization type</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What size of organization is Desk365 built for?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 works for teams of any size, starting with one agent. It is priced per agent, and end users are unlimited on every plan.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 a good fit for MSPs?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 covers MSP ticketing needs:</p>
+<ul>
+<li>Separate companies and contacts, with company managers (Plus and above)</li>
+<li>A knowledge base specific to each company</li>
+<li>Separate SLA policies, business hours and automation rules per customer or contract</li>
+<li>A client portal available on your own custom domain</li>
+<li>Time tracking with time entry categories (Plus and above)</li>
+<li>Assets linked to each customer’s tickets (Premium)</li>
+</ul>
+<p>Desk365 is not a PSA or RMM tool. MSPs that need contract invoicing or remote monitoring should pair it with dedicated tools.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 offer non-profit or education discounts?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 doesn’t offer a separate non-profit or education discount. Annual billing saves up to 25% compared with monthly billing.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="fit-and-limitations" data-toc-title="Fit and limitations" data-parent="who-desk365-is-for">
+<h3 class="k7v2q-subheading">Fit and limitations</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Who is Desk365 not the right fit for?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li>Organizations needing full enterprise ITIL, such as CMDB, problem management, release management or AIOps</li>
+<li>MSPs wanting an all-in-one PSA or RMM</li>
+<li>Teams that need native phone support or human live chat</li>
+<li>Teams that must host data outside the US or EU</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="features" data-nav-label="Features">
+<h2 class="k7v2q-section-title">Features</h2>
+
+<div class="k7v2q-subsection" id="channels-and-teams" data-toc-title="Channels and Teams" data-parent="features">
+<h3 class="k7v2q-subheading">Channels and Teams</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Which channels can end users use?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Five channels on every plan: email, Microsoft Teams, a support portal, web forms and a web widget. All five feed one ticket queue.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does the Microsoft Teams integration work?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 has three Teams apps:</p>
+<ul>
+<li><strong>Support Bot:</strong> employees create tickets, add attachments, check status and reply to agents in Teams. Messages in chats, group chats and channels can be turned into tickets.</li>
+<li><strong>Agent Bot:</strong> agents manage tickets, reply to users, get notifications and collaborate without leaving Teams.</li>
+<li><strong>AI Agent (Plus and Premium):</strong> answers employee questions 24/7 from your knowledge sources and creates tickets when it cannot resolve the request.</li>
+</ul>
+<p>Admins can auto-install and pin the Support Bot for everyone with Teams app setup policies.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 receive email from several support addresses and domains?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. You can connect custom support email addresses, send from group-based addresses, store several email addresses per contact, and restrict ticket creation to allowed domains.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 have live chat?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>The chat widget on your website runs the AI Agent. Desk365 doesn’t offer a native live-chat channel staffed by human agents.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="ai-agent-and-ai-copilot" data-toc-title="AI Agent and AI Copilot" data-parent="features">
+<h3 class="k7v2q-subheading">AI Agent and AI Copilot</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does the Desk365 AI Agent work inside Microsoft Teams?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. The AI Agent can be deployed in Microsoft Teams on the Plus and Premium plans. In Teams it answers questions from your knowledge base, asks follow-up questions, drafts a ticket from a custom form for the user to submit, and sends ticket updates. Users can also respond to approval requests and satisfaction surveys in the same chat. Admins choose which email domains can use it and can brand its name, icon and color. See the <a href="https://help.desk365.io/en/articles/microsoft-teams-ai-agent-setup-guide/" rel="noopener" target="_blank">Teams AI Agent setup guide</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Where else can the AI Agent be deployed?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>On any internal or external website as a chat widget, and inside the Desk365 support portal. On the portal you can limit it to signed-in users or to users from specific companies.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What is the difference between the AI Agent, AI Copilot and the Microsoft 365 Copilot plugin?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li><strong>AI Agent:</strong> helps end users. It chats with employees or customers, answers from knowledge you train it on, and escalates by creating a ticket. Billed in credits.</li>
+<li><strong>AI Copilot:</strong> helps your agents. It drafts replies, summarizes tickets, generates knowledge base articles, and rephrases or translates responses. Included in Plus and Premium at no extra cost.</li>
+<li><strong>Microsoft 365 Copilot plugin:</strong> lets people use Desk365 from Word, Excel, PowerPoint, Outlook and Teams through Microsoft 365 Copilot.</li>
+</ul>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What is the difference between the Support Bot, Agent Bot and AI Agent?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>The Support Bot and Agent Bot are included Teams apps for raising and working tickets. The AI Agent is a separately billed add-on that answers end users on its own and creates a ticket when a person needs to step in.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What can the AI Agent be trained on?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Four sources: your Desk365 knowledge base (all or selected categories), website pages it crawls, uploaded files (TXT, MD, DOC or DOCX, up to 50 MB each) and question-and-answer pairs. SharePoint isn’t a direct source.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="routing-slas-and-workflows" data-toc-title="Routing, SLAs and workflows" data-parent="features">
+<h3 class="k7v2q-subheading">Routing, SLAs and workflows</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 route tickets?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Every plan includes automation rules that run when a ticket is created or updated. Rules can use ticket fields, customer properties, keywords and events, such as category, requester company or subject words. Plus and Premium add round robin and load-based assignment, time-based automation and ticket closure rules. Premium adds control over who can assign tickets to each group. It also adds agent shifts, so both classic and load-aware round robin only assign tickets to agents who are on shift. Desk365 doesn’t offer skills-based routing.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 include SLA management?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on every plan. Desk365 sets response and resolution targets by priority, sends reminders before a deadline and escalates breaches. You can create several SLA policies, including separate policies per customer. Standard supports one set of business hours and one holiday list; Plus and Premium support several of each.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 support approvals and onboarding checklists?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Plus and Premium. Change and approval management runs requests through multi-stage approvals. Tasks To Do adds checklists to a ticket, which suits onboarding and offboarding. Automation rules can create and route the related requests.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 have time tracking?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Plus and Premium. Agents start a timer from the ticket or add time manually, and classify entries with time entry categories. Time entries appear in exports and reports, and automations can start or stop timers.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="it-asset-management" data-toc-title="IT asset management" data-parent="features">
+<h3 class="k7v2q-subheading">IT asset management</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 include IT asset management?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Premium. It covers:</p>
+<ul>
+<li>Asset lifecycle from procurement to retirement</li>
+<li>Software license and ownership management</li>
+<li>Product inventory, vendors, locations and depreciation</li>
+<li>Linking assets to tickets</li>
+<li>QR codes, barcodes and printable asset labels</li>
+<li>An activity history for every asset</li>
+<li>Microsoft Intune sync (public beta)</li>
+</ul>
+<p>Desk365 doesn’t generate signable device handover or return documents.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="mobile-and-languages" data-toc-title="Mobile and languages" data-parent="features">
+<h3 class="k7v2q-subheading">Mobile and languages</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is there a Desk365 mobile app?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 uses a responsive design rather than a native app. End users open the support portal and agents open the agent portal in a phone browser to reply, update tickets, view accounts and see reports.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How many languages does Desk365 support?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>The helpdesk is available in 30+ languages on every plan. Plus and Premium add a multilingual helpdesk. AI Copilot translates replies into 30+ languages.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="ai-agent-credits" data-nav-label="AI Credits">
+<h2 class="k7v2q-section-title">AI Agent credits</h2>
+
+<div class="k7v2q-subsection" id="pricing-and-usage" data-toc-title="Pricing and usage" data-parent="ai-agent-credits">
+<h3 class="k7v2q-subheading">Pricing and usage</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How is the AI Agent priced?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>AI Agent credits cost $50 per 1,000 credits. Plus includes 100 free credits a month and Premium includes 200. Trial accounts get 100 credits. The AI Agent is available only on Plus and Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How are AI credits used?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Credits are used when end users chat with an AI Agent, at up to 5 credits per AI message. The exact amount depends on the length of the question, the length and complexity of the reply, and which AI features are used.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Do AI credits expire?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li><strong>Free monthly credits</strong> expire at the end of each month and don’t roll over.</li>
+<li><strong>Purchased credits</strong> don’t expire while you stay on Plus or Premium.</li>
+<li>If you move to another plan, cancel, don’t renew or miss a payment, unused purchased credits expire immediately.</li>
+<li>Purchased credits are non-refundable.</li>
+</ul>
+<p>Full terms are in the <a href="/ai-add-on-terms/" rel="noopener" target="_blank">AI Add-on Terms</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How can I track AI credit usage?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Usage &gt; Credits &amp; Usage shows credits consumed and remaining. A 7-day history lists each conversation with its chat, credits used, the AI Agent that handled it and the contact’s email.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="reporting-and-governance" data-toc-title="Reporting and governance" data-parent="ai-agent-credits">
+<h3 class="k7v2q-subheading">Reporting and governance</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 measure AI Agent resolution?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>The AI Agent dashboard counts a message as resolved when the AI’s confidence score is above 0.4. Messages at 0.4 or below count as unresolved but not escalated, and escalated messages are those that created a ticket. The resolution rate is the share of conversations handled without escalation. Filter by AI Agent and date range from 7 days to a full year.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Who can configure AI Agents and spend credits?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Admins control this with role permissions: access to the AI Agents tab, creating, editing or deleting agents, viewing credits and usage, and adding or removing training data. Desk365 also checks each AI Agent’s setup for unsafe content before it can be created.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I train the AI Agent on sensitive data?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. The AI Add-on Terms prohibit training data that contains PII, PHI or other information that shouldn’t be shown to end users.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="pricing-and-plans" data-nav-label="Pricing">
+<h2 class="k7v2q-section-title">Pricing and plans</h2>
+
+<div class="k7v2q-subsection" id="pricing-basics" data-toc-title="Pricing basics" data-parent="pricing-and-plans">
+<h3 class="k7v2q-subheading">Pricing basics</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How much does Desk365 cost?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Standard is $12 USD, Plus is $22 USD and Premium is $32 USD per agent per month, billed annually. Monthly billing is also available; annual billing saves up to 25%. Prices are shown in USD, EUR, GBP and AUD.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is there a free plan?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 has a lifetime free plan, limited to 50 tickets a month. Accounts move to it automatically when a trial ends without an upgrade.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does the free trial work?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Every plan starts with a 21-day trial with full feature access and no credit card required.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 offer flat or unlimited-agent pricing?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 is priced per agent, with unlimited end users.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="agents-and-end-users" data-toc-title="Agents and end users" data-parent="pricing-and-plans">
+<h3 class="k7v2q-subheading">Agents and end users</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Are end users charged?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Only agents, the staff who work tickets, are billed. End users who create tickets are unlimited on every plan.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is agent-based pricing the same as charging per employee?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 charges only for agents, the staff who work tickets. End users, the employees or customers who submit tickets, are unlimited on every plan at no extra cost.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What is the difference between an agent and an end user in Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>An agent is a technician or support staff member who works tickets and counts toward your billed seats. An end user is anyone who submits a request, whether an employee or a customer, and end users are free.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="plan-comparison" data-toc-title="Plan comparison" data-parent="pricing-and-plans">
+<h3 class="k7v2q-subheading">Plan comparison</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What does each plan include?</span>
+</div>
+<div class="k7v2q-faq-a">
+<div class="k7v2q-table-wrap"><table class="k7v2q-table">
+<thead>
+<tr>
+<th>Capability</th>
+<th>Standard</th>
+<th>Plus</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email, Teams, portal, web form, web widget</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Workflow automation, SLA reminders and escalations, canned responses</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Custom fields, statuses, forms, roles, email templates, portal domain</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Knowledge base, core reports, MFA and password policies</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Helpdesk languages</td>
+<td>One of 30</td>
+<td>Multilingual</td>
+<td>Multilingual</td>
+</tr>
+<tr>
+<td>Business hours and holiday lists</td>
+<td>Single</td>
+<td>Multiple</td>
+<td>Multiple</td>
+</tr>
+<tr>
+<td>Round robin, load-based assignment, time-based automation, closure rules</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Change and approval management</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Time tracking, Tasks To Do, CSAT surveys, watchers, Share To</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Company managers, Microsoft Entra ID sync</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Multiple dashboards, scheduled exports</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>AI Copilot</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>AI Agent add-on, free credits per month</td>
+<td>Not available</td>
+<td>100</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Audit logs, scheduled ticket creation</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Asset management, Intune sync (beta)</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>PII and PHI encryption, data redaction, HIPAA-ready controls, encrypted field logs</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Custom contact and company fields, custom departments, group management</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Attachment storage</td>
+<td>200 GB</td>
+<td>500 GB</td>
+<td>1 TB</td>
+</tr>
+<tr>
+<td>REST API rate</td>
+<td>100 requests per hour</td>
+<td>50 requests per minute</td>
+<td>50 requests per minute</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What is included in the Standard plan?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 Standard ($12 per agent per month, billed annually) includes ticketing across email, Microsoft Teams, a support portal, web forms and a web widget. It also covers workflow automation, SLA reminders and escalations, canned responses, custom ticket fields, statuses, forms and roles, custom email templates, a custom portal domain, a knowledge base, core reports, MFA and password policies. The helpdesk runs in any one of 30 languages.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What does the Plus plan add?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 Plus ($22) adds change and approval management, round robin and load-based assignment, time-based automation, ticket closure rules, ticket watchers, Share To, company managers, time tracking, Tasks To Do, CSAT surveys, Microsoft Entra ID sync, multiple dashboards, scheduled exports, a multilingual helpdesk and multiple business hours. It also includes AI Copilot and 100 free AI Agent credits a month.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What does the Premium plan add?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 Premium ($32) adds scheduled ticket creation, audit logs and IT asset management with Microsoft Intune sync (public beta). It also adds PII and PHI encryption, data redaction, HIPAA-ready controls, encrypted field logs, custom contact and company fields, custom departments, and group controls for assignment, signatures and categories. Premium includes 200 free AI Agent credits a month.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="billing-and-switching" data-toc-title="Billing and switching" data-parent="pricing-and-plans">
+<h3 class="k7v2q-subheading">Billing and switching</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How can I pay, change plans or cancel?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li><strong>Payment:</strong> Visa, Mastercard, American Express, Discover and Diners Club cards; ACH or wire transfer; PO processes for annual plans.</li>
+<li><strong>Upgrades:</strong> take effect instantly from Plan &amp; Billing.</li>
+<li><strong>Cancellation:</strong> takes effect at the end of the current term.</li>
+<li><strong>Agents:</strong> add or remove agents at any time, with pro-rated billing.</li>
+</ul>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I start on Plus and move to Premium later, for example for HIPAA?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Upgrades take effect immediately and seat changes are pro-rated, so you can move to Premium when a HIPAA requirement arrives.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I switch to Desk365 when my current contract renews?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Under the switch-at-renewal guarantee:</p>
+<ul>
+<li>You onboard now on an extended trial and pay only when your current contract ends.</li>
+<li>Your price is locked in at signup.</li>
+<li>Data migration from your current tool is included at no extra cost.</li>
+<li>A dedicated account manager supports the move.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="integrations-and-api" data-nav-label="Integrations">
+<h2 class="k7v2q-section-title">Integrations and API</h2>
+
+<div class="k7v2q-subsection" id="microsoft-integrations" data-toc-title="Microsoft integrations" data-parent="integrations-and-api">
+<h3 class="k7v2q-subheading">Microsoft integrations</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Which Microsoft integrations does Desk365 have?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li>Microsoft Teams (Support Bot, Agent Bot and AI Agent)</li>
+<li>Microsoft Entra ID single sign-on, and Entra ID user sync through SCIM 2.0 (Plus and Premium)</li>
+<li>A Power Automate connector</li>
+<li>A Microsoft 365 Copilot plugin for Word, Excel, PowerPoint, Outlook and Teams</li>
+<li>Microsoft Intune sync for asset management (Premium, public beta)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="third-party-tools-and-api" data-toc-title="Third-party tools and API" data-parent="integrations-and-api">
+<h3 class="k7v2q-subheading">Third-party tools and API</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 connect to Jira, Asana, Azure DevOps or Power BI?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes:</p>
+<ul>
+<li><strong>Jira and Power BI:</strong> through the Desk365 API</li>
+<li><strong>Asana, Microsoft Planner and Azure DevOps:</strong> through Power Automate</li>
+</ul>
+<p>Recurring tickets can also be set up through Power Automate.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 integrate with Slack, Zapier or Teams Phone?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 doesn’t offer native Slack, Zapier or Teams Phone integrations. Its Power Automate connector links Desk365 to hundreds of Microsoft and third-party apps.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 have an API?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 has a REST API and webhooks on every plan. The API covers tickets, contacts, time entries, ticket activities, ticket search, ticket import with full conversation history, and asset management records. Rate limits are 100 requests per hour on Standard and 50 requests per minute on Plus and Premium. See the <a href="https://apps.desk365.io/apis/api-docs.html" rel="noopener" target="_blank">API documentation</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="data-migration" data-toc-title="Data migration" data-parent="integrations-and-api">
+<h3 class="k7v2q-subheading">Data migration</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I import data from another helpdesk?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. A built-in Freshdesk migration moves tickets, contacts, companies and knowledge base articles from a Freshdesk export file, and pulls attachments and full conversations with a Freshdesk API key. For other tools, migration assistance is included at no extra cost, and the API can import tickets with their conversations.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="security-compliance-and-hosting" data-nav-label="Security">
+<h2 class="k7v2q-section-title">Security, compliance and hosting</h2>
+
+<div class="k7v2q-subsection" id="compliance" data-toc-title="Compliance" data-parent="security-compliance-and-hosting">
+<h3 class="k7v2q-subheading">Compliance</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 SOC 2 and GDPR compliant?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 is SOC 2 Type 2 certified and GDPR compliant.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 HIPAA-ready? Will it sign a BAA?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 is HIPAA-ready on the Premium plan, and BAAs are available with Premium. Request one by emailing help@desk365.io. Premium adds:</p>
+<ul>
+<li>Encrypted ePHI and PII fields with role-based visibility</li>
+<li>Encrypted field logs</li>
+<li>Automatic data redaction of SSNs, card numbers, phone numbers, emails and IP addresses in tickets</li>
+</ul>
+<p>Allowed email domains and channel controls further limit who can reach the helpdesk.</p>
+<p>See <a href="https://help.desk365.io/en/articles/ensuring-hipaa-compliance-in-desk365/" rel="noopener" target="_blank">Desk365’s HIPAA guide</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 support FedRAMP or Microsoft GCC High?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 doesn’t hold FedRAMP authorization and doesn’t support GCC or GCC High.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="hosting-and-encryption" data-toc-title="Hosting and encryption" data-parent="security-compliance-and-hosting">
+<h3 class="k7v2q-subheading">Hosting and encryption</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Where is Desk365 data hosted?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 data is hosted in AWS data centers in the United States and the European Union, inside private networks (VPCs) Desk365 manages. Customers can choose their data center location, and EU customers can use EU-based data centers. The Desk365 Teams bots are hosted on Microsoft Azure.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 host data in Australia, the UK, Canada or other regions?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 hosts data only in the United States and the European Union.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How is data encrypted?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Data in transit is protected with TLS 1.2 or higher, RSA encryption and 2048-bit keys. Stored data sits on volumes encrypted with AES-256.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="access-and-audit-logs" data-toc-title="Access and audit logs" data-parent="security-compliance-and-hosting">
+<h3 class="k7v2q-subheading">Access and audit logs</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What sign-in and access controls are available?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li><strong>Sign-in:</strong> admins choose email login, Microsoft Entra SSO, both, or SSO only, separately for agents and end users.</li>
+<li><strong>MFA:</strong> available on every plan, through authenticator apps (Microsoft Authenticator, Google Authenticator, Authy) or email one-time passwords.</li>
+<li><strong>Policies:</strong> custom password policies and session timeouts.</li>
+<li><strong>Ticket scope:</strong> custom roles limit agents to all tickets (Global Access), their group’s tickets (Group Only Access) or their own tickets (Agent Only Access).</li>
+</ul>
+<p>Microsoft Entra ID is the only supported SSO identity provider.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 have audit logs?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Premium. Audit logs cover seven areas: access (sign-ins and sign-outs), accounts, assets, encrypted fields, settings, software and tickets, including permanently deleted tickets. They also record automation rule changes and API actions. Logs can be filtered by date, user, area, action and source.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="competitors-and-switching" data-nav-label="Comparisons">
+<h2 class="k7v2q-section-title">Competitors and switching</h2>
+
+<div class="k7v2q-subsection" id="pricing-at-a-glance" data-toc-title="Pricing at a glance" data-parent="competitors-and-switching">
+<h3 class="k7v2q-subheading">Pricing at a glance</h3>
+<div class="k7v2q-intro">
+<p>Prices are per agent per month on annual billing unless noted, as published in 2026. Verify with each vendor before budgeting.</p>
+<div class="k7v2q-table-wrap"><table class="k7v2q-table">
+<thead>
+<tr>
+<th>Vendor</th>
+<th>Entry paid price</th>
+<th>Higher tier</th>
+<th>Free option</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desk365</td>
+<td>$12</td>
+<td>$32 Premium</td>
+<td>Yes, up to 50 tickets per month</td>
+</tr>
+<tr>
+<td>Zoho Desk</td>
+<td>$7 Express (up to 5 agents); $14 Standard</td>
+<td>$40 Enterprise</td>
+<td>Yes, up to 3 agents</td>
+</tr>
+<tr>
+<td>ManageEngine ServiceDesk Plus (cloud)</td>
+<td>$13 per technician</td>
+<td>$67 per technician</td>
+<td>Standard edition, up to 5 technicians</td>
+</tr>
+<tr>
+<td>Zendesk</td>
+<td>$19 Support Team</td>
+<td>$115 Suite Professional</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Freshdesk</td>
+<td>$19 Growth</td>
+<td>$89 Enterprise</td>
+<td>Up to 2 agents for 6 months</td>
+</tr>
+<tr>
+<td>Freshservice</td>
+<td>$19 Starter</td>
+<td>$99 Pro (Enterprise quoted)</td>
+<td>No, 14-day trial</td>
+</tr>
+<tr>
+<td>Jira Service Management</td>
+<td>$21.50 Standard (monthly list)</td>
+<td>$55.28 Premium (monthly list)</td>
+<td>Yes, up to 3 agents</td>
+</tr>
+<tr>
+<td>HappyFox</td>
+<td>$24 Basic</td>
+<td>$99 Pro (Enterprise Pro on request)</td>
+<td>No, 14-day trial</td>
+</tr>
+<tr>
+<td>Help Scout</td>
+<td>$25 per user</td>
+<td>$75 per user</td>
+<td>Yes, 5 users and 100 contacts per month</td>
+</tr>
+<tr>
+<td>Tikit</td>
+<td>$26 (annual only)</td>
+<td>$49</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Spiceworks Cloud Help Desk</td>
+<td>$6 Premium</td>
+<td>Not applicable</td>
+<td>Yes, Core plan with ads</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="customer-support-tools" data-toc-title="Customer support tools" data-parent="competitors-and-switching">
+<h3 class="k7v2q-subheading">Customer support tools</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Zendesk vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Zendesk charges $19 for Support Team, $55 for Suite Team and $115 for Suite Professional; Suite Enterprise is quote-only. Its Copilot add-on costs $50 per agent per month. Desk365 includes AI Copilot in its $22 Plus plan, and Premium at $32 adds asset management and HIPAA-ready controls. Zendesk offers skills-based routing and native live chat, which Desk365 doesn’t.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Freshdesk vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Freshdesk’s Growth, Pro and Enterprise plans cost $19, $55 and $89. Freddy AI Copilot is an extra $29 per agent per month, available only on Pro and Enterprise. Its free program covers up to two agents for six months.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Zoho Desk vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Zoho Desk is free for up to three agents. Express costs $7 but is capped at five agents, so most growing teams start at Standard for $14; Professional is $23 and Enterprise is $40. Desk365’s advantage is Microsoft depth: native Teams ticketing and AI Agent, Entra ID SSO and sync, Intune sync and a Microsoft 365 Copilot plugin.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Help Scout vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Help Scout costs $25, $45 and $75 per user per month on annual billing. AI Answers is billed separately at $0.75 per resolution.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">HappyFox vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>HappyFox costs $24 (Basic, up to 5 agents), $49 (Team) and $99 (Pro); Enterprise Pro pricing is available on request. Unlimited-agent plans start at $1,999 a month, and HappyFox AI starts at $14 per agent.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="itsm-and-service-desks" data-toc-title="ITSM and service desks" data-parent="competitors-and-switching">
+<h3 class="k7v2q-subheading">ITSM and service desks</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Freshservice vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Freshservice costs $19 (Starter), $49 (Growth) and $99 (Pro); Enterprise is quoted. Asset management starts at Growth with 100 Asset Units included, where a server counts as four units. Change management requires Pro, and Freddy AI Copilot adds $29 per agent. Desk365 includes change and approval management on Plus at $22.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Jira Service Management vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>JSM is free for up to three agents. Standard lists at $21.50 and Premium at $55.28 per agent per month on monthly billing. Change management requires Premium, and SSO needs the Atlassian Guard add-on at $4.20 per user per month. Desk365 includes change management on Plus and Entra SSO without an add-on.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">ManageEngine ServiceDesk Plus vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>ServiceDesk Plus Cloud costs $13 (Standard), $27 (Professional) and $67 (Enterprise) per technician per month in English, and Standard is free for up to five technicians. Asset management starts at Professional; change and release management require Enterprise or a $2,395-a-year add-on. It suits teams that want deep ITIL and on-premises options.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">SysAid vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>SysAid publishes its Professional plan at $89 per agent per month; Enterprise is quoted, from 20 agents.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">ServiceNow vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>ServiceNow doesn’t publish pricing and targets large enterprises that need deep ITIL process control. Desk365 publishes its prices and needs no implementation project.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="microsoft-native-helpdesks" data-toc-title="Microsoft-native helpdesks" data-parent="competitors-and-switching">
+<h3 class="k7v2q-subheading">Microsoft-native helpdesks</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Tikit vs Desk365</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Tikit is the closest Microsoft-native rival. Its three plans cost $26, $39 and $49 per agent per month, billed annually only, with sales quotes above 200 agents. Desk365 costs less at every tier and adds a free plan, monthly billing, and email, portal and widget channels on its entry plan.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="reviews-setup-limits-and-support" data-nav-label="Support">
+<h2 class="k7v2q-section-title">Reviews, setup, limits and support</h2>
+
+<div class="k7v2q-subsection" id="reviews" data-toc-title="Reviews" data-parent="reviews-setup-limits-and-support">
+<h3 class="k7v2q-subheading">Reviews</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What do users say about Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 is rated 4.9 out of 5 on G2. Reviewers most often praise the Teams integration, which lets users and agents submit and handle tickets without leaving Teams, along with ease of use and responsive support.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What do reviewers criticize?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>The most repeated criticism is reporting depth: reviewers ask for richer metrics and knowledge base reporting.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="setup-and-migration" data-toc-title="Setup and migration" data-parent="reviews-setup-limits-and-support">
+<h3 class="k7v2q-subheading">Setup and migration</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How long does setup take?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 works out of the box with a simple setup, and includes free setup and installation calls.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can it run in Teams from day one?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Installing the Desk365 Teams app enables the Support Bot and Agent Bot, and admins can auto-install and pin the Support Bot for everyone. The AI Agent for Teams needs the AI Agent set up first, then admin consent in the Teams Admin Center.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I migrate my data?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Freshdesk data imports in a few clicks with the built-in migration tool, and migration from other tools is included at no extra cost.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="customer-support" data-toc-title="Customer support" data-parent="reviews-setup-limits-and-support">
+<h3 class="k7v2q-subheading">Customer support</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What support does Desk365 provide?</span>
+</div>
+<div class="k7v2q-faq-a">
+<ul>
+<li>24/7 email support on every plan</li>
+<li>Free setup and installation calls</li>
+<li>Migration assistance</li>
+<li>A help center at <a href="https://help.desk365.io/en/" rel="noopener" target="_blank">help.desk365.io</a></li>
+</ul>
+<p>Email support@desk365.io for product help, and help@desk365.io for compliance requests such as a BAA or questions about the AI Add-on Terms.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="how-to-questions" data-nav-label="How-to">
+<h2 class="k7v2q-section-title">How-to questions</h2>
+
+<div class="k7v2q-subsection" id="setup-and-configuration" data-toc-title="Setup and configuration" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Setup and configuration</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I get support requests into Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Connect your support email address in Desk365 settings, or forward it from Microsoft 365 or Gmail, so incoming messages become tickets automatically. Then turn on the channels you want: the Microsoft Teams app, a web form or a web widget. All of them feed the same queue.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I set up an automation rule?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>In Desk365 admin settings, create a rule that runs when a ticket is created or updated. Set conditions on ticket fields, customer properties or keywords, including exact-match operators for subject and description, then choose actions such as assigning, tagging, replying or notifying in Teams. See the <a href="https://help.desk365.io/en/collections/automations/" rel="noopener" target="_blank">automations guides</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I stop tickets from piling up with whoever is fastest to claim them?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Turn on round robin assignment to spread new tickets evenly, or load-based assignment to account for each agent’s open tickets. Both are on Plus and Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I set up canned responses for common questions?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Save the reply as a canned response in Desk365. Agents insert it into a ticket in a couple of clicks instead of retyping it.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I set up an SLA policy?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Set response and resolution targets for each ticket priority, pick the business hours they follow, and apply the policy to tickets. Desk365 then tracks every ticket against it and sends reminders before a deadline. See <a href="https://help.desk365.io/en/articles/how-to-configure-slas-and-apply-them-to-tickets/" rel="noopener" target="_blank">How to configure SLAs</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="request-intake-and-email" data-toc-title="Request intake and email" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Request intake and email</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does every incoming request need to go through a form?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Email and Teams messages become tickets automatically without a form. Web forms and widgets are there for teams that want specific fields collected up front.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 manage several shared mailboxes?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Connect several custom support email addresses to one Desk365 account, send replies from group-based addresses, and store several email addresses per contact.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 route tickets by sender domain, subject line or keywords?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Automation rules can match on ticket fields, requester and company properties and keywords, with exact-match operators for subject and description.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">What happens when the free plan’s 50-ticket limit is reached?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Once 50 tickets are created in a month, no more can be submitted until the next month or an upgrade to a paid plan.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="microsoft-teams" data-toc-title="Microsoft Teams" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Microsoft Teams</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I install the Support Bot for everyone in Teams?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>In the Microsoft Teams Admin Center, add the Desk365 Support Bot to an app setup policy as an installed and pinned app. It then appears in every assigned user’s Teams app bar.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I deploy the AI Agent in Microsoft Teams?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Set up the AI Agent in Desk365 first. Then add your allowed email domains, add or deploy the Desk365 AI Agent app from the Teams Admin Center, grant admin consent, and optionally pin it with a setup policy. See the <a href="https://help.desk365.io/en/articles/microsoft-teams-ai-agent-setup-guide/" rel="noopener" target="_blank">Teams AI Agent setup guide</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Microsoft Teams have a built-in ticketing system?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Microsoft Teams has no native ticketing. Desk365 adds ticket creation, tracking, agent replies, notifications and an AI Agent inside Teams.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can people outside my organization raise tickets in Teams?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. You can allow contacts from specific email domains to use the Support Bot and the Teams AI Agent, and Teams admins can deploy the AI Agent to guests and external users.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can users approve requests and answer satisfaction surveys in Teams?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. With the Teams AI Agent, users get ticket updates, approval requests and CSAT surveys in the same chat and can respond there.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 available on Microsoft Marketplace?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 is listed on <a href="https://marketplace.microsoft.com/en-us/product/wa200003323" rel="noopener" target="_blank">Microsoft Marketplace</a>, and its Power Automate connector is documented on <a href="https://learn.microsoft.com/en-us/connectors/desk365/" rel="noopener" target="_blank">Microsoft Learn</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="ai-and-automation" data-toc-title="AI and automation" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">AI and automation</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can some questions be resolved without an agent at all?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. The AI Agent add-on answers simple, repetitive questions from your knowledge sources and creates a ticket when a person is needed.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does the AI Agent show where its answers come from?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. AI Agent replies include references to the sources they used.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I run more than one AI Agent?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Create several AI Agents, each with its own persona, knowledge sources and deployment channels.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does automation replace the need for an agent to review anything?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Automation handles routing and repetitive work. Decisions and sensitive replies still go to a person.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="reporting" data-toc-title="Reporting" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Reporting</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I know if my team is meeting its SLA targets?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 SLA reporting shows how often your team meets response and resolution targets by priority, so a manager sees where it is falling behind.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I see how individual agents are performing?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Agent and group performance dashboards show response and resolution times, and on Plus and Premium a CSAT dashboard shows ratings per agent.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can reports be automated instead of pulled manually?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Plus and Premium. Scheduled reports and scheduled ticket exports arrive automatically.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I build my own dashboards outside Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Power BI connects through the Desk365 API.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="platform" data-toc-title="Platform" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Platform</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can we customize the look of our support portal?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 supports a custom portal domain, portal customization, custom email templates, custom ticket views and portal language settings on every plan.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 warn agents when two people work the same ticket?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 shows real-time ticket updates and detects when another agent is working on the same ticket.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I export my data?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Export tickets, contacts and companies on every plan, and schedule ticket exports on Plus and Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 cloud-only?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 is a cloud service hosted on AWS in the US and EU; it doesn’t offer an on-premises edition.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 have a partner program?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. See the <a href="/partner-program/" rel="noopener" target="_blank">Desk365 partner program</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="industries" data-toc-title="Industries" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Industries</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for healthcare organizations?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Premium. It includes HIPAA-ready controls, a BAA on request, encrypted PHI fields, data redaction and audit logs. See <a href="/industries/helpdesk-software-for-healthcare/" rel="noopener" target="_blank">helpdesk for healthcare</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for government organizations?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 offers SSO, role-based ticket scope, audit logs on Premium and US or EU hosting. It doesn’t hold FedRAMP authorization or support GCC High. See <a href="/industries/helpdesk-software-for-government-organization/" rel="noopener" target="_blank">helpdesk for government</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for schools and universities?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Departments can run separate groups, forms and SLAs, with a self-service portal and knowledge base for students and staff. See <a href="/industries/school-helpdesk-software/" rel="noopener" target="_blank">helpdesk for education</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for law firms?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 offers encrypted fields, data redaction and audit logs on Premium, plus role-based ticket scope and Entra SSO. See <a href="https://www.desk365.io/legal-helpdesk" rel="noopener" target="_blank">helpdesk for legal teams</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for non-profits?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. A free plan covers up to 50 tickets a month and Standard starts at $12 per agent; there’s no separate non-profit discount. See <a href="/industries/helpdesk-software-for-non-profit-ngo/" rel="noopener" target="_blank">helpdesk for non-profits</a>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="pricing-identity-and-assets" data-toc-title="Pricing, identity and assets" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Pricing, identity and assets</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How much does Desk365 cost for 3, 5, 10 or 20 agents?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 costs $12, $22 or $32 per agent per month on annual billing, so a team’s monthly cost is:</p>
+<div class="k7v2q-table-wrap"><table class="k7v2q-table">
+<thead>
+<tr>
+<th>Agents</th>
+<th>Standard</th>
+<th>Plus</th>
+<th>Premium</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>$36</td>
+<td>$66</td>
+<td>$96</td>
+</tr>
+<tr>
+<td>5</td>
+<td>$60</td>
+<td>$110</td>
+<td>$160</td>
+</tr>
+<tr>
+<td>10</td>
+<td>$120</td>
+<td>$220</td>
+<td>$320</td>
+</tr>
+<tr>
+<td>20</td>
+<td>$240</td>
+<td>$440</td>
+<td>$640</td>
+</tr>
+</tbody>
+</table></div>
+<p>End users are free, so headcount doesn’t change the price. AI Agent credits beyond the monthly allowance are extra, at $50 per 1,000.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Microsoft Entra SSO the same as Entra ID sync?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Entra SSO lets agents and end users sign in to Desk365 with their Microsoft account. Entra ID sync uses SCIM 2.0 to create and update Desk365 contacts from your directory, including mapped fields such as company and department. Sync is on Plus and Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I import assets and software from a CSV file?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Premium. Desk365 imports and exports assets, and imports software in bulk from CSV, updating existing records instead of creating duplicates. Intune-managed devices can also be synced (public beta).</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 track software licenses?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Premium. Software management tracks licenses, ownership and usage alongside hardware assets.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 work with Copilot Studio?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Desk365 integrates with Microsoft 365 Copilot through its Copilot plugin and with Power Automate through its connector. It doesn’t offer a Copilot Studio integration.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does buying Premium make my helpdesk HIPAA-ready automatically?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>No. Premium provides the controls and a BAA on request, and you configure them: mark ePHI fields, set role access, restrict allowed domains and turn on data redaction. See <a href="https://help.desk365.io/en/articles/ensuring-hipaa-compliance-in-desk365/" rel="noopener" target="_blank">Desk365’s HIPAA guide</a>.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can dashboards be built around our own ticket views?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Agents create custom ticket views, dashboards are customizable on every plan, and Plus and Premium add multiple dashboards so each team can have its own.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="getting-help" data-toc-title="Getting help" data-parent="how-to-questions">
+<h3 class="k7v2q-subheading">Getting help</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I request a BAA?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Email help@desk365.io. BAAs are available with the Premium plan.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Who do I contact if something in Desk365 is not working as expected?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Email support@desk365.io with a description of the issue, an example ticket or automation rule if relevant, and what you expected to happen. Setup guides are at <a href="https://help.desk365.io/en/" rel="noopener" target="_blank">help.desk365.io</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="k7v2q-section" id="questions-by-role" data-nav-label="By Role">
+<h2 class="k7v2q-section-title">Questions by role</h2>
+
+<div class="k7v2q-subsection" id="it-specialists" data-toc-title="IT specialists" data-parent="questions-by-role">
+<h3 class="k7v2q-subheading">IT specialists</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 stop employees from emailing IT instead of submitting a ticket?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 turns your support inbox into the ticket queue itself. Every message to your support address becomes a ticket with its full reply thread, and employees can also open tickets in Microsoft Teams, a web form or a widget on your intranet.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 handle a flood of password reset requests?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 tags, assigns or replies to repetitive requests with automation rules, and canned responses close routine tickets in a couple of clicks. On Plus and Premium, the AI Agent can answer common how-to questions from your knowledge base before a ticket is raised. It doesn’t reset passwords itself.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can employees track the status of their own IT tickets?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Employees see their tickets and status in the support portal, which can run on your own domain, or check status and reply through the Support Bot in Teams.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">We are still tracking IT requests through a shared mailbox. Can Desk365 replace that?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 converts incoming email into tickets, keeps the full thread, and lets several agents work one queue without duplicate replies. Migration assistance is included.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 give us visibility into recurring IT issues?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Ticket trend reports show volume and pattern changes over time, and custom reports let you slice by category, tag or field.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="customer-service-leads" data-toc-title="Customer service leads" data-parent="questions-by-role">
+<h3 class="k7v2q-subheading">Customer service leads</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 reduce our average first response time?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Desk365 shortens first response time with automatic routing, canned responses and, on Plus and Premium, AI-drafted replies. SLA reminders flag tickets before the first-response deadline.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Is Desk365 suitable for a team that handles both customer support and internal IT requests?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Run each queue as its own group with its own forms and SLA policies, and give agents Group Only Access so they see only their queue’s tickets.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How does Desk365 help a support team hit its CSAT goals?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>On Plus and Premium, CSAT surveys go out after a ticket closes, a CSAT dashboard shows trends by agent and group, and agents or groups can be notified when a response arrives.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 support a team that is scaling quickly?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Agent seats can be added or removed at any time with pro-rated billing, and automation and AI drafting let volume grow faster than headcount.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="operations-directors" data-toc-title="Operations directors" data-parent="questions-by-role">
+<h3 class="k7v2q-subheading">Operations directors</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 standardize service requests across HR, finance, facilities and legal?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Give each function its own group, ticket forms, fields, routing rules and SLA policies, all on one account. Custom departments for grouping contacts are a Premium feature.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can Desk365 replace our spreadsheet-based request tracking?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Every request becomes a ticket with an owner, an SLA clock, automatic assignment and a status the requester can check in the portal.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Does Desk365 give an operations director one view across departments?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Reports and dashboards can be filtered per group or rolled up across all of them, and Plus adds multiple dashboards so each department head gets their own.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How fast can a new department get set up on Desk365?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Adding a department means creating its group, ticket form, fields and SLA policy on the same account, with no new software to deploy.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="k7v2q-subsection" id="business-admins" data-toc-title="Business admins" data-parent="questions-by-role">
+<h3 class="k7v2q-subheading">Business admins</h3>
+<div class="k7v2q-accordion">
+
+<div class="k7v2q-faq-item is-open">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="true">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">How do I keep new hire onboarding from falling through the cracks between IT, facilities and HR?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Use a custom onboarding form, an automation rule that routes the request, and a Tasks To Do checklist on the ticket for each team’s steps. Tasks and approvals are on Plus and Premium.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">Can I track approvals, like purchase requests or expense sign-offs, instead of chasing them over email?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes, on Plus and Premium. Change and approval management routes a request through defined approval stages, and approvers can respond from Teams.</p>
+</div>
+</div>
+<div class="k7v2q-faq-item">
+<div class="k7v2q-faq-q" role="button" tabindex="0" aria-expanded="false">
+<span class="k7v2q-caret" aria-hidden="true"></span>
+<span class="k7v2q-q-text">I don’t have a formal operations team. Can one person realistically run this?</span>
+</div>
+<div class="k7v2q-faq-a">
+<p>Yes. Desk365 starts at one agent, and automation rules, canned responses and a knowledge base handle the repetitive work.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('desk365-faq');
+  if (!root) return;
+
+  var TOC_DATA = [{"id": "what-is-desk365", "label": "What is Desk365", "subs": [{"id": "about-desk365", "title": "About Desk365"}, {"id": "what-it-does", "title": "What it does"}]}, {"id": "who-desk365-is-for", "label": "Who Desk365 is for", "subs": [{"id": "teams-and-use-cases", "title": "Teams and use cases"}, {"id": "size-and-organization-type", "title": "Size and organization type"}, {"id": "fit-and-limitations", "title": "Fit and limitations"}]}, {"id": "features", "label": "Features", "subs": [{"id": "channels-and-teams", "title": "Channels and Teams"}, {"id": "ai-agent-and-ai-copilot", "title": "AI Agent and AI Copilot"}, {"id": "routing-slas-and-workflows", "title": "Routing, SLAs and workflows"}, {"id": "it-asset-management", "title": "IT asset management"}, {"id": "mobile-and-languages", "title": "Mobile and languages"}]}, {"id": "ai-agent-credits", "label": "AI Agent credits", "subs": [{"id": "pricing-and-usage", "title": "Pricing and usage"}, {"id": "reporting-and-governance", "title": "Reporting and governance"}]}, {"id": "pricing-and-plans", "label": "Pricing and plans", "subs": [{"id": "pricing-basics", "title": "Pricing basics"}, {"id": "agents-and-end-users", "title": "Agents and end users"}, {"id": "plan-comparison", "title": "Plan comparison"}, {"id": "billing-and-switching", "title": "Billing and switching"}]}, {"id": "integrations-and-api", "label": "Integrations and API", "subs": [{"id": "microsoft-integrations", "title": "Microsoft integrations"}, {"id": "third-party-tools-and-api", "title": "Third-party tools and API"}, {"id": "data-migration", "title": "Data migration"}]}, {"id": "security-compliance-and-hosting", "label": "Security, compliance and hosting", "subs": [{"id": "compliance", "title": "Compliance"}, {"id": "hosting-and-encryption", "title": "Hosting and encryption"}, {"id": "access-and-audit-logs", "title": "Access and audit logs"}]}, {"id": "competitors-and-switching", "label": "Competitors and switching", "subs": [{"id": "pricing-at-a-glance", "title": "Pricing at a glance"}, {"id": "customer-support-tools", "title": "Customer support tools"}, {"id": "itsm-and-service-desks", "title": "ITSM and service desks"}, {"id": "microsoft-native-helpdesks", "title": "Microsoft-native helpdesks"}]}, {"id": "reviews-setup-limits-and-support", "label": "Reviews, setup, limits and support", "subs": [{"id": "reviews", "title": "Reviews"}, {"id": "setup-and-migration", "title": "Setup and migration"}, {"id": "customer-support", "title": "Customer support"}]}, {"id": "how-to-questions", "label": "How-to questions", "subs": [{"id": "setup-and-configuration", "title": "Setup and configuration"}, {"id": "request-intake-and-email", "title": "Request intake and email"}, {"id": "microsoft-teams", "title": "Microsoft Teams"}, {"id": "ai-and-automation", "title": "AI and automation"}, {"id": "reporting", "title": "Reporting"}, {"id": "platform", "title": "Platform"}, {"id": "industries", "title": "Industries"}, {"id": "pricing-identity-and-assets", "title": "Pricing, identity and assets"}, {"id": "getting-help", "title": "Getting help"}]}, {"id": "questions-by-role", "label": "Questions by role", "subs": [{"id": "it-specialists", "title": "IT specialists"}, {"id": "customer-service-leads", "title": "Customer service leads"}, {"id": "operations-directors", "title": "Operations directors"}, {"id": "business-admins", "title": "Business admins"}]}];
+
+  var navEl = root.querySelector('.k7v2q-nav');
+  var navLinks = Array.prototype.slice.call(root.querySelectorAll('.k7v2q-nav-link'));
+  var sections = Array.prototype.slice.call(root.querySelectorAll('.k7v2q-section'));
+  var tocEl = root.querySelector('#desk365-faq-toc');
+  var tocHead = root.querySelector('#desk365-faq-toc-head');
+  var tocHeading = root.querySelector('#desk365-faq-toc-heading');
+  var tocBody = root.querySelector('#desk365-faq-toc-body');
+
+  /*
+   * IMPORTANT:
+   * We do NOT calculate the destination from a guessed header/nav height.
+   * We first move to the target, then measure the FAQ nav's ACTUAL visible
+   * bottom edge in the viewport, and finally correct the scroll until the
+   * target is exactly 30px below that edge.
+   */
+  var SCROLL_GAP = 30;
+  var POSITION_TOLERANCE = 0.75;
+  var MAX_CORRECTIONS = 8;
+
+  function renderedNavHeight() {
+    if (!navEl) return 58;
+    var rect = navEl.getBoundingClientRect();
+    return rect.height || navEl.offsetHeight || 58;
+  }
+
+  function syncNavHeight() {
+    root.style.setProperty('--k7v2q-nav-rendered-h', renderedNavHeight() + 'px');
+  }
+
+  function referenceLine() {
+    if (!navEl) return SCROLL_GAP;
+    return navEl.getBoundingClientRect().bottom + SCROLL_GAP;
+  }
+
+  function correctTargetPosition(targetEl, attempt, done) {
+    if (!targetEl) return;
+    attempt = attempt || 0;
+
+    window.requestAnimationFrame(function () {
+      syncNavHeight();
+
+      var desiredTop = referenceLine();
+      var actualTop = targetEl.getBoundingClientRect().top;
+      var delta = actualTop - desiredTop;
+
+      if (Math.abs(delta) > POSITION_TOLERANCE) {
+        /*
+         * Positive delta  => target is too low, scroll down.
+         * Negative delta  => target is hidden too high, scroll up.
+         */
+        window.scrollBy(0, delta);
+      }
+
+      if (attempt < MAX_CORRECTIONS) {
+        correctTargetPosition(targetEl, attempt + 1, done);
+      } else if (typeof done === 'function') {
+        done();
+      }
+    });
+  }
+
+  function scrollToTarget(targetEl) {
+    if (!targetEl) return;
+
+    /*
+     * First move the target into view. We deliberately use an instant first
+     * move so WordPress/Elementor/native anchor offsets cannot leave the
+     * heading under the sticky navigation. The correction loop below then
+     * enforces the exact 30px final gap using live DOM measurements.
+     */
+    targetEl.scrollIntoView({ block: 'start', inline: 'nearest', behavior: 'auto' });
+    correctTargetPosition(targetEl, 0, onScroll);
+  }
+
+  function findSectionData(sectionId) {
+    for (var i = 0; i < TOC_DATA.length; i++) {
+      if (TOC_DATA[i].id === sectionId) return TOC_DATA[i];
+    }
+    return null;
+  }
+
+  function buildTOC(sectionId, currentSubId) {
+    if (!tocBody) return;
+    var data = findSectionData(sectionId);
+
+    if (tocHeading && data) tocHeading.textContent = data.label;
+    tocBody.innerHTML = '';
+
+    if (!data || !data.subs || !data.subs.length) {
+      var empty = document.createElement('div');
+      empty.className = 'desk365-faq-toc-empty';
+      empty.textContent = 'No subsections on this page.';
+      tocBody.appendChild(empty);
+      return;
+    }
+
+    var ul = document.createElement('ul');
+    data.subs.forEach(function (sub) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = '#' + sub.id;
+      a.className = 'desk365-faq-toc-link';
+      a.setAttribute('data-target', sub.id);
+      a.textContent = sub.title;
+      if (sub.id === currentSubId) a.classList.add('is-current');
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    tocBody.appendChild(ul);
+  }
+
+  function setActiveNav(sectionId) {
+    navLinks.forEach(function (link) {
+      link.classList.toggle('is-active', link.getAttribute('data-target') === sectionId);
+    });
+  }
+
+  var lastSection = null;
+  var lastSub = null;
+
+  function onScroll() {
+    if (!sections.length) return;
+
+    syncNavHeight();
+    var line = referenceLine();
+
+    var currentSection = sections[sections.length - 1].id;
+    for (var i = 0; i < sections.length; i++) {
+      var rect = sections[i].getBoundingClientRect();
+      if (rect.bottom > line + 1) {
+        currentSection = sections[i].id;
+        break;
+      }
+    }
+
+    var currentSub = null;
+    var sectionEl = document.getElementById(currentSection);
+    if (sectionEl) {
+      var subs = sectionEl.querySelectorAll('.k7v2q-subsection');
+      for (var j = 0; j < subs.length; j++) {
+        var r2 = subs[j].getBoundingClientRect();
+        if (r2.top <= line + 1) currentSub = subs[j].id;
+      }
+      if (!currentSub && subs.length) currentSub = subs[0].id;
+    }
+
+    if (currentSection !== lastSection || currentSub !== lastSub) {
+      lastSection = currentSection;
+      lastSub = currentSub;
+      setActiveNav(currentSection);
+      buildTOC(currentSection, currentSub);
+    }
+  }
+
+  var ticking = false;
+  function requestTick() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      onScroll();
+      ticking = false;
+    });
+  }
+
+  window.addEventListener('scroll', requestTick, { passive: true });
+  window.addEventListener('resize', function () {
+    syncNavHeight();
+    requestTick();
+  });
+
+  /* Keep the TOC sticky offset correct if the category nav wraps/un-wraps. */
+  if (window.ResizeObserver && navEl) {
+    var navResizeObserver = new ResizeObserver(function () {
+      syncNavHeight();
+      requestTick();
+    });
+    navResizeObserver.observe(navEl);
+  }
+
+  /*
+   * CAPTURE-PHASE anchor handler.
+   * WordPress/Elementor themes commonly install document-level hash scrolling.
+   * This handler runs for our FAQ links and stops those global handlers from
+   * applying a second, conflicting scroll after our exact positioning.
+   */
+  root.addEventListener('click', function (e) {
+    var link = e.target.closest
+      ? e.target.closest('.k7v2q-nav-link, .desk365-faq-toc-link')
+      : null;
+
+    if (!link || !root.contains(link)) return;
+
+    var targetId = link.getAttribute('data-target');
+    var targetEl = targetId ? document.getElementById(targetId) : null;
+    if (!targetEl) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+
+    scrollToTarget(targetEl);
+
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', '#' + targetId);
+    }
+  }, true);
+
+  /* FAQ accordion + TOC collapse behavior. */
+  root.addEventListener('click', function (e) {
+    var qBtn = e.target.closest ? e.target.closest('.k7v2q-faq-q') : null;
+    if (qBtn) {
+      var item = qBtn.closest('.k7v2q-faq-item');
+      var accordion = qBtn.closest('.k7v2q-accordion');
+      if (!item) return;
+      var wasOpen = item.classList.contains('is-open');
+
+      if (accordion) {
+        var openItems = accordion.querySelectorAll('.k7v2q-faq-item.is-open');
+        openItems.forEach(function (openItem) {
+          openItem.classList.remove('is-open');
+          var b = openItem.querySelector('.k7v2q-faq-q');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      if (!wasOpen) {
+        item.classList.add('is-open');
+        qBtn.setAttribute('aria-expanded', 'true');
+      }
+      return;
+    }
+
+    if (tocHead && (e.target === tocHead || tocHead.contains(e.target))) {
+      tocEl.classList.toggle('is-collapsed');
+      tocHead.setAttribute(
+        'aria-expanded',
+        tocEl.classList.contains('is-collapsed') ? 'false' : 'true'
+      );
+    }
+  });
+
+  root.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+    var el = e.target.closest ? e.target.closest('[role="button"]') : null;
+    if (!el || !root.contains(el)) return;
+    e.preventDefault();
+    el.click();
+  });
+
+  function correctCurrentHash() {
+    if (!window.location.hash) return;
+    var targetId;
+    try {
+      targetId = decodeURIComponent(window.location.hash.slice(1));
+    } catch (err) {
+      targetId = window.location.hash.slice(1);
+    }
+
+    var targetEl = targetId ? document.getElementById(targetId) : null;
+    if (targetEl && root.contains(targetEl)) scrollToTarget(targetEl);
+  }
+
+  window.addEventListener('hashchange', correctCurrentHash);
+
+  syncNavHeight();
+  onScroll();
+
+  /* Correct direct #links after initial layout and again after full page load. */
+  if (window.location.hash) {
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(correctCurrentHash);
+    });
+  }
+
+  window.addEventListener('load', function () {
+    syncNavHeight();
+    if (window.location.hash) correctCurrentHash();
+  });
+})();
+</script>
+
+</section>
+<!-- ============================================================
+     End Desk365 FAQ Page block
+     ============================================================ -->				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="post-tags">
+					</div>
+			</div>
+
+	<section id="comments" class="comments-area">
+
+	
+
+
+</section><!-- .comments-area -->
+</main>

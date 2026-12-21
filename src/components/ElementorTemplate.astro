@@ -1,0 +1,11 @@
+---
+// Renders a shared Elementor template (header, footer, popup) from src/templates.
+import { markCurrent, template, type CurrentItem } from '../lib/templates';
+interface Props {
+  name: string;
+  current?: CurrentItem[];
+}
+const { name, current = [] } = Astro.props;
+const html = markCurrent(template(name), current);
+---
+<Fragment set:html={html} />

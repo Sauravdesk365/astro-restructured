@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.astro/
+_reference/html/
+_reference/raw-assets/
+.DS_Store

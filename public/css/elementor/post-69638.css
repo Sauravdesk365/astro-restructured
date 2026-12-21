@@ -1,0 +1,21 @@
+.elementor-69638 .elementor-element.elementor-element-31ff332, .elementor-69638 .elementor-element.elementor-element-31ff332 > .elementor-background-overlay{border-radius:20px 20px 20px 20px;}.elementor-69638 .elementor-element.elementor-element-a8820ca > .elementor-element-populated, .elementor-69638 .elementor-element.elementor-element-a8820ca > .elementor-element-populated > .elementor-background-overlay, .elementor-69638 .elementor-element.elementor-element-a8820ca > .elementor-background-slideshow{border-radius:20px 20px 20px 20px;}.elementor-69638 .elementor-element.elementor-element-a8820ca > .elementor-element-populated{padding:0px 0px 0px 0px;}.elementor-69638 .elementor-element.elementor-element-d958a4d > .elementor-widget-container{border-radius:10px 10px 10px 10px;}.elementor-69638 .elementor-element.elementor-element-d958a4d .elementor-wrapper{--video-aspect-ratio:1.77777;}#elementor-popup-modal-69638{background-color:rgba(0,0,0,.8);justify-content:center;align-items:center;pointer-events:all;}#elementor-popup-modal-69638 .dialog-message{width:1000px;height:auto;}#elementor-popup-modal-69638 .dialog-close-button{display:flex;}#elementor-popup-modal-69638 .dialog-widget-content{border-radius:20px 20px 20px 20px;box-shadow:2px 8px 23px 3px rgba(0,0,0,0.2);}/* Start custom CSS for video, class: .elementor-element-d958a4d */.aspect {
+    position: relative;
+    width: 100%; /* Ensures the video takes full width of the container */
+    padding-top: 56.25%; /* 16:9 Aspect Ratio (height/width * 100) */
+    overflow: hidden;
+}
+
+.aspect iframe,
+.aspect video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}/* End custom CSS */
+/* Start custom CSS for column, class: .elementor-element-a8820ca */.elementor-column .popup-video-column iframe,
+.elementor-column .popup-video-column video {
+    width: 100%; /* Ensures the video fills the column width */
+    height: auto; /* Adjusts height automatically to maintain aspect ratio */
+    aspect-ratio: 16 / 9; /* Maintains a standard video aspect ratio for HD videos */
+}/* End custom CSS */

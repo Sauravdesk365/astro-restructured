@@ -1,0 +1,284 @@
+<div data-elementor-type="popup" data-elementor-id="42245" class="elementor elementor-42245 elementor-location-popup" data-elementor-settings="{&quot;prevent_scroll&quot;:&quot;yes&quot;,&quot;classes&quot;:&quot;mo-pop&quot;,&quot;triggers&quot;:[],&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-2f7062d9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2f7062d9" data-element_type="section" data-e-type="section">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b1cdd69" data-id="b1cdd69" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-bef09a6 elementor-widget elementor-widget-html" data-id="bef09a6" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					
+<style>
+  .d365-wrap {
+    --brand: #3F51B5;
+    --brand-dark: #282C81;
+    --border: #5664E0;
+    --text: #333333;
+    --muted: #666a80;
+    --hover: #DDE1F6;
+    --cta-bg: #F4F5FE;
+    --green: #8BB135;
+    --green-dark: #779A28;
+    --radius: 18px;
+    --ease: cubic-bezier(.4, 0, .2, 1);
+    font-family: 'Roboto', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .d365-wrap *, .d365-wrap *::before, .d365-wrap *::after { box-sizing: border-box; }
+
+  .d365-wrap .d365-nav {
+    background: #fff;
+    border: 2.5px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .d365-wrap .d365-menu { padding: 16px 16px 12px; margin: 0; }
+
+  /* ---------- Dropdowns: native <details>, no JavaScript needed ---------- */
+  .d365-wrap details { display: block !important; margin: 0; padding: 0; border: 0; }
+  .d365-wrap details > summary { list-style: none !important; }
+  .d365-wrap details > summary::-webkit-details-marker { display: none; }
+  .d365-wrap details > summary::marker { content: ""; }
+
+  /* Top-level rows (summary + plain links share one look) */
+  .d365-wrap .d365-row {
+    display: flex !important; align-items: center; justify-content: space-between;
+    width: 100%;
+    min-height: 48px;
+    margin: 0;
+    padding: 10px 12px;
+    font: 400 16px/1.2 'Roboto', sans-serif !important;
+    color: var(--brand) !important;
+    text-decoration: none !important;
+    text-transform: none;
+    background: transparent;
+    border: 0;
+    border-radius: 12px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .2s var(--ease);
+  }
+  .d365-wrap .d365-row:hover { background: var(--cta-bg); }
+
+  .d365-wrap .d365-row:focus-visible,
+  .d365-wrap .d365-subrow:focus-visible,
+  .d365-wrap .d365-link:focus-visible,
+  .d365-wrap .d365-card:focus-visible,
+  .d365-wrap .d365-btn:focus-visible { outline: 2px solid var(--border); outline-offset: 2px; }
+
+  .d365-wrap .d365-chev { width: 14px; height: 9px; flex: none; transition: transform .25s var(--ease); }
+  .d365-wrap details[open] > summary > .d365-chev { transform: rotate(180deg); }
+
+  /* Gentle reveal when a section opens */
+  .d365-wrap details[open] > .d365-body { animation: d365-in .25s var(--ease); }
+  @keyframes d365-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+  .d365-wrap .d365-body { padding: 4px 0 8px; }
+
+  /* Icon links */
+  .d365-wrap .d365-link {
+    display: flex !important; align-items: center; gap: 12px;
+    min-height: 44px; padding: 8px 12px; margin: 0;
+    font: 400 14px/1.3 'Roboto', sans-serif; color: var(--text) !important; text-decoration: none !important;
+    border-radius: 10px;
+    transition: background-color .2s var(--ease);
+  }
+  .d365-wrap .d365-link:hover { background: var(--hover); }
+  .d365-wrap .d365-link img { width: 24px !important; height: 24px !important; object-fit: contain; flex: none; margin: 0; border-radius: 6px; }
+  .d365-wrap .d365-link.d365-all { color: var(--brand) !important; font-weight: 500; }
+  .d365-wrap .d365-link.d365-all img { width: 16px !important; height: 16px !important; margin: 0 4px; border-radius: 0; object-position: center; }
+
+  /* Nested dropdowns (Industries / Teams) */
+  .d365-wrap .d365-subrow {
+    display: flex !important; align-items: center; justify-content: space-between;
+    width: 100%; min-height: 44px; padding: 8px 12px; margin: 0;
+    font: 500 14px 'Roboto', sans-serif !important; color: var(--brand-dark) !important;
+    border-radius: 10px; cursor: pointer; user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .d365-wrap .d365-subrow:hover { background: var(--cta-bg); }
+  .d365-wrap .d365-pm { width: 12px; height: 12px; position: relative; flex: none; }
+  .d365-wrap .d365-pm::before, .d365-wrap .d365-pm::after {
+    content: ""; position: absolute; left: 50%; top: 50%;
+    width: 10px; height: 1.5px; background: var(--brand-dark); border-radius: 2px;
+    transform: translate(-50%, -50%);
+    transition: transform .25s var(--ease);
+  }
+  .d365-wrap .d365-pm::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .d365-wrap details[open] > summary > .d365-pm::after { transform: translate(-50%, -50%) rotate(0deg); }
+  .d365-wrap .d365-sub .d365-body { padding: 0 0 4px; }
+
+  /* Cards with descriptions (Microsoft Integration + Resources) */
+  .d365-wrap .d365-card {
+    display: flex !important; align-items: flex-start; gap: 12px;
+    padding: 10px 12px; margin: 0; border: 0; border-radius: 10px;
+    background: transparent;
+    color: var(--text) !important; text-decoration: none !important;
+    transition: background-color .3s var(--ease);
+  }
+  .d365-wrap .d365-card:hover { background: var(--hover); }
+  .d365-wrap .d365-card img { width: 24px !important; height: 24px !important; object-fit: contain; flex: none; margin: 0; border-radius: 6px; }
+  .d365-wrap .d365-card strong { display: block; font-size: 14px; font-weight: 500; color: var(--text); margin-bottom: 2px; }
+  .d365-wrap .d365-card span { display: block; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+
+  /* CTA footer */
+  .d365-wrap .d365-cta {
+    background: var(--cta-bg);
+    padding: 20px 16px 24px;
+    display: flex; flex-direction: column; align-items: center; gap: 20px;
+  }
+  .d365-wrap .d365-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 244px; max-width: 100%; min-height: 48px; padding: 0 24px;
+    font: 500 14px 'Roboto', sans-serif; letter-spacing: .2px;
+    text-decoration: none !important; text-transform: uppercase;
+    border-radius: 6px;
+    transition: background-color .2s var(--ease), color .2s var(--ease), transform .1s;
+  }
+  .d365-wrap .d365-btn:active { transform: translateY(1px); }
+  .d365-wrap .d365-btn-primary { background: var(--green); color: #fff !important; }
+  .d365-wrap .d365-btn-primary:hover { background: var(--green-dark); }
+  .d365-wrap .d365-btn-outline {
+    background: #fff; color: var(--green) !important;
+    border: 2.5px solid var(--green);
+  }
+  .d365-wrap .d365-btn-outline:hover { background: var(--green); color: #fff !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .d365-wrap *, .d365-wrap *::before, .d365-wrap *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+
+<div class="d365-wrap">
+<nav class="d365-nav" aria-label="Main">
+  <div class="d365-menu">
+
+    <!-- FEATURES -->
+    <details name="d365-top">
+      <summary class="d365-row">
+        Features
+        <svg class="d365-chev" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M5.21094 5.39844C5.04175 5.39844 4.89136 5.34204 4.77856 5.22925L1.16919 1.61987C0.924805 1.39429 0.924805 0.999512 1.16919 0.773926C1.39478 0.529541 1.78955 0.529541 2.01514 0.773926L5.21094 3.95093L8.38794 0.773926C8.61353 0.529541 9.0083 0.529541 9.23389 0.773926C9.47827 0.999512 9.47827 1.39429 9.23389 1.61987L5.62451 5.22925C5.51172 5.34204 5.36133 5.39844 5.21094 5.39844Z" fill="#3F51B5"></path></svg>
+      </summary>
+      <div class="d365-body">
+        <a class="d365-link" href="/ai-agent/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21904.png" alt="">AI Agent</a>
+        <a class="d365-link" href="/asset-management/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21905.png" alt="">Asset Management</a>
+        <a class="d365-link" href="/knowledge-base/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21908.png" alt="">Knowledge Base</a>
+        <a class="d365-link" href="/automated-help-desk/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21906.png" alt="">Automations</a>
+        <a class="d365-link" href="/sla-management/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21907.png" alt="">SLAs</a>
+        <a class="d365-link" href="/help-desk-customization/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21909.png" alt="">Customization</a>
+        <a class="d365-link" href="/round-robin-ticket-assignment/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21910.png" alt="">Ticket Assignment</a>
+        <a class="d365-link" href="/helpdesk-reporting-analytics/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21911.png" alt="">Reports &amp; Analytics</a>
+        <a class="d365-link" href="/change-approval-management/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21912.png" alt="">Approval Management</a>
+        <a class="d365-link" href="/helpdesk-security/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21801-5.png" alt="">Helpdesk Security</a>
+        <a class="d365-link d365-all" href="/features/"><img width="12" height="12" src="/wp-content/uploads/2024/09/mon-1.svg" alt="" loading="lazy">Explore All Features</a>
+      </div>
+    </details>
+
+    <!-- SOLUTIONS -->
+    <details name="d365-top">
+      <summary class="d365-row">
+        Solutions
+        <svg class="d365-chev" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M5.21094 5.39844C5.04175 5.39844 4.89136 5.34204 4.77856 5.22925L1.16919 1.61987C0.924805 1.39429 0.924805 0.999512 1.16919 0.773926C1.39478 0.529541 1.78955 0.529541 2.01514 0.773926L5.21094 3.95093L8.38794 0.773926C8.61353 0.529541 9.0083 0.529541 9.23389 0.773926C9.47827 0.999512 9.47827 1.39429 9.23389 1.61987L5.62451 5.22925C5.51172 5.34204 5.36133 5.39844 5.21094 5.39844Z" fill="#3F51B5"></path></svg>
+      </summary>
+      <div class="d365-body d365-sub">
+        <details name="d365-sol">
+          <summary class="d365-subrow">Industries <span class="d365-pm" aria-hidden="true"></span></summary>
+          <div class="d365-body">
+            <a class="d365-link" href="/industries/helpdesk-software-for-banking-and-finance/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21913.png" alt="">Banking and Finance</a>
+            <a class="d365-link" href="/industries/helpdesk-software-for-healthcare/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21914.png" alt="">Healthcare</a>
+            <a class="d365-link" href="/industries/msp/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21915.png" alt="">MSP</a>
+            <a class="d365-link" href="/industries/helpdesk-software-for-government-organization/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21916.png" alt="">Government</a>
+            <a class="d365-link" href="/industries/helpdesk-software-for-non-profit-ngo/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21917.png" alt="">Non Profit</a>
+            <a class="d365-link d365-all" href="/industries/"><img width="12" height="12" src="/wp-content/uploads/2024/09/mon-1.svg" alt="" loading="lazy">Explore All Industries</a>
+          </div>
+        </details>
+        <details name="d365-sol">
+          <summary class="d365-subrow">Teams <span class="d365-pm" aria-hidden="true"></span></summary>
+          <div class="d365-body">
+            <a class="d365-link" href="/it-help-desk/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21918.png" alt="">IT Services</a>
+            <a class="d365-link" href="/customer-support/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21919.png" alt="">Customer Support</a>
+            <a class="d365-link" href="/hr-helpdesk-software/"><img width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21920.png" alt="" loading="lazy">Human Resources</a>
+            <a class="d365-link" href="/facility-management-helpdesk/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21921.png" alt="">Facilities</a>
+          </div>
+        </details>
+      </div>
+    </details>
+
+    <!-- MICROSOFT INTEGRATION -->
+    <details name="d365-top">
+      <summary class="d365-row">
+        Microsoft Integrations
+        <svg class="d365-chev" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M5.21094 5.39844C5.04175 5.39844 4.89136 5.34204 4.77856 5.22925L1.16919 1.61987C0.924805 1.39429 0.924805 0.999512 1.16919 0.773926C1.39478 0.529541 1.78955 0.529541 2.01514 0.773926L5.21094 3.95093L8.38794 0.773926C8.61353 0.529541 9.0083 0.529541 9.23389 0.773926C9.47827 0.999512 9.47827 1.39429 9.23389 1.61987L5.62451 5.22925C5.51172 5.34204 5.36133 5.39844 5.21094 5.39844Z" fill="#3F51B5"></path></svg>
+      </summary>
+      <div class="d365-body">
+        <a class="d365-card" href="/microsoft-teams-integration/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21798-8.png" alt=""><div><strong>Microsoft Teams</strong><span>Create, track, manage, and resolve support tickets without leaving Teams.</span></div></a>
+        <a class="d365-card" href="/microsoft-intune-integration/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21804.png" alt=""><div><strong>Microsoft Intune</strong><span>Sync devices, manage IT assets, and give agents asset context by integrating Intune.</span></div></a>
+        <a class="d365-card" href="/microsoft-entra-id-sync-sso/"><img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21805-1.png" alt=""><div><strong>Microsoft Entra ID and SSO</strong><span>Integrate Entra ID sync, keep contact data updated, and enable SSO for agents and end-users.</span></div></a>
+      </div>
+    </details>
+
+    <!-- PLAIN LINK -->
+    <a class="d365-row" href="/pricing/">Pricing</a>
+
+    <!-- RESOURCES -->
+    <details name="d365-top">
+      <summary class="d365-row">
+        Resources
+        <svg class="d365-chev" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M5.21094 5.39844C5.04175 5.39844 4.89136 5.34204 4.77856 5.22925L1.16919 1.61987C0.924805 1.39429 0.924805 0.999512 1.16919 0.773926C1.39478 0.529541 1.78955 0.529541 2.01514 0.773926L5.21094 3.95093L8.38794 0.773926C8.61353 0.529541 9.0083 0.529541 9.23389 0.773926C9.47827 0.999512 9.47827 1.39429 9.23389 1.61987L5.62451 5.22925C5.51172 5.34204 5.36133 5.39844 5.21094 5.39844Z" fill="#3F51B5"></path></svg>
+      </summary>
+      <div class="d365-body">
+
+        <!-- Help Center -->
+        <a class="d365-card" href="https://help.desk365.io/en/">
+          <img width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21922.png" alt="" loading="lazy">
+          <div><strong>Help Center</strong><span>Troubleshooting advice and user guides for configuring and utilizing Desk365 efficiently.</span></div>
+        </a>
+
+        <!-- What's New -->
+        <a class="d365-card" href="/changelog-2026/">
+          <img width="24" height="24" src="/wp-content/uploads/2026/10/Frame-21907.svg" alt="" loading="lazy">
+          <div><strong>What's New</strong><span>Latest feature releases, enhancements, and announcements from Desk365.</span></div>
+        </a>
+
+        <!-- Blog -->
+        <a class="d365-card" href="https://www.desk365.io/blog/">
+          <img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21924.png" alt="">
+          <div><strong>Blog</strong><span>Stay up-to-date with the latest trends and insights on ITSM, customer support, and more.</span></div>
+        </a>
+
+        <!-- Customer Stories -->
+        <a class="d365-card" href="https://www.desk365.io/customers">
+          <img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21925.png" alt="">
+          <div><strong>Customer Stories</strong><span>Case studies on how customers use Desk365 to streamline support.</span></div>
+        </a>
+
+        <!-- Videos -->
+        <a class="d365-card" href="/videos/">
+          <img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21923.png" alt="">
+          <div><strong>Videos</strong><span>Video tutorials and step-by-step demonstrations will show you exactly how to use Desk365.</span></div>
+        </a>
+
+        <!-- Glossary -->
+        <a class="d365-card" href="/glossary/">
+          <img loading="lazy" width="24" height="24" src="/wp-content/uploads/2026/09/Frame-21926.png" alt="">
+          <div><strong>Glossary</strong><span>Providing definitions of specific customer service terms to aid comprehension.</span></div>
+        </a>
+
+      </div>
+    </details>
+  </div>
+
+  <div class="d365-cta">
+    <a class="d365-btn d365-btn-primary" href="/pricing/">Start Your Free Trial</a>
+    <a class="d365-btn d365-btn-outline" href="/request-demo/">Request Demo</a>
+  </div>
+</nav>
+</div>
+				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>

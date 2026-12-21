@@ -1,0 +1,201 @@
+{
+  "slug": "asset-management",
+  "path": "/asset-management/",
+  "url": "https://www.desk365.io/asset-management/",
+  "bodyClass": "wp-singular page-template-default page page-id-68334 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-68334",
+  "seo": {
+    "lang": "en-US",
+    "dir": "ltr",
+    "title": "Asset management software | Desk365",
+    "canonical": "https://www.desk365.io/asset-management/",
+    "metas": [
+      {
+        "name": "description",
+        "content": "IT Asset Management software that allows you to track hardware and software assets within your ticketing system."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "article"
+      },
+      {
+        "property": "og:title",
+        "content": "Asset management software | Desk365"
+      },
+      {
+        "property": "og:description",
+        "content": "IT Asset Management software that allows you to track hardware and software assets within your ticketing system."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.desk365.io/asset-management/"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Desk365"
+      },
+      {
+        "property": "og:updated_time",
+        "content": "2026-11-25T10:39:59+00:00"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/07/Final-1024x683.png"
+      },
+      {
+        "property": "og:image:secure_url",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/07/Final-1024x683.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "800"
+      },
+      {
+        "property": "og:image:height",
+        "content": "534"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Desk365 asset types"
+      },
+      {
+        "property": "og:image:type",
+        "content": "image/png"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Asset management software | Desk365"
+      },
+      {
+        "name": "twitter:description",
+        "content": "IT Asset Management software that allows you to track hardware and software assets within your ticketing system."
+      },
+      {
+        "name": "twitter:site",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:creator",
+        "content": "@Desk365Official"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://www.desk365.io/wp-content/uploads/2026/07/Final-1024x683.png"
+      },
+      {
+        "name": "twitter:label1",
+        "content": "Time to read"
+      },
+      {
+        "name": "twitter:data1",
+        "content": "3 minutes"
+      },
+      {
+        "name": "msapplication-TileImage",
+        "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+      }
+    ],
+    "alternates": [],
+    "prev": null,
+    "next": null
+  },
+  "schema": [
+    "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/asset-management/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/asset-management/\",\"name\":\"Asset management\"}}]}]}",
+    "{\"@context\":\"https:\\/\\/schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is\\u00a0ITAM\\u00a0in Desk365?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>IT Asset Management in Desk365 helps you track and manage hardware and software assets across their entire lifecycle. It brings asset data such as ownership, location, vendors, and depreciation into your helpdesk so teams can work with full context.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"What types of assets can I manage?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>You can manage hardware, software, and consumable assets. Desk365 allows you to define asset types and customize fields based on how your organization tracks different assets.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"How does Asset Management integrate with ticketing?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Assets can be linked directly to tickets, giving agents instant visibility into asset history, ownership, and status. This helps resolve issues faster and reduces the need to search across systems.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Can I track vendors and procurement details?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. You can associate vendors with products and assets, store vendor details, and\\u00a0maintain\\u00a0procurement history to support audits, renewals, and vendor accountability.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Does Desk365 support depreciation tracking?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Yes. Desk365 supports standard depreciation methods such as Straight Line, Declining Balance, and Sum-of-Years\\u2019 Digits to help track asset value over time.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"Is Asset Management suitable for growing teams?\\u00a0\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Absolutely. Asset Management is designed to scale with your organization, helping teams\\u00a0maintain\\u00a0visibility, reduce risk, and stay organized as environments grow more complex.\\u00a0<\\/p>\"}},{\"@type\":\"Question\",\"name\":\"If I need more ITAM features, what do I do?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p><span data-teams=\\\"true\\\">If you need additional IT Asset Management features, we\\u2019re actively continuing to expand our ITAM capabilities. Asset Management in Desk365 is evolving based on real customer feedback, and our product roadmap includes deeper functionality over time. If there\\u2019s a specific feature or workflow you\\u2019re looking for, we encourage customers to share it with us.<\\/span><\\/p>\"}}]}"
+  ],
+  "hints": [
+    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2024/10/Group-234.svg\" fetchpriority=\"high\">",
+    "<link rel=\"dns-prefetch\" href=\"https://www.desk365.io\">"
+  ],
+  "styles": [
+    "/css/inline/classic-theme-styles.css",
+    "/css/inline/global-styles.css",
+    "/css/theme/style.min.css",
+    "/css/theme/theme.min.css",
+    "/css/elementor/frontend.min.css",
+    "/css/elementor/post-55.css",
+    "/css/elementor/post-66787.css",
+    "/css/elementor/post-42245.css",
+    "/css/elementor/widget-image.min.css",
+    "/css/elementor-pro/sticky.min.css",
+    "/css/elementor/widget-icon-list.min.css",
+    "/css/elementor/widget-heading.min.css",
+    "/css/elementor/widget-divider.min.css",
+    "/css/elementor-pro/popup.min.css",
+    "/css/elementor/widget-video.min.css",
+    "/css/elementor/elementor-icons.min.css",
+    "/css/elementor/post-69786.css",
+    "/css/elementor/post-62193.css",
+    "/css/elementor/e-animation-grow.min.css",
+    "/css/elementor/widget-icon-box.min.css",
+    "/css/elementor/widget-accordion.min.css",
+    "/css/elementor/post-68334.css",
+    "/css/elementor/post-42115.css",
+    "/css/elementor/post-38995.css",
+    "/css/elementor/post-46792.css",
+    "/css/elementor/post-43020.css",
+    "/css/elementor/post-43016.css",
+    "/css/elementor/post-42229.css",
+    "/css/elementor/post-42136.css",
+    "/css/elementor/post-42132.css",
+    "/css/elementor/post-42123.css",
+    "/css/fonts/roboto.css",
+    "/css/fonts/robotoslab.css",
+    "/css/fonts/montserrat.css",
+    "/css/fonts/inter.css",
+    "/css/elementor/fontawesome.min.css",
+    "/css/elementor/solid.min.css",
+    "/css/elementor/brands.min.css",
+    "/css/inline/snippet-afa4272537.css",
+    "/css/elementor/post-50023.css",
+    "/css/elementor/post-69696.css",
+    "/css/elementor/post-80588.css",
+    "/css/elementor/post-78872.css",
+    "/css/elementor/widget-spacer.min.css",
+    "/css/elementor/dialog.min.css"
+  ],
+  "animations": [],
+  "headScripts": [],
+  "header": "header-42115",
+  "footer": "footer-38995",
+  "current": [],
+  "sections": [
+    "section-50023",
+    "section-63672",
+    "section-69696.v2",
+    "section-80588",
+    "section-78872"
+  ],
+  "popups": [
+    "popup-66787",
+    "popup-42245",
+    "popup-69786",
+    "popup-62193",
+    "popup-46792",
+    "popup-43020",
+    "popup-43016",
+    "popup-42229",
+    "popup-42136",
+    "popup-42132",
+    "popup-42123"
+  ],
+  "mainTag": "main"
+}
