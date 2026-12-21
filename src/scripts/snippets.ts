@@ -291,6 +291,58 @@ function buyNowConversion() {
   });
 }
 
+/** Column "tabs": clicking a [data-showme] element shows the section with that id. */
+function showmeTabs() {
+  const tabs = $$('[data-showme]');
+  if (!tabs.length) return;
+  const show = (tab: HTMLElement) => {
+    const target = document.getElementById(tab.getAttribute('data-showme')!);
+    if (target) target.style.display = 'block';
+  };
+  tabs[0].classList.add('active');
+  show(tabs[0]);
+  tabs.forEach((tab) =>
+    tab.addEventListener('click', () => {
+      $$('.all-content').forEach((c) => (c.style.display = 'none'));
+      show(tab);
+      tabs.forEach((t) => t.classList.remove('active'));
+      tab.classList.add('active');
+    }),
+  );
+}
+
+/** Sections/columns/containers with a `link` attribute are clickable (optional `newtab`). */
+function linkedSections() {
+  document.addEventListener('click', (e) => {
+    const target = e.target as Element;
+    const el =
+      target.closest('.elementor-section[link], .e-con[link], .e-container[link]') ??
+      target.closest('.elementor-column[link] > .elementor-widget-wrap')?.parentElement;
+    if (!el) return;
+    window.open(el.getAttribute('link')!, el.hasAttribute('newtab') ? '_blank' : '_self');
+  });
+}
+
+/** Accordions whose items swap the image beside them (data emitted by the importer). */
+function accordionImageMaps() {
+  $$('script[data-accordion-image-map]').forEach((script) => {
+    const groups: Record<string, { image: string; map: Record<string, string> }> = JSON.parse(script.textContent || '{}');
+    for (const [accSel, { image, map }] of Object.entries(groups)) {
+      const acc = $(accSel);
+      acc?.addEventListener('click', (e) => {
+        for (let el = e.target as Element | null; el && el !== acc; el = el.parentElement) {
+          const src = el.tagName === 'DIV' && el.id ? map['#' + el.id] : undefined;
+          if (!src) continue;
+          $$<HTMLImageElement>(`${image} img`).forEach((img) => {
+            img.src = src;
+            img.srcset = src;
+          });
+        }
+      });
+    }
+  });
+}
+
 export function initSnippets() {
   // Called from inline onclick handlers in the content.
   window.openPopup = () => showPopup(43016);
@@ -306,4 +358,7 @@ export function initSnippets() {
   blackFriday();
   sectionSwitcher();
   buyNowConversion();
+  showmeTabs();
+  linkedSections();
+  accordionImageMaps();
 }

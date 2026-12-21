@@ -6,7 +6,7 @@
   "popups": 9,
   "sections": 4,
   "styles": 42,
-  "keptScripts": 4
+  "keptScripts": 3
  },
  {
   "slug": "round-robin-ticket-assignment",
@@ -591,7 +591,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 36,
-  "keptScripts": 2
+  "keptScripts": 0
  },
  {
   "slug": "jp",
@@ -600,7 +600,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "ko",
@@ -609,7 +609,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "cn",
@@ -618,7 +618,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "pl",
@@ -627,7 +627,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "sv",
@@ -636,7 +636,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "pt",
@@ -645,7 +645,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "pt-br",
@@ -654,7 +654,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "es-latam",
@@ -663,7 +663,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "it",
@@ -672,7 +672,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "fr",
@@ -681,7 +681,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "es",
@@ -690,7 +690,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "nl",
@@ -699,7 +699,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "industries__msp",
@@ -717,7 +717,7 @@
   "popups": 9,
   "sections": 1,
   "styles": 39,
-  "keptScripts": 5
+  "keptScripts": 4
  },
  {
   "slug": "microsoft-teams-integration",

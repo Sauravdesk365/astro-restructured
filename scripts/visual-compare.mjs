@@ -1,0 +1,145 @@
+// Screenshot-diff the live site against the local build, page by page and per viewport.
+//   node scripts/visual-compare.mjs [--local http://localhost:4322] [--widths 1440,768,390] slug [slug...]
+//   node scripts/visual-compare.mjs --all
+// Output: _reference/visual/<slug>/<width>-{live,local,diff}.png and _reference/visual/report.json
+//
+// Runs an anonymous headless browser (no WordPress admin bar). Analytics, ads and the
+// cookie banner are blocked on both sites so tests don't pollute tracking and both
+// renders are comparable. Live-site navigations are sequential and the run stops at the
+// first 403/429 (desk365.io WAF).
+import fs from 'node:fs';
+import path from 'node:path';
+import { chromium } from 'playwright';
+import { PNG } from 'pngjs';
+import pixelmatch from 'pixelmatch';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const OUT = path.join(ROOT, '_reference/visual');
+const REPORT = path.join(OUT, 'report.json');
+const args = process.argv.slice(2);
+const opt = (name, def) => {
+  const i = args.indexOf(name);
+  if (i < 0) return def;
+  const v = args[i + 1];
+  args.splice(i, 2);
+  return v;
+};
+const LOCAL = opt('--local', 'http://localhost:4322');
+const WIDTHS = opt('--widths', '1920,1440,1280,1024,768,430,390,375,320').split(',').map(Number);
+const all = args.includes('--all');
+const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
+const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
+const pages = urls.map((u) => ({ url: u, path: new URL(u).pathname, slug: slugOf(new URL(u).pathname) }));
+const targets = all ? pages : pages.filter((p) => args.includes(p.slug));
+
+const BLOCK = /googletagmanager|google-analytics|doubleclick|googleadservices|cookieyes|clarity\.ms|snitcher|factors\.ai|apollo\.io|g2\.com|licdn|bing\.com|redditstatic|reddit\.com|facebook|openai\.com|stats\.wp\.com|pixel\.wp\.com|hotjar|zohopublic|salesiq/;
+
+const FREEZE = `*,*::before,*::after{transition:none!important;animation-duration:0s!important;animation-delay:0s!important;caret-color:transparent!important}`;
+
+// Timers run on Playwright's fake clock (installed before navigation) and advance well
+// under a second in total, so rotating text, carousels, rotators and counters are compared
+// in their initial state on both sites. Timed behaviour is covered by functional checks.
+async function settle(page) {
+  // WP Rocket delays some scripts until user interaction; trigger it on both sites.
+  await page.mouse.move(5, 5);
+  await page.mouse.move(10, 10);
+  // Let delayed scripts load in real time while the clock barely moves, so timers
+  // start at the same fake time on both sites.
+  for (let i = 0; i < 20; i++) {
+    await page.clock.runFor(20);
+    await page.waitForTimeout(100);
+  }
+  await page.waitForLoadState('networkidle').catch(() => {});
+  // Scroll through the page so scroll-triggered states initialise.
+  // A fixed number of steps keeps the fake-time sequence identical on both sites.
+  const height = await page.evaluate(() => document.documentElement.scrollHeight);
+  for (let i = 0; i <= 30; i++) {
+    await page.evaluate((top) => window.scrollTo(0, top), (height * i) / 30);
+    await page.waitForTimeout(60);
+    await page.clock.runFor(5);
+  }
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForTimeout(300);
+  await page.clock.runFor(100);
+  await page.evaluate(() => {
+    // Full-page captures don't scroll, so make sure every image is actually loaded.
+    document.querySelectorAll('img[loading="lazy"]').forEach((img) => (img.loading = 'eager'));
+    // WP Rocket lazy images on the live site.
+    document.querySelectorAll('img[data-lazy-src]').forEach((img) => {
+      img.src = img.dataset.lazySrc;
+      if (img.dataset.lazySrcset) img.srcset = img.dataset.lazySrcset;
+      if (img.dataset.lazySizes) img.sizes = img.dataset.lazySizes;
+    });
+    document.querySelectorAll('.elementor-popup-modal').forEach((m) => (m.style.display = 'none'));
+    window.scrollTo(0, 0);
+  });
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 20_000 }).catch(() => {});
+  await page.clock.runFor(50);
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 20_000 }).catch(() => {});
+  await page.waitForTimeout(300);
+}
+
+function diff(aBuf, bBuf, outFile) {
+  const a = PNG.sync.read(aBuf);
+  const b = PNG.sync.read(bBuf);
+  const w = Math.min(a.width, b.width);
+  const h = Math.min(a.height, b.height);
+  const crop = (img) => {
+    if (img.width === w && img.height === h) return img.data;
+    const out = Buffer.alloc(w * h * 4);
+    for (let y = 0; y < h; y++) img.data.copy(out, y * w * 4, y * img.width * 4, y * img.width * 4 + w * 4);
+    return out;
+  };
+  const d = new PNG({ width: w, height: h });
+  const n = pixelmatch(crop(a), crop(b), d.data, w, h, { threshold: 0.1 });
+  fs.writeFileSync(outFile, PNG.sync.write(d));
+  return { mismatch: +((n / (w * h)) * 100).toFixed(3), liveHeight: a.height, localHeight: b.height };
+}
+
+const report = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
+const browser = await chromium.launch();
+const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+await context.route('**/*', (route) => (BLOCK.test(route.request().url()) ? route.abort() : route.continue()));
+
+for (const p of targets) {
+  const dir = path.join(OUT, p.slug);
+  fs.mkdirSync(dir, { recursive: true });
+  const shots = {};
+  const errors = { live: [], local: [] };
+  for (const [side, base] of [['live', 'https://www.desk365.io'], ['local', LOCAL]]) {
+    const page = await context.newPage();
+    await page.clock.install({ time: new Date('2026-12-22T10:00:00Z') });
+    await page.clock.pauseAt(new Date('2026-12-22T10:00:00.001Z')); // time moves only via runFor
+    page.on('pageerror', (e) => errors[side].push(e.message));
+    page.on('response', (r) => {
+      if (side === 'local' && r.status() >= 400 && r.url().startsWith(LOCAL)) errors.local.push(`${r.status()} ${r.url()}`);
+    });
+    const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
+    if (side === 'live' && [403, 429].includes(res.status())) {
+      console.error(`STOP: live returned ${res.status()} for ${p.path}`);
+      process.exit(2);
+    }
+    await page.addStyleTag({ content: FREEZE });
+    shots[side] = {};
+    for (const w of WIDTHS) {
+      await page.setViewportSize({ width: w, height: 900 });
+      await page.waitForTimeout(400);
+      await settle(page);
+      shots[side][w] = await page.screenshot({ fullPage: true });
+    }
+    await page.close();
+  }
+  report[p.slug] = { checkedAt: new Date().toISOString(), widths: {}, errors };
+  for (const w of WIDTHS) {
+    fs.writeFileSync(path.join(dir, `${w}-live.png`), shots.live[w]);
+    fs.writeFileSync(path.join(dir, `${w}-local.png`), shots.local[w]);
+    report[p.slug].widths[w] = diff(shots.live[w], shots.local[w], path.join(dir, `${w}-diff.png`));
+  }
+  const summary = WIDTHS.map((w) => {
+    const r = report[p.slug].widths[w];
+    return `${w}:${r.mismatch}%${r.liveHeight !== r.localHeight ? `(h ${r.liveHeight}/${r.localHeight})` : ''}`;
+  }).join(' ');
+  console.log(`${p.slug}  ${summary}${errors.local.length ? '  LOCAL ERRORS: ' + errors.local.length : ''}`);
+  fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
+}
+await browser.close();

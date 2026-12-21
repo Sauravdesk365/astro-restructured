@@ -115,31 +115,7 @@
 				<div class="elementor-element elementor-element-dfc305a elementor-widget elementor-widget-html" data-id="dfc305a" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
 				<div class="elementor-widget-container">
 					
-<script>
-var $ = jQuery;
-$(document).ready(function(){
-    // Click functionality
-    $('.elementor-section[link], .elementor-column[link] > .elementor-widget-wrap, .e-con[link], .e-container[link]').on('click', function(){
-        var $this = $(this).hasClass('elementor-widget-wrap') ? $(this).parent() : $(this),
-        link = $this.attr('link'),
-        newtab = $this.attr('newtab'),
-        openIn = typeof newtab !== 'undefined' && newtab !== false ? '_blank' : '_self';
-        
-        window.open(link, openIn);
-    });
 
-    // Hover functionality
-    $('.elementor-section[link], .elementor-column[link] > .elementor-widget-wrap, .e-con[link], .e-container[link]').hover(
-        function() { // Mouse enter
-            var link = $(this).attr('link');
-            window.status = link; // Attempt to show link in the status bar
-        }, 
-        function() { // Mouse leave
-            window.status = '';
-        }
-    );
-});
-</script>
 <style>
 .elementor-section[link], .elementor-column[link] > .elementor-widget-wrap, .e-con[link], .e-container[link] {
     cursor: pointer;
@@ -151,21 +127,7 @@ $(document).ready(function(){
 				<div class="elementor-widget-container">
 					
 
-<script>/*
-var $ = jQuery
-$(document).ready(function(){
-    
-$('.elementor-section[link], .elementor-column[link] > .elementor-widget-wrap, .e-con[link], .e-container[link]').on('click', function(){
-    
-    var $this = $(this).hasClass('elementor-widget-wrap') ? $(this).parent() : $(this),
-    link = $this.attr('link'),
-    newtab = $this.attr('newtab'),
-    openIn = typeof newtab !== 'undefined' && newtab !== false ? '_blank' : '_self'
-    
-    window.open(link, openIn)
-})
-})
-</script>
+
 <style>
 .elementor-section[link], .elementor-column[link] > .elementor-widget-wrap, .e-con[link], .e-container[link] {
     cursor: pointer;

@@ -717,25 +717,7 @@
 						<div class="elementor-element elementor-element-28fb4114 elementor-widget elementor-widget-html" data-id="28fb4114" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
 				<div class="elementor-widget-container">
 					
-<script>
-var $ = jQuery;
-$(document).ready(function(){
-    // Set the first column as active by default
-    var firstColumn = $('[data-showme]').first();
-    firstColumn.addClass('active');
-    $('#' + firstColumn.attr('data-showme')).show(); // Show the first section
 
-    $('[data-showme]').on('click', function(){
-        var showme = $(this).attr('data-showme');
-        
-        $('.all-content').hide(); // Hides all inner sections
-        $('#' + showme).show(); // Shows the relevant section
-        
-        $('[data-showme]').removeClass('active'); // Removes active class from all columns
-        $(this).addClass('active'); // Adds active class to the clicked column
-    });
-});
-</script>
 				</div>
 				</div>
 					</div>

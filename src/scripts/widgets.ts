@@ -2,8 +2,10 @@
 // popup when it is first opened). Replaces Elementor's frontend handlers.
 import { initAccordion } from './widgets/accordion';
 import { initCounter } from './widgets/counter';
+import { initForm } from './widgets/form';
 import { initProgressTracker } from './widgets/progress-tracker';
 import { initSticky } from './widgets/sticky';
+import { initToc } from './widgets/toc';
 import { initVideo } from './widgets/video';
 
 const CAROUSELS = '.elementor-widget-image-carousel, .elementor-widget-testimonial-carousel';
@@ -16,6 +18,8 @@ export function initWidgets(root: ParentNode = document) {
   all('.elementor-widget-accordion').forEach((w) => initAccordion(w, true));
   all('.elementor-widget-toggle').forEach((w) => initAccordion(w, false));
   all('.elementor-widget-progress-tracker').forEach(initProgressTracker);
+  all('.elementor-widget-form').forEach(initForm);
+  all('.elementor-widget-table-of-contents').forEach(initToc);
   const carousels = all(CAROUSELS);
   if (carousels.length) import('./widgets/carousel').then(({ initCarousel }) => carousels.forEach(initCarousel));
 }

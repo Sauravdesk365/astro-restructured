@@ -12,4 +12,5 @@ export default defineConfig({
   // Page markup is carried over verbatim from the original site; whitespace inside
   // inline-block layouts is significant, so HTML is not compressed.
   compressHTML: false,
+  devToolbar: { enabled: false },
 });

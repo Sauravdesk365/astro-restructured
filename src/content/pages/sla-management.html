@@ -316,42 +316,7 @@
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-5d77cec8 elementor-widget elementor-widget-html" data-id="5d77cec8" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
 				<div class="elementor-widget-container">
-					<script>
-    jQuery(document).ready(function($) {
-    // First Accordion Image Map
-    var imageMap1 = {
-        "#elementor-tab-title-1961": "/wp-content/uploads/2024/05/sla-hq-1-1.png",
-        "#elementor-tab-title-1962": "/wp-content/uploads/2024/05/sla-reminders.png",
-        "#elementor-tab-title-1963": "/wp-content/uploads/2024/05/escalation-sla.png"
-    };
-
-    // Attach click listeners to the first accordion
-    $("#acc1").find("div").click(function() {
-        var id = "#" + $(this).attr('id');
-        if (imageMap1[id]) {
-            $("#image-container1 img").attr('src', imageMap1[id]);
-            $("#image-container1 img").attr('srcset', imageMap1[id]);
-        }
-    });
-
-    // Second Accordion Image Map
-    var imageMap2 = {
-        "#elementor-tab-title-1091": "/wp-content/uploads/2024/05/GLOBAL-TEAMS-NEW-1.png",
-        "#elementor-tab-title-1092": "/wp-content/uploads/2024/05/enhanced.png",
-        "#elementor-tab-title-1093": "/wp-content/uploads/2024/05/sla-pause.png"
-    };
-
-    // Attach click listeners to the second accordion
-    $("#acc2").find("div").click(function() {
-        var id = "#" + $(this).attr('id');
-        if (imageMap2[id]) {
-            $("#image-container2 img").attr('src', imageMap2[id]);
-            $("#image-container2 img").attr('srcset', imageMap2[id]);
-        }
-    });
-});
-
-</script>				</div>
+					<script type="application/json" data-accordion-image-map="">{"#acc1":{"image":"#image-container1","map":{"#elementor-tab-title-1961":"/wp-content/uploads/2024/05/sla-hq-1-1.png","#elementor-tab-title-1962":"/wp-content/uploads/2024/05/sla-reminders.png","#elementor-tab-title-1963":"/wp-content/uploads/2024/05/escalation-sla.png"}},"#acc2":{"image":"#image-container2","map":{"#elementor-tab-title-1091":"/wp-content/uploads/2024/05/GLOBAL-TEAMS-NEW-1.png","#elementor-tab-title-1092":"/wp-content/uploads/2024/05/enhanced.png","#elementor-tab-title-1093":"/wp-content/uploads/2024/05/sla-pause.png"}}}</script>				</div>
 				</div>
 					</div>
 		</div>

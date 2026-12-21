@@ -81,6 +81,23 @@ const DROP_INLINE = [
 ];
 const DROP_STYLE_IDS = /^(rocket-|wpr-|jetpack-|wp-emoji-styles|wp-img-auto-sizes)/;
 
+// Page-level jQuery snippets written for the site, replaced by generic vanilla handlers
+// in src/scripts/snippets.ts. Returns replacement markup ('' = drop) or null (keep as is).
+function portScript(text) {
+  if (/\[data-showme\]/.test(text) && /jQuery/.test(text)) return ''; // tabs: showmeTabs()
+  if (/\.elementor-section\[link\]/.test(text)) return ''; // clickable sections: linkedSections()
+  if (/Accordion Image Map/.test(text)) {
+    // Accordion items swap the image beside them: keep only the data.
+    const maps = {};
+    for (const m of text.matchAll(/var imageMap(\d+) = (\{[^}]*\});/g)) maps[m[1]] = JSON.parse(m[2].replace(/,\s*\}/, '}'));
+    const groups = {};
+    const click = /\$\("(#[\w-]+)"\)\.find\("div"\)\.click\(function\(\) \{\s*var id = [^;]+;\s*if \(imageMap(\d+)\[id\]\) \{\s*\$\("(#[\w-]+) img"\)/g;
+    for (const m of text.matchAll(click)) groups[m[1]] = { image: m[3], map: maps[m[2]] };
+    return `<script type="application/json" data-accordion-image-map>${JSON.stringify(groups)}</script>`;
+  }
+  return null;
+}
+
 function classifyScript($, el) {
   const s = $(el);
   const type = (s.attr('type') || '').toLowerCase();
@@ -164,6 +181,8 @@ function cleanFragment($, root, ctx) {
   root.find('script').each((_, el) => {
     const kind = classifyScript($, el);
     if (kind === 'keep') {
+      const ported = portScript($(el).html() || '');
+      if (ported !== null) return void $(el).replaceWith(ported);
       restoreScript($, el);
     } else if (kind === 'schema') {
       ctx.schema.push(($(el).html() || '').trim());
@@ -184,6 +203,37 @@ function cleanFragment($, root, ctx) {
   root.find('link[rel="preconnect"], link[rel="dns-prefetch"], link[rel="preload"]').each((_, el) => {
     ctx.hints.push($.html(el));
     $(el).remove();
+  });
+}
+
+const escapeHtml = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// Elementor Pro table of contents, generated at build time instead of by JS:
+// anchors before each matching heading and the list Elementor would render.
+function buildTocs($, scope) {
+  scope.find('.elementor-widget-table-of-contents').each((_, el) => {
+    const toc = $(el);
+    const s = JSON.parse(toc.attr('data-settings') || '{}');
+    const tags = (s.headings_by_tags || ['h2', 'h3', 'h4', 'h5', 'h6']).join(',');
+    const exclude = s.exclude_headings_by_selector || '';
+    const items = [];
+    scope.find(tags).each((_, h) => {
+      const heading = $(h);
+      if (heading.closest('.elementor-widget-table-of-contents, header, footer, .elementor-location-header, .elementor-location-footer').length) return;
+      if (exclude && heading.closest(exclude).length) return;
+      const text = heading.text().replace(/\s+/g, ' ').trim();
+      if (!text) return;
+      const id = `elementor-toc__heading-anchor-${items.length}`;
+      heading.before(`<span id="${id}" class="elementor-menu-anchor "></span>`);
+      items.push({ id, text });
+    });
+    const icon = s.icon?.value ? `<i class="${s.icon.value}"></i>` : '';
+    const list = items.length
+      ? `<ul class="elementor-toc__list-wrapper">${items
+          .map((it, i) => `<li class="elementor-toc__list-item"><div class="elementor-toc__list-item-text-wrapper">${s.marker_view === 'bullets' ? icon : ''}<a href="#${it.id}" class="elementor-toc__list-item-text elementor-toc__top-level${i === 0 ? ' elementor-item-active' : ''}">${escapeHtml(it.text)}</a></div></li>`)
+          .join('')}</ul>`
+      : `<div class="elementor-toc__no-headings">${s.no_headings_message || ''}</div>`;
+    toc.find('.elementor-toc__body').html(list);
   });
 }
 
@@ -357,6 +407,7 @@ for (const url of urls) {
   const header = headerEl.length ? saveTemplate('header', headerEl.attr('data-elementor-id'), rewrite($.html(headerEl))) : null;
   const footer = footerEl.length ? saveTemplate('footer', footerEl.attr('data-elementor-id'), rewrite($.html(footerEl))) : null;
 
+  buildTocs($, mainEl);
   // Anything between </footer> and the popups that is not plugin runtime (rare custom markup).
   const mainHtml = rewrite($.html(mainEl));
   const mainTag = mainEl.length ? mainEl.get(0).tagName : null;

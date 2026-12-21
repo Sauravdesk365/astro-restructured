@@ -65,7 +65,12 @@ export function localAsset(remote, baseUrl = ORIGIN) {
 
 // Rewrite every desk365.io URL inside a chunk of HTML/CSS/JSON text.
 // Assets -> local paths, in-scope pages -> root-relative paths, everything else untouched.
-export const URL_RE = /https?:(?:\\?\/){2}(?:www\.)?desk365\.io((?:\\?\/)[^"'\s)<>,]*)?|https?:(?:\\?\/){2}c0\.wp\.com(?:\\?\/)[^"'\s)<>,]*/g;
+// URL characters, stopping at HTML-escaped quotes inside JSON attributes (&quot; / &#039;).
+const URL_CHAR = `(?:(?!&quot;|&#0?39;|&#0?34;)[^"'\\s)<>,])`;
+export const URL_RE = new RegExp(
+  `https?:(?:\\\\?\\/){2}(?:www\\.)?desk365\\.io((?:\\\\?\\/)${URL_CHAR}*)?|https?:(?:\\\\?\\/){2}c0\\.wp\\.com(?:\\\\?\\/)${URL_CHAR}*`,
+  'g',
+);
 export function makeRewriter(pagePaths) {
 function rewriteUrls(text) {
   return text.replace(URL_RE, (match) => {
@@ -86,9 +91,13 @@ function rewriteUrls(text) {
 }
 // Root-relative asset paths written without the host (e.g. src="/wp-content/uploads/...").
 function rewriteRootRelative(text) {
-  return text.replace(/(["'(\s,])(\/wp-content\/[^"'\s)<>,]+)/g, (all, pre, p) => {
+  return text.replace(new RegExp(`(["'(\\s,;])(\\/wp-content\\/${URL_CHAR}+)`, 'g'), (all, pre, p) => {
     const local = localAsset(ORIGIN + p);
     return local ? pre + local : all;
+  }).replace(new RegExp(`(\\\\\\/wp-content\\\\\\/${URL_CHAR}+)`, 'g'), (all) => {
+    // JSON-escaped form (\/wp-content\/...) inside data-settings attributes.
+    const local = localAsset(ORIGIN + all.replace(/\\\//g, '/'));
+    return local ? local.replace(/\//g, '\\/') : all;
   });
 }
 const rewrite = (t) => rewriteRootRelative(rewriteUrls(t));

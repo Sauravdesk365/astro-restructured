@@ -1,9 +1,14 @@
 // Elementor image carousel and Elementor Pro testimonial carousel, on Swiper 8
 // (the version Elementor's markup and CSS target). Option mapping follows
 // Elementor's own handlers; per-device values apply at <=767 / <=1024 / desktop.
-import Swiper from 'swiper';
-import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper';
-import type { SwiperOptions } from 'swiper/types';
+// Swiper 8's package "exports" omit its type declarations, so types come by path.
+// @ts-expect-error untyped entry point (see above)
+import SwiperModule, { Autoplay, EffectFade, Navigation, Pagination } from 'swiper';
+import type SwiperClass from '../../../node_modules/swiper/types/swiper-class';
+import type { SwiperOptions } from '../../../node_modules/swiper/types/swiper-options';
+
+const Swiper = SwiperModule as typeof SwiperClass;
+type Swiper = SwiperClass;
 import { settings, type Device } from '../utils';
 
 Swiper.use([Autoplay, EffectFade, Navigation, Pagination]);
