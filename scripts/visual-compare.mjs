@@ -9,6 +9,7 @@
 // renders are comparable. Live-site navigations are sequential and the run stops at the
 // first 403/429 (desk365.io WAF).
 import fs from 'node:fs';
+import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';

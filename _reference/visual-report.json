@@ -203,49 +203,9 @@
   }
  },
  "faq": {
-  "checkedAt": "2026-12-21T19:53:35.963Z",
+  "checkedAt": "2026-12-21T20:33:56.642Z",
   "widths": {
-   "320": {
-    "mismatch": 0,
-    "liveHeight": 33208,
-    "localHeight": 33208
-   },
-   "375": {
-    "mismatch": 0,
-    "liveHeight": 29364,
-    "localHeight": 29364
-   },
-   "390": {
-    "mismatch": 0,
-    "liveHeight": 28642,
-    "localHeight": 28642
-   },
-   "430": {
-    "mismatch": 0,
-    "liveHeight": 27141,
-    "localHeight": 27141
-   },
-   "768": {
-    "mismatch": 0,
-    "liveHeight": 21649,
-    "localHeight": 21649
-   },
-   "1024": {
-    "mismatch": 0,
-    "liveHeight": 22173,
-    "localHeight": 22173
-   },
-   "1280": {
-    "mismatch": 0,
-    "liveHeight": 20681,
-    "localHeight": 20681
-   },
    "1440": {
-    "mismatch": 0,
-    "liveHeight": 20681,
-    "localHeight": 20681
-   },
-   "1920": {
     "mismatch": 0,
     "liveHeight": 20681,
     "localHeight": 20681
@@ -444,50 +404,20 @@
   }
  },
  "tikit-alternative": {
-  "checkedAt": "2026-12-21T19:57:46.290Z",
+  "checkedAt": "2026-12-21T20:35:16.016Z",
   "widths": {
-   "320": {
-    "mismatch": 13.431,
-    "liveHeight": 11316,
-    "localHeight": 12060
-   },
-   "375": {
-    "mismatch": 16.817,
-    "liveHeight": 10286,
-    "localHeight": 11221
-   },
    "390": {
-    "mismatch": 16.787,
+    "mismatch": 0,
     "liveHeight": 10155,
-    "localHeight": 11089
-   },
-   "430": {
-    "mismatch": 16.276,
-    "liveHeight": 9698,
-    "localHeight": 10545
+    "localHeight": 10155
    },
    "768": {
     "mismatch": 0,
     "liveHeight": 7680,
     "localHeight": 7680
    },
-   "1024": {
-    "mismatch": 0.718,
-    "liveHeight": 6883,
-    "localHeight": 6883
-   },
-   "1280": {
-    "mismatch": 0,
-    "liveHeight": 6332,
-    "localHeight": 6332
-   },
    "1440": {
-    "mismatch": 0,
-    "liveHeight": 6332,
-    "localHeight": 6332
-   },
-   "1920": {
-    "mismatch": 0,
+    "mismatch": 0.014,
     "liveHeight": 6332,
     "localHeight": 6332
    }
@@ -500,9 +430,25 @@
     "Invalid or unexpected token",
     "Invalid or unexpected token",
     "jQuery is not defined",
+    "Cannot read properties of null (reading 'style')",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "jQuery is not defined",
+    "Cannot read properties of null (reading 'style')",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "jQuery is not defined",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "jQuery is not defined",
     "Cannot read properties of null (reading 'style')"
    ],
    "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
    ]
   }
@@ -1036,6 +982,47 @@
     "Cannot read properties of null (reading 'style')"
    ],
    "local": []
+  }
+ },
+ "alternatives": {
+  "checkedAt": "2026-12-21T20:35:04.226Z",
+  "widths": {
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 7932,
+    "localHeight": 7932
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 5796,
+    "localHeight": 5796
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 4469,
+    "localHeight": 4469
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
+   ]
   }
  }
 }

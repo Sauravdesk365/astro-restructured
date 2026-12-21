@@ -4,7 +4,7 @@
 // toggles, carousels, video overlays, counters, table of contents, popup action links, forms.
 // Writes _reference/functional-report.json.
 import fs from 'node:fs';
-import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
+import { VISUAL_REPORT } from './lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 

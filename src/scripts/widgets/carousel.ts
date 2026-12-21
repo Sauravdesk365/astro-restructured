@@ -16,7 +16,8 @@ Swiper.use([Autoplay, EffectFade, Navigation, Pagination]);
 type S = Record<string, any>;
 const devices: Device[] = ['mobile', 'tablet', 'desktop'];
 const deviceKey = (key: string, d: Device) => (d === 'desktop' ? key : `${key}_${d}`);
-// Elementor inheritance: a device without its own value uses the next larger device.
+// Elementor's responsive-control inheritance (used for spacing): a device without its own
+// value uses the next larger device.
 const inherit = (s: S, key: string, d: Device) => {
   for (const dev of devices.slice(devices.indexOf(d))) {
     const v = s[deviceKey(key, dev)];
@@ -49,7 +50,7 @@ function imageCarousel(widget: HTMLElement) {
   const single = desktop === 1;
   const defaults: Record<Device, number> = { desktop, tablet: single ? 1 : 2, mobile: 1 };
   const show = (d: Device) => (d === 'desktop' ? desktop : +s[deviceKey('slides_to_show', d)] || defaults[d]);
-  const scroll = (d: Device) => +(inherit(s, 'slides_to_scroll', d) ?? 1) || 1;
+  const scroll = (d: Device) => +s[deviceKey('slides_to_scroll', d)] || 1; // not inherited, like slides_to_show
   const nav = s.navigation ?? 'both';
   const opts: SwiperOptions = withBreakpoints(
     { loop: s.infinite === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
@@ -72,14 +73,16 @@ function testimonialCarousel(widget: HTMLElement) {
   const el = widget.querySelector<HTMLElement>('.elementor-main-swiper, .swiper');
   if (!el) return;
   const slides = el.querySelectorAll('.swiper-slide').length;
-  const perView = (d: Device) => Math.min(slides, +(inherit(s, 'slides_per_view', d) ?? 1) || 1);
+  // Elementor Pro doesn't inherit slides per view / to scroll across devices: a device
+  // without its own value uses the widget default (1 on every device for testimonials).
+  const perView = (d: Device) => Math.min(slides, +s[deviceKey('slides_per_view', d)] || 1);
   const space = (d: Device) => {
-    const v = s[deviceKey('space_between', d)] ?? s.space_between;
+    const v = inherit(s, 'space_between', d); // spacing does inherit, like Elementor's responsive controls
     return v && v.size !== '' ? +v.size : 10;
   };
   const opts: SwiperOptions = withBreakpoints(
     { loop: s.loop === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
-    (d) => ({ slidesPerView: perView(d), slidesPerGroup: +(inherit(s, 'slides_to_scroll', d) ?? 1) || 1, spaceBetween: space(d) }),
+    (d) => ({ slidesPerView: perView(d), slidesPerGroup: Math.min(slides, +s[deviceKey('slides_to_scroll', d)] || 1), spaceBetween: space(d) }),
   );
   if (opts.loop) opts.loopedSlides = slides;
   autoplay(s, el, opts);

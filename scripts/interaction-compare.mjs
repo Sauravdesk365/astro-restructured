@@ -4,7 +4,7 @@
 //   node scripts/interaction-compare.mjs [--local http://localhost:4322] [path]
 // Output: <VISUAL_DIR>/_interactions/<state>-{live,local,diff}.png
 import fs from 'node:fs';
-import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
+import { VISUAL_DIR } from './lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
