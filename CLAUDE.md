@@ -13,6 +13,7 @@ The full brief is in `PROMPT.md`. Work autonomously until every page is Complete
   Elementor / Elementor Pro / WP Rocket / Jetpack / cookie-law-info scripts are not carried
   over; interactions are re-implemented in `src/scripts` (vanilla TS, Swiper for carousels).
 - The live site is read-only reference. Never change it.
+- **Before any request to www.desk365.io, follow `.claude/skills/desk365-live-access`.**
 - **desk365.io WAF:** more than 25 404s or 403s per minute bans the IP. Only request URLs
   that exist, throttle, and stop at the first 403/429 (see `scripts/fetch-assets.mjs`).
   Chrome is logged into WordPress, so the live site shows the admin bar there; automated
