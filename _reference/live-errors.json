@@ -1,0 +1,12 @@
+{
+  "_source": "JS errors captured on the live site (anonymous, after interaction) with a one-off Playwright load, 2026-12-22. Used by functional-check.mjs to classify the same errors locally as pre-existing.",
+  "black-friday-offer": [
+    "Cannot read properties of null (reading 'classList')",
+    "Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'.",
+    "Cannot read properties of null (reading 'style')"
+  ],
+  "pricing": [
+    "Cannot read properties of null (reading 'classList')",
+    "Cannot read properties of null (reading 'style')"
+  ]
+}

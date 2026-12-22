@@ -165,12 +165,12 @@
    },
    "mobileMenu": true
   },
-  "errors": [
+  "errors": [],
+  "preexisting": [
    "js: Cannot read properties of null (reading 'classList')",
    "js: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'."
   ],
-  "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "glossary__email-forwarding": {
   "checks": {
@@ -881,7 +881,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "toggle": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 69638"
@@ -890,29 +890,29 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "microsoft-entra-id-sync-sso": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "microsoft-intune-integration": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "ai-end-user-notice": {
   "checks": {
@@ -978,6 +978,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
+   "toggle": true,
    "mobileMenu": true
   },
   "errors": [],
@@ -988,6 +989,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
+   "toggle": true,
    "mobileMenu": true
   },
   "errors": [],
@@ -998,6 +1000,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
+   "toggle": true,
    "mobileMenu": true
   },
   "errors": [],
@@ -1008,6 +1011,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
+   "toggle": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 62193"
@@ -1076,7 +1080,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 46293"
@@ -1085,7 +1089,7 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "industries__helpdesk-software-for-saas-companies": {
   "checks": {
@@ -1115,7 +1119,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "carousels": {
     "pass": true,
     "detail": "1/1"
@@ -1126,7 +1130,7 @@
   "preexisting": [
    "404 /wp-content/uploads/2024/06/Group-192.png"
   ],
-  "pass": false
+  "pass": true
  },
  "videos": {
   "checks": {
@@ -1143,18 +1147,18 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "asset-management": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 69786"
@@ -1163,24 +1167,24 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "helpdesk-security": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "legal-helpdesk": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 64168"
@@ -1189,35 +1193,35 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "it-help-desk": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "hr-helpdesk-software": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "facility-management-helpdesk": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 64168"
@@ -1226,43 +1230,51 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "customer-support": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "industries__school-helpdesk-software": {
-  "pass": false,
-  "checks": {},
-  "errors": [
-   "runner: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4322/industries/school-helpdesk-software/\", waiting until \"load\"\u001b[22m\n"
-  ]
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "accordion": true,
+   "popupLink": {
+    "pass": true,
+    "detail": "popup 69786"
+   },
+   "mobileMenu": true
+  },
+  "errors": [],
+  "preexisting": [],
+  "pass": true
  },
  "partner-program": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "form": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "helpdesk-time-tracking": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 65268"
@@ -1271,13 +1283,13 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "tools__ai-email-writer": {
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 62193"
@@ -1286,7 +1298,7 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "glossary": {
   "checks": {
@@ -1525,7 +1537,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 37624"
@@ -1534,7 +1546,7 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "glossary__advanced-web-form": {
   "checks": {
@@ -1575,7 +1587,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 42580"
@@ -1584,7 +1596,7 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "request-demo": {
   "checks": {
@@ -1615,12 +1627,12 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "mobileMenu": true
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "watcher-and-share-to-features": {
   "checks": {
@@ -1640,7 +1652,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "popupLink": {
     "pass": true,
     "detail": "popup 48727"
@@ -1649,6 +1661,6 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  }
 }

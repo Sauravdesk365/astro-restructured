@@ -22,6 +22,7 @@ const click = (loc) => loc.click({ timeout: 4000 }).catch(() => loc.click({ forc
 // Errors that also happen on the live site (recorded by visual-compare) are pre-existing,
 // as are requests for assets that are missing on the live site too.
 const liveReport = fs.existsSync(VISUAL_REPORT) ? JSON.parse(fs.readFileSync(VISUAL_REPORT, 'utf8')) : {};
+const capturedLiveErrors = JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/live-errors.json'), 'utf8'));
 const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
 const visible = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none'), sel);
 
@@ -31,7 +32,7 @@ async function check(browser, p) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   await context.route('**/*', (r) => (BLOCK.test(r.request().url()) ? r.abort() : r.continue()));
   const page = await context.newPage();
-  const liveErrors = new Set(liveReport[p.slug]?.errors?.live ?? []);
+  const liveErrors = new Set([...(liveReport[p.slug]?.errors?.live ?? []), ...(capturedLiveErrors[p.slug] ?? [])]);
   result.preexisting = [];
   page.on('pageerror', (e) => (liveErrors.has(e.message) || /CookieYes/.test(e.message) ? result.preexisting : result.errors).push('js: ' + e.message));
   page.on('response', (r) => {
