@@ -1,15 +1,15 @@
 // Offline SEO / content parity check: compares each built page (dist/) with the
 // original snapshot (_reference/html). No requests to the live site.
-//   node scripts/seo-check.mjs [slug...]      (default: all pages)
+//   node scripts/verify/seo-check.mjs [slug...]      (default: all pages)
 // Checks: title, meta (description, robots, Open Graph, Twitter), canonical, hreflang,
 // JSON-LD, heading outline, image alt text, links, and that internal links resolve.
 // Writes _reference/seo-report.json; exits non-zero when any page fails.
 import fs from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
-import { addTrailingSlash } from './lib/assets.mjs';
+import { addTrailingSlash } from '../lib/assets.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const DIST = path.join(ROOT, 'dist');
 const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));

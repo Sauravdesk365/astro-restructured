@@ -1,10 +1,10 @@
 // Builds docs/REPORT.md (final completion report) from progress.json and the
 // verification reports in _reference/.
-//   node scripts/report.mjs
+//   node scripts/tracking/report.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const read = (f) => (fs.existsSync(path.join(ROOT, f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')) : {});
 const progress = read('progress.json');
 const visual = read('_reference/visual-report.json');
@@ -24,7 +24,7 @@ const preexisting = Object.entries(functional).filter(([, f]) => f.preexisting?.
 const md = [
   '# Desk365 → Astro migration: completion report',
   '',
-  `_Generated ${new Date().toISOString().slice(0, 10)} by \`node scripts/report.mjs\`._`,
+  `_Generated ${new Date().toISOString().slice(0, 10)} by \`node scripts/tracking/report.mjs\`._`,
   '',
   '## Summary',
   `- Pages in sitemap: **${pages.length}**; implemented: **${pages.length}**; Completed (all checks passed): **${completed}** (${pct}%).`,

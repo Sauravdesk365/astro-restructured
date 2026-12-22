@@ -1,7 +1,7 @@
 // Writes a side-by-side crop (live | local) of a band of a visual-compare result.
-//   node scripts/crop-compare.mjs <slug> <width> <y0> <y1> <out.png>
+//   node scripts/verify/crop-compare.mjs <slug> <width> <y0> <y1> <out.png>
 import fs from 'node:fs';
-import { VISUAL_DIR } from './lib/paths.mjs';
+import { VISUAL_DIR } from '../lib/paths.mjs';
 import path from 'node:path';
 import { PNG } from 'pngjs';
 

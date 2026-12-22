@@ -26,7 +26,7 @@
   - `popups.ts` – Elementor Pro popups (same dialog wrapper markup, action links
     `#elementor-action:action=popup:open…`, ESC/background close, prevent-scroll).
   - `widgets/*` – sticky, video (YouTube on overlay click), counter, accordion/toggle,
-    progress tracker, carousels (Swiper 8, dynamically imported only where used).
+    progress tracker, carousels (Swiper 14, dynamically imported only where used; Elementor markup targets Swiper 8, which has a security advisory).
   - `snippets.ts` – the site's own snippets ported from jQuery: header hover mega-menus,
     mobile menu, anchor scrolling, UTM capture, language grid, conversions, etc.
   - `ad-tracking.ts` – port of the theme's ad-tracking.js.
@@ -58,18 +58,18 @@
   WordPress. `robots.txt` is identical to the original.
 
 ## Verification method
-- `scripts/visual-compare.mjs`: anonymous headless Chromium, analytics/ads/cookie banner
+- `scripts/verify/visual-compare.mjs`: anonymous headless Chromium, analytics/ads/cookie banner
   blocked on both sites, Playwright fake clock paused (timers advance < 1 s, so rotators,
   carousels and counters are compared in their initial state), images forced to load,
   instant scrolling (the theme's `scroll-behavior:smooth` can't progress on a paused clock),
   and the site header's sticky positioning neutralised for the full-page capture. Pass:
   < 1 % pixel mismatch and ≤ 4 px height difference per width.
-- `scripts/functional-check.mjs`: menus, popups, accordions, carousels, video, counters,
+- `scripts/verify/functional-check.mjs`: menus, popups, accordions, carousels, video, counters,
   TOC, forms, mobile menu, JS errors and failed requests on the local build.
-- `scripts/interaction-compare.mjs`: header mega menus and mobile-menu states, live vs local.
-- `scripts/seo-check.mjs`: offline parity of title/meta/canonical/hreflang/JSON-LD/headings/
+- `scripts/verify/interaction-compare.mjs`: header mega menus and mobile-menu states, live vs local.
+- `scripts/verify/seo-check.mjs`: offline parity of title/meta/canonical/hreflang/JSON-LD/headings/
   alt text/links, and internal-link resolution.
-- `scripts/layout-diff.mjs`: finds the first element whose box differs (debugging aid).
+- `scripts/verify/layout-diff.mjs`: finds the first element whose box differs (debugging aid).
 
 ## Open dependencies / known gaps
 | # | Item | Impact | Proposed resolution |

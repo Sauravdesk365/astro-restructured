@@ -1,7 +1,7 @@
 # Desk365 website → Astro migration
 
 Static Astro replica of every page in https://www.desk365.io/page-sitemap.xml (141 pages).
-The full brief is in `PROMPT.md`. Work autonomously until every page is Completed in the tracker.
+The full brief is in `docs/PROMPT.md`. Work autonomously until every page is Completed in the tracker.
 
 ## Start here (each session)
 1. Read `PROGRESS.md` (generated) for status; `progress.json` is the source of truth.
@@ -15,7 +15,7 @@ The full brief is in `PROMPT.md`. Work autonomously until every page is Complete
 - The live site is read-only reference. Never change it.
 - **Before any request to www.desk365.io, follow `.claude/skills/desk365-live-access`.**
 - **desk365.io WAF:** more than 25 404s or 403s per minute bans the IP. Only request URLs
-  that exist, throttle, and stop at the first 403/429 (see `scripts/fetch-assets.mjs`).
+  that exist, throttle, and stop at the first 403/429 (see `scripts/import/fetch-assets.mjs`).
   Chrome is logged into WordPress, so the live site shows the admin bar there; automated
   comparisons use a separate anonymous headless browser.
 - Verification needs `npm run build` then `npx astro preview --port 4322` (scripts default
@@ -23,15 +23,15 @@ The full brief is in `PROMPT.md`. Work autonomously until every page is Complete
 
 ## Pipeline
 ```
-_reference/urls.txt             sitemap URLs
-_reference/html/*.html          raw snapshots (gitignored)        ← fetched once, throttled
-scripts/import-pages.mjs        snapshots → src/content/pages + src/templates + public/css/inline
-scripts/fetch-assets.mjs        mirrors CSS/fonts/media listed in _reference/assets.json → public/
-scripts/tracker.mjs             progress.json → PROGRESS.md
-scripts/visual-compare.mjs      screenshot diff live vs local (anonymous, analytics blocked)
-scripts/functional-check.mjs    interactive checks on the local build
-scripts/seo-check.mjs           offline SEO/content parity vs snapshots
-scripts/triage.mjs [--apply]    reports → per-device verdicts → progress.json
+_reference/urls.txt                   sitemap URLs
+_reference/html/*.html                raw snapshots (gitignored)   ← fetched once, throttled
+scripts/import/import-pages.mjs       snapshots → src/content/pages + src/templates + public/css/inline
+scripts/import/fetch-assets.mjs       mirrors CSS/fonts/media listed in _reference/assets.json → public/
+scripts/tracking/tracker.mjs          progress.json → PROGRESS.md
+scripts/verify/visual-compare.mjs     screenshot diff live vs local (anonymous, analytics blocked)
+scripts/verify/functional-check.mjs   interactive checks on the local build
+scripts/verify/seo-check.mjs          offline SEO/content parity vs snapshots
+scripts/tracking/triage.mjs [--apply] reports → per-device verdicts → progress.json
 ```
 Re-running the importer is safe and idempotent; hand edits belong in `src/scripts`,
 `src/components`, `src/layouts`, never in generated `src/content/pages` / `src/templates`
@@ -39,4 +39,4 @@ Re-running the importer is safe and idempotent; hand edits belong in `src/script
 
 ## Commands
 - `npm run dev` (Astro dev server on :4321), `npm run build`, `npm run preview`
-- `node scripts/tracker.mjs set <slug|all> status=Completed desktop=Pass ...`
+- `node scripts/tracking/tracker.mjs set <slug|all> status=Completed desktop=Pass ...`

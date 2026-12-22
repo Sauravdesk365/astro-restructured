@@ -101,7 +101,7 @@ export function showPopup(id: string | number) {
   modal.style.display = 'flex';
   const content = modal.querySelector<HTMLElement>('.dialog-widget-content')!;
   if (s.entrance_animation) {
-    content.classList.remove(s.exit_animation || '');
+    if (s.exit_animation) content.classList.remove(s.exit_animation);
     content.classList.add(s.entrance_animation);
   }
   if (s.prevent_scroll === 'yes') document.body.classList.add('dialog-prevent-scroll');

@@ -19,4 +19,5 @@ const { seo, schema } = Astro.props;
 {seo.prev && <link rel="prev" href={seo.prev} />}
 {seo.next && <link rel="next" href={seo.next} />}
 {seo.alternates.map((a) => <link rel="alternate" href={a.href} hreflang={a.hreflang} />)}
-{schema.map((json) => <script type="application/ld+json" set:html={json} />)}
+{/* "<" is escaped (\u003c, same JSON value) so no string value can close the script element. */}
+{schema.map((json) => <script type="application/ld+json" set:html={json.replace(/</g, '\\u003c')} />)}

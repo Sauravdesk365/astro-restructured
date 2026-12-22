@@ -32,7 +32,7 @@ jobs:
       - run: npm run build
         env:
           PREVIEW: '1'
-      - run: node scripts/preview-rebase.mjs "/${{ github.event.repository.name }}"
+      - run: node scripts/deploy/preview-rebase.mjs "/${{ github.event.repository.name }}"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

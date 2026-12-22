@@ -1,10 +1,10 @@
 // Lists internal page links (href) in dist/ that lack a trailing slash.
-//   node scripts/trailing-slash-audit.mjs
+//   node scripts/verify/trailing-slash-audit.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
 
-const DIST = path.resolve(import.meta.dirname, '../dist');
+const DIST = path.resolve(import.meta.dirname, '../../dist');
 const files = [];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') && files.push(path.join(d, e.name))));
 walk(DIST);

@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const $ = cheerio.load(fs.readFileSync(path.join(ROOT, '_reference/page-sitemap.xml'), 'utf8'), { xmlMode: true });
 const entries = $('url')
   .map((_, el) => ({

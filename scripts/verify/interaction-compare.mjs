@@ -1,16 +1,16 @@
 // Compares interactive header states, live vs local: each desktop mega menu on hover,
 // the mobile menu and each of its sub-menus. The header is shared by every page, so
 // this runs on one page (default: home).
-//   node scripts/interaction-compare.mjs [--local http://localhost:4322] [path]
+//   node scripts/verify/interaction-compare.mjs [--local http://localhost:4322] [path]
 // Output: <VISUAL_DIR>/_interactions/<state>-{live,local,diff}.png
 import fs from 'node:fs';
-import { VISUAL_DIR } from './lib/paths.mjs';
+import { VISUAL_DIR } from '../lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(VISUAL_DIR, '_interactions');
 fs.mkdirSync(OUT, { recursive: true });
 const args = process.argv.slice(2);

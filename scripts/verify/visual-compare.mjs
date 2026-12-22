@@ -1,6 +1,6 @@
 // Screenshot-diff the live site against the local build, page by page and per viewport.
-//   node scripts/visual-compare.mjs [--local http://localhost:4322] [--widths 1440,768,390] slug [slug...]
-//   node scripts/visual-compare.mjs --all
+//   node scripts/verify/visual-compare.mjs [--local http://localhost:4322] [--widths 1440,768,390] slug [slug...]
+//   node scripts/verify/visual-compare.mjs --all
 // Output: <VISUAL_DIR>/<slug>/<width>-{live,local,diff}.png (see scripts/lib/paths.mjs)
 // and _reference/visual-report.json
 //
@@ -9,13 +9,13 @@
 // renders are comparable. Live-site navigations are sequential and the run stops at the
 // first 403/429 (desk365.io WAF).
 import fs from 'node:fs';
-import { VISUAL_DIR, VISUAL_REPORT } from './lib/paths.mjs';
+import { VISUAL_DIR, VISUAL_REPORT } from '../lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = VISUAL_DIR;
 const REPORT = VISUAL_REPORT;
 const args = process.argv.slice(2);

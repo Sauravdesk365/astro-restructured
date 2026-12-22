@@ -1,13 +1,13 @@
 // Turns verification reports into tracker results.
-//   node scripts/triage.mjs            print per-page verdicts
-//   node scripts/triage.mjs --apply    also write desktop/tablet/mobile/functionality to progress.json
+//   node scripts/tracking/triage.mjs            print per-page verdicts
+//   node scripts/tracking/triage.mjs --apply    also write desktop/tablet/mobile/functionality to progress.json
 // Visual: a width passes when pixel mismatch < 1% and page heights differ by <= 4px.
 // Pages that fail are listed for manual review (crop-compare.mjs / diff-regions.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const read = (f) => (fs.existsSync(path.join(ROOT, f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')) : {});
 const visual = read('_reference/visual-report.json');
 const functional = read('_reference/functional-report.json');
@@ -53,7 +53,7 @@ if (process.argv.includes('--apply')) {
   for (const r of rows) {
     const checks = [r.desktop, r.tablet, r.mobile, r.functionality];
     const status = checks.every((x) => x === 'Pass') ? 'Completed' : 'Under Review';
-    execFileSync('node', [path.join(ROOT, 'scripts/tracker.mjs'), 'set', r.slug, `desktop=${r.desktop}`, `tablet=${r.tablet}`, `mobile=${r.mobile}`, `functionality=${r.functionality}`, `issues=${r.issues.join('; ').replace(/\|/g, '/')}`, `status=${status}`]);
+    execFileSync('node', [path.join(ROOT, 'scripts/tracking/tracker.mjs'), 'set', r.slug, `desktop=${r.desktop}`, `tablet=${r.tablet}`, `mobile=${r.mobile}`, `functionality=${r.functionality}`, `issues=${r.issues.join('; ').replace(/\|/g, '/')}`, `status=${status}`]);
   }
-  console.log(execFileSync('node', [path.join(ROOT, 'scripts/tracker.mjs')]).toString().trim());
+  console.log(execFileSync('node', [path.join(ROOT, 'scripts/tracking/tracker.mjs')]).toString().trim());
 }

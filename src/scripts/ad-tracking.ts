@@ -12,7 +12,8 @@ export function initAdTracking() {
   const utm_source = params.get('utm_source') ?? '';
   for (const key of ['gclid', 'rdt_cid', 'msclkid']) {
     const id = params.get(key);
-    if (!id) continue;
+    // Click ids are short URL-safe tokens; anything else is not forwarded.
+    if (!id || !/^[\w.~-]{1,256}$/.test(id)) continue;
     const body = new URLSearchParams({ action: 'set_gclid_local_storage', gclid: id, utm_campaign, utm_source });
     fetch(ENDPOINT, { method: 'POST', body })
       .then((res) => (res.ok ? res.text() : Promise.reject(res.status)))

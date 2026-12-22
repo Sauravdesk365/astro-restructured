@@ -28,7 +28,7 @@ reference files that 404 on the live site itself.
    loads normally for them.
 5. **Only request URLs that exist** (sitemap pages and assets they reference). Never guess.
 6. **Prefer zero live traffic:** compare against saved live screenshots with
-   `node scripts/visual-compare.mjs --reuse-live <slug>` when re-checking after a local fix;
+   `node scripts/verify/visual-compare.mjs --reuse-live <slug>` when re-checking after a local fix;
    use the HTML snapshots in `_reference/html/` instead of re-fetching pages.
 7. **Block third-party trackers** in automated loads (analytics, ads, CookieYes) so tests
    don't pollute Desk365's tracking.
@@ -36,8 +36,8 @@ reference files that 404 on the live site itself.
    save or change anything there.
 
 ## Implementation already in place
-- `scripts/visual-compare.mjs` (default `--concurrency 3`, one shared 404 counter): rules 1–4 and 6 (route blocking of missing files, rolling
+- `scripts/verify/visual-compare.mjs` (default `--concurrency 3`, one shared 404 counter): rules 1–4 and 6 (route blocking of missing files, rolling
   404 budget, `stopAll` on 403/429, `--reuse-live`, waits for the network after drops).
-- `scripts/fetch-assets.mjs`: sequential, throttled, 404 budget, stops on 403/429.
+- `scripts/import/fetch-assets.mjs`: sequential, throttled, 404 budget, stops on 403/429.
 - Any new script that touches live must reuse the same guard (copy the `liveBudget` /
   `stopAll` pattern from visual-compare.mjs) before it is run.

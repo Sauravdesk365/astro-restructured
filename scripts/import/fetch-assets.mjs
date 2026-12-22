@@ -7,9 +7,9 @@
 // and the run stops at the first 403 or 429.
 import fs from 'node:fs';
 import path from 'node:path';
-import { assets, localAsset } from './lib/assets.mjs';
+import { assets, localAsset } from '../lib/assets.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const PUBLIC = path.join(ROOT, 'public');
 const LIST = path.join(ROOT, '_reference/assets.json');
 const MISSING = path.join(ROOT, '_reference/missing-assets.json');

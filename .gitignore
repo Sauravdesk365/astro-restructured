@@ -7,3 +7,7 @@ _reference/raw-assets/
 _reference/visual/
 dist-next/
 dist-old/
+*.log
+.env
+.env.*
+!.env.example

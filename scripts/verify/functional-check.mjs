@@ -1,14 +1,14 @@
 // Functional checks on the local build (no live-site requests):
-//   node scripts/functional-check.mjs [--local http://localhost:4322] [slug...]   (default: all)
+//   node scripts/verify/functional-check.mjs [--local http://localhost:4322] [slug...]   (default: all)
 // Per page: JS errors, failed local requests, desktop mega menu, mobile menu, accordions /
 // toggles, carousels, video overlays, counters, table of contents, popup action links, forms.
 // Writes _reference/functional-report.json.
 import fs from 'node:fs';
-import { VISUAL_REPORT } from './lib/paths.mjs';
+import { VISUAL_REPORT } from '../lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const args = process.argv.slice(2);
 const li = args.indexOf('--local');
 const LOCAL = li >= 0 ? args.splice(li, 2)[1] : 'http://localhost:4322';

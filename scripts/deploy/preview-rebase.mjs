@@ -1,6 +1,6 @@
 // Prepares dist/ for a shareable preview hosted under a sub-path (GitHub Pages project
 // site, e.g. https://<user>.github.io/desk365_astro/). Production builds don't use this.
-//   PREVIEW=1 npm run build && node scripts/preview-rebase.mjs /desk365_astro
+//   PREVIEW=1 npm run build && node scripts/deploy/preview-rebase.mjs /desk365_astro
 // - Prefixes every root-relative URL that points into dist/ (HTML, CSS, JS, JSON,
 //   webmanifest; plain and JSON-escaped forms) with the base path.
 // - Points root-relative links to paths this site doesn't serve (the blog, etc.) at
@@ -9,9 +9,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const DIST = path.resolve(import.meta.dirname, '../dist');
+const DIST = path.resolve(import.meta.dirname, '../../dist');
 const base = (process.argv[2] || '').replace(/\/+$/, '');
-if (!/^\/[\w.-]+(\/[\w.-]+)*$/.test(base)) throw new Error('Usage: node scripts/preview-rebase.mjs /base-path');
+if (!/^\/[\w.-]+(\/[\w.-]+)*$/.test(base)) throw new Error('Usage: node scripts/deploy/preview-rebase.mjs /base-path');
 
 const top = fs.readdirSync(DIST).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
 const exists = (p) => {

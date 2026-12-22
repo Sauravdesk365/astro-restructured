@@ -1,6 +1,6 @@
 // Finds the first element whose box differs between live and local (same viewport),
 // walking Elementor sections/containers/widgets in document order.
-//   node scripts/layout-diff.mjs <path> [width]
+//   node scripts/verify/layout-diff.mjs <path> [width]
 import { chromium } from 'playwright';
 
 const [pagePath = '/', width = '1440'] = process.argv.slice(2);

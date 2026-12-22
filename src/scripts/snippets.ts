@@ -162,7 +162,10 @@ function headerScrolled() {
 function trialLink() {
   const data = localStorage.getItem('ad_click_data');
   const link = $<HTMLAnchorElement>('#startTrialLink1');
-  if (data && link) link.href += '?ad_click_data=' + encodeURIComponent(data);
+  if (!data || !link) return;
+  const url = new URL(link.href);
+  url.searchParams.set('ad_click_data', data);
+  link.href = url.toString();
 }
 
 /** Mobile menu (.mo-pop popup): hamburger/close icon state and outside-click close. */
@@ -358,7 +361,10 @@ function linkedSections() {
       target.closest('.elementor-section[link], .e-con[link], .e-container[link]') ??
       target.closest('.elementor-column[link] > .elementor-widget-wrap')?.parentElement;
     if (!el) return;
-    window.open(el.getAttribute('link')!, el.hasAttribute('newtab') ? '_blank' : '_self');
+    const url = new URL(el.getAttribute('link')!, window.location.href);
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') return;
+    if (el.hasAttribute('newtab')) window.open(url, '_blank', 'noopener');
+    else window.location.assign(url);
   });
 }
 

@@ -1,17 +1,13 @@
-// Elementor image carousel and Elementor Pro testimonial carousel, on Swiper 8
-// (the version Elementor's markup and CSS target). Option mapping follows
+// Elementor image carousel and Elementor Pro testimonial carousel, on Swiper. Elementor's
+// markup and CSS target Swiper 8; Swiper 14 is used for security fixes (Swiper < 12.1.2 has
+// a prototype-pollution advisory) and renders the same markup. Option mapping follows
 // Elementor's own handlers.
-// Swiper 8's package "exports" omit its type declarations, so types come by path.
-// @ts-expect-error untyped entry point (see above)
-import SwiperModule, { Autoplay, EffectFade, Navigation, Pagination } from 'swiper';
-import type SwiperClass from '../../../node_modules/swiper/types/swiper-class';
-import type { SwiperOptions } from '../../../node_modules/swiper/types/swiper-options';
-
-const Swiper = SwiperModule as typeof SwiperClass;
-type Swiper = SwiperClass;
+import Swiper from 'swiper';
+import { Autoplay, EffectFade, Navigation, Pagination } from 'swiper/modules';
+import type { SwiperOptions } from 'swiper/types';
 import { settings, type Device } from '../utils';
 
-Swiper.use([Autoplay, EffectFade, Navigation, Pagination]);
+const modules = [Autoplay, EffectFade, Navigation, Pagination];
 
 type S = Record<string, any>;
 const devices: Device[] = ['mobile', 'tablet', 'desktop'];
@@ -56,7 +52,7 @@ function imageCarousel(widget: HTMLElement) {
   const scroll = (d: Device) => +s[deviceKey('slides_to_scroll', d)] || 1; // not inherited, like slides_to_show
   const nav = s.navigation ?? 'both';
   const opts: SwiperOptions = withBreakpoints(
-    { loop: s.infinite === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
+    { modules, loop: s.infinite === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
     (d) => ({ slidesPerView: show(d), ...(single ? {} : { slidesPerGroup: scroll(d) }) }),
   );
   if (single) {
@@ -64,7 +60,7 @@ function imageCarousel(widget: HTMLElement) {
     if (opts.effect === 'fade') opts.fadeEffect = { crossFade: true };
   }
   if (s.image_spacing_custom?.size !== undefined && s.image_spacing_custom.size !== '') opts.spaceBetween = +s.image_spacing_custom.size;
-  if (opts.loop) opts.loopedSlides = slides;
+  if (opts.loop) opts.loopAdditionalSlides = slides;
   autoplay(s, el, opts);
   if (nav === 'arrows' || nav === 'both') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (nav === 'dots' || nav === 'both') opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: 'bullets', clickable: true };
@@ -84,10 +80,10 @@ function testimonialCarousel(widget: HTMLElement) {
     return v && v.size !== '' ? +v.size : 10;
   };
   const opts: SwiperOptions = withBreakpoints(
-    { loop: s.loop === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
+    { modules, loop: s.loop === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
     (d) => ({ slidesPerView: perView(d), slidesPerGroup: Math.min(slides, +s[deviceKey('slides_to_scroll', d)] || 1), spaceBetween: space(d) }),
   );
-  if (opts.loop) opts.loopedSlides = slides;
+  if (opts.loop) opts.loopAdditionalSlides = slides;
   autoplay(s, el, opts);
   if (s.show_arrows === 'yes') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (s.pagination) opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: s.pagination, clickable: true };

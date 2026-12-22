@@ -4,7 +4,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import * as cheerio from 'cheerio';
 
-const dir = path.resolve('_reference/html');
+const ROOT = path.resolve(import.meta.dirname, '../..');
+const dir = path.join(ROOT, '_reference/html');
 const hash = (s) => crypto.createHash('md5').update(s).digest('hex').slice(0, 8);
 const norm = (s) => s.replace(/current[-_](menu|page)[-_][a-z_-]+/g, '').replace(/ aria-current="page"/g, '').replace(/\s+/g, ' ');
 
@@ -25,7 +26,7 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.html'))) {
     iframes: $('iframe').map((_, e) => $(e).attr('src') || $(e).attr('data-lazy-src')).get(),
   };
 }
-fs.writeFileSync('_reference/analysis.json', JSON.stringify(out, null, 1));
+fs.writeFileSync(path.join(ROOT, '_reference/analysis.json'), JSON.stringify(out, null, 1));
 const count = (key) => {
   const c = {};
   for (const p of Object.values(out)) for (const v of p[key]) c[v] = (c[v] || 0) + 1;

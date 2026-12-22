@@ -13,9 +13,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import * as cheerio from 'cheerio';
-import { addTrailingSlash, assets, localAsset, makeRewriter, ORIGIN } from './lib/assets.mjs';
+import { addTrailingSlash, assets, localAsset, makeRewriter, ORIGIN } from '../lib/assets.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = path.resolve(import.meta.dirname, '../..');
 const REF = path.join(ROOT, '_reference');
 
 const urls = fs.readFileSync(path.join(REF, 'urls.txt'), 'utf8').trim().split('\n');

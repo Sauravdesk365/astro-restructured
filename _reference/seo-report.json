@@ -1,5 +1,1850 @@
 {
+ "home": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "round-robin-ticket-assignment": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
  "pricing": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "faq": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "automated-help-desk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "features": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "changelog-2026": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "tikit-alternative": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "helprace-alternative": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "kayako-alternative": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "black-friday-offer": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-forwarding": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-fetching": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-notification": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-support": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-templates": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-ticketing": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__email-transcript": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__access-control": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__activity-log": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent-activity": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent-interaction": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__automations": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__backlog-tickets": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__billing-history": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent-collision": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent-escalation": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__agent-portal": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__api": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__average-first-response-time": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__average-resolution-time": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__average-time-taken-by-agents": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__channel": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__customer-portal": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__customer-satisfaction-survey-csat": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__escalation-management": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__exporting-tickets": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__first-call-resolution": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__first-contact-resolution-rate": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__help-desk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__knowledge-base": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__merge-tickets": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__multi-brand-helpdesk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__self-service": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__service-level-agreement": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__ticket-escalation": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__concurrent": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__mmro": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__cmcfc": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__intech": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__tuttnauer": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__hpsc": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__cckeys": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__toleco": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__cts-uk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__desk365": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__omest": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__azured": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__spendcare": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__qsure": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers__jdatsg": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "desk365-review-methodology": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "changelog-2025": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/desk365-product-updates-november-2025/",
+   "/blog/desk365-product-updates-phase-2-october-2025/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "changelog-2024": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "jp": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "ko": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "cn": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "pl": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "sv": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "pt": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "pt-br": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "es-latam": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "it": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "fr": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "es": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "nl": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "industries__msp": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "de": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/zendesk-alternatives/",
+   "/blog/microsoft-teams-ticketing-system/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "microsoft-teams-integration": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/microsoft-teams-ai-agents/",
+   "/blog/itsm-integration-with-microsoft-teams/",
+   "/blog/microsoft-teams-ticketing-apps/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "microsoft-entra-id-sync-sso": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "microsoft-intune-integration": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "ai-end-user-notice": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "sub-processors": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "ai-add-on-terms": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "privacy-policy": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "dpa": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "terms-of-service": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "support-bot": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "microsoft-teams-ai-agent": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "agent-bot": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "ai-agent": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "security": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "about": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "pylon-alternatives": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "wsdesk-alternative": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "faveo-helpdesk-alternatives": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "knowledge-base": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-saas-companies": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customers": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "alternatives": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/zendesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/manageengine-servicedesk-plus-alternatives/",
+   "/blog/freshservice-alternatives/",
+   "/blog/atomicwork-alternatives/",
+   "/blog/superops-alternatives/",
+   "/blog/best-solarwinds-service-desk-alternatives/",
+   "/blog/liveagent-alternatives/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/"
+  ]
+ },
+ "videos": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "contact-management": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "asset-management": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "helpdesk-security": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "legal-helpdesk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "it-help-desk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "hr-helpdesk-software": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "facility-management-helpdesk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "customer-support": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__school-helpdesk-software": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "partner-program": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "helpdesk-time-tracking": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "tools__ai-email-writer": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-travel-hospitality": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-telecom": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-retail": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-real-estate": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-oil-and-energy": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-non-profit-ngo": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-manufacturing-industry": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-logistics": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-insurance-companies": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-government-organization": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-e-commerce": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-banking-and-finance": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "sales-management-helpdesk": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "industries__helpdesk-software-for-healthcare": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__net-promoter-score": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "sla-management": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "glossary__advanced-web-form": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "draft-with-ai": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "contact": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/",
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/"
+  ]
+ },
+ "help-desk-customization": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "request-demo": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "change-approval-management": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "helpdesk-notifications": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "watcher-and-share-to-features": {
+  "pass": true,
+  "problems": {},
+  "outOfScopeLinks": [
+   "/blog/best-helpdesk-software/",
+   "/blog/email-ticketing-systems/",
+   "/blog/zendesk-alternatives/",
+   "/blog/freshdesk-alternatives/",
+   "/blog/zoho-desk-alternatives/",
+   "/blog/servicenow-alternatives/",
+   "/blog/"
+  ]
+ },
+ "helpdesk-reporting-analytics": {
   "pass": true,
   "problems": {},
   "outOfScopeLinks": [
