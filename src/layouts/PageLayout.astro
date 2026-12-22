@@ -12,7 +12,10 @@ interface Props {
 const { page } = Astro.props;
 // Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
 const preview = process.env.PREVIEW === '1';
-const seo = preview
+// Every build is "noindex, nofollow" until the site goes live: build with INDEXABLE=1 to
+// keep the original Rank Math robots tags (index, follow) for the production cut-over.
+const noindex = preview || process.env.INDEXABLE !== '1';
+const seo = noindex
   ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
   : page.seo;
 ---

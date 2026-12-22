@@ -6,9 +6,14 @@ The site is fully static. `npm run build` writes `dist/` with one `index.html` p
 ## Build
 ```sh
 npm ci
-npm run build          # → dist/
-npm run preview        # optional local check on http://localhost:4321
+npm run build              # → dist/, every page "noindex, nofollow" (pre-launch default)
+npm run build:production   # → dist/, original Rank Math robots tags (index, follow)
+npm run preview            # optional local check on http://localhost:4321
 ```
+**Search indexing:** until launch, every build marks all pages `noindex, nofollow`. Use
+`npm run build:production` (`INDEXABLE=1`) only for the build that replaces www.desk365.io;
+deploying a default build there would remove the site from search results.
+
 Optional build-time environment variables (see `.env.example`):
 - `PUBLIC_FORM_ENDPOINT` – serverless form handler (partner programme form).
 - `PUBLIC_AD_TRACKING_ENDPOINT` – serverless replacement for `set_gclid_local_storage`.

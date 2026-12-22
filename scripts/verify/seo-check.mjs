@@ -94,6 +94,9 @@ for (const url of urls) {
   if (norm(a('title').text()) !== norm(b('title').text())) problems.title = [a('title').text(), b('title').text()];
   const ma = metas(a);
   const mb = metas(b);
+  // Pre-launch builds are deliberately "noindex, nofollow" (see PageLayout.astro); robots
+  // parity with the live site is checked on an INDEXABLE=1 build.
+  if (mb.robots?.join() === 'noindex, nofollow') delete ma.robots, delete mb.robots;
   for (const k of new Set([...Object.keys(ma), ...Object.keys(mb)])) {
     if (JSON.stringify(ma[k]) !== JSON.stringify(mb[k])) (problems.meta ??= {})[k] = [ma[k], mb[k]];
   }

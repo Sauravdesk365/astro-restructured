@@ -18,6 +18,8 @@ The full brief is in `docs/PROMPT.md`. Work autonomously until every page is Com
   that exist, throttle, and stop at the first 403/429 (see `scripts/import/fetch-assets.mjs`).
   Chrome is logged into WordPress, so the live site shows the admin bar there; automated
   comparisons use a separate anonymous headless browser.
+- Builds are `noindex, nofollow` by default; `npm run build:production` (INDEXABLE=1) restores
+  the live robots tags. Only the production cut-over uses it.
 - Verification needs `npm run build` then `npx astro preview --port 4322` (scripts default
   to http://localhost:4322). Don't rebuild while a visual run is in progress.
 

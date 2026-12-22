@@ -21,7 +21,8 @@ tags are left out. Links to the blog go to the live site. Forms don't submit fro
 ```sh
 npm install
 npm run dev        # http://localhost:4321
-npm run build      # static output in dist/
+npm run build      # static output in dist/ (noindex, nofollow until launch)
+npm run build:production   # same, with the live site's robots tags (index, follow)
 npm run preview    # serve dist/
 ```
 
