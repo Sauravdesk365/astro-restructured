@@ -194,7 +194,7 @@ async function compare(p, browser) {
   console.log(`${p.slug}  ${summary}${errors.local.length ? '  LOCAL ERRORS: ' + errors.local.length : ''}`);
   fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
 }
-const CONCURRENCY = +opt('--concurrency', '1'); // keep live traffic low (WAF)
+const CONCURRENCY = +opt('--concurrency', '3'); // the shared 404 budget, not volume, protects the WAF
 const queue = targets.filter((p) => {
   if (!resumeSince) return true;
   const r = report[p.slug];

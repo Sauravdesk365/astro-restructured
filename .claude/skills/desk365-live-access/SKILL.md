@@ -1,6 +1,6 @@
 ---
 name: desk365-live-access
-description: Use EVERY time anything in this project will contact the live site www.desk365.io (or staging.kanidesk.com) — curl/fetch, asset downloads, Playwright/headless or Chrome page loads, visual/interaction comparisons against live. Rules that keep the site's WAF from banning this IP: one page at a time, never request known-missing files, pause before 404s add up, stop on the first 403/429.
+description: Use EVERY time anything in this project will contact the live site www.desk365.io (or staging.kanidesk.com) — curl/fetch, asset downloads, Playwright/headless or Chrome page loads, visual/interaction comparisons against live. Rules that keep the site's WAF from banning this IP: never request known-missing files, keep 404s under budget across all parallel work, stop on the first 403/429.
 ---
 
 # Accessing the live Desk365 site safely
@@ -13,8 +13,10 @@ reference files that 404 on the live site itself.
 
 ## Rules (apply to direct requests AND to everything a browser loads)
 
-1. **One page at a time.** Never load live pages in parallel. `scripts/visual-compare.mjs`
-   defaults to `--concurrency 1`; don't raise it for runs that touch live.
+1. **Parallel loads are allowed; the 404/403 budget is the limit.** The WAF limit is about
+   repeated 404s/403s, not request volume (confirmed by the site owner, 2026-12-22). Several
+   pages may load at once, but the 404 counter must be shared by everything running in
+   parallel (one process with workers, not several independent processes).
 2. **Never request known-missing files.** `_reference/missing-assets.json` lists URLs that 404
    on live. Block them in the browser (`context.route` → `abort`) and skip them in any fetch
    loop. Add new ones to that file as soon as they are found.
@@ -34,7 +36,7 @@ reference files that 404 on the live site itself.
    save or change anything there.
 
 ## Implementation already in place
-- `scripts/visual-compare.mjs`: rules 1–4 and 6 (route blocking of missing files, rolling
+- `scripts/visual-compare.mjs` (default `--concurrency 3`, one shared 404 counter): rules 1–4 and 6 (route blocking of missing files, rolling
   404 budget, `stopAll` on 403/429, `--reuse-live`, waits for the network after drops).
 - `scripts/fetch-assets.mjs`: sequential, throttled, 404 budget, stops on 403/429.
 - Any new script that touches live must reuse the same guard (copy the `liveBudget` /

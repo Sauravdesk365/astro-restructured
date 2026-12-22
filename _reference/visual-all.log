@@ -1,3 +1,4 @@
-137 of 141 pages to compare
-automated-help-desk  1920:0.007% 1440:0.017% 1280:0.011% 1024:0.02% 768:0.061% 430:0.013% 390:0.005% 375:0.014% 320:0.034%
-STOP: live returned 403 for /tikit-alternative/
+136 of 141 pages to compare
+features  1920:0% 1440:0% 1280:0% 1024:0.029% 768:0.032% 430:0.025% 390:0.108% 375:0.037% 320:0%  LOCAL ERRORS: 9
+changelog-2026  1920:0.001% 1440:0.001% 1280:0.006% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+ERROR tikit-alternative (attempt 1): page.waitForTimeout: Target page, context or browser has been closed

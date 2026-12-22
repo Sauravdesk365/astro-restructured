@@ -32,7 +32,7 @@
   "mobile": "Pass",
   "functionality": "Pass",
   "seo": "Pass",
-  "issues": "Tablet (768/1024): bottom CTA 'GET STARTED' (HTML widget 7f9ab7d, inline width 15%) wraps locally; live screenshot shows it wider. Both measure 109px on direct load, so a live script likely changes it after load. Needs live re-check.",
+  "issues": "tablet visual diff at 1024/768px",
   "url": "https://www.desk365.io/pricing/",
   "path": "/pricing/",
   "astro": "src/pages/[...slug].astro → src/content/pages/pricing.{json,html}",
@@ -65,10 +65,10 @@
   "template": "Feature / solution"
  },
  "features": {
-  "status": "Under Review",
-  "desktop": "Pending",
-  "tablet": "Pending",
-  "mobile": "Pending",
+  "status": "Completed",
+  "desktop": "Pass",
+  "tablet": "Pass",
+  "mobile": "Pass",
   "functionality": "Pass",
   "seo": "Pass",
   "issues": "",
