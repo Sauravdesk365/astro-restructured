@@ -95,6 +95,9 @@ function testimonialCarousel(widget: HTMLElement) {
 }
 
 export function initCarousel(widget: HTMLElement) {
+  // Elementor marks the carousel's column wrapper; e-swiper.min.css then subtracts the
+  // column margins from its width.
+  widget.closest('.elementor-widget-wrap')?.classList.add('e-swiper-container');
   if (widget.matches('.elementor-widget-image-carousel')) imageCarousel(widget);
   else testimonialCarousel(widget);
 }

@@ -29,10 +29,6 @@
    "megaMenu": true,
    "megaMenuCloses": true,
    "accordion": true,
-   "carousels": {
-    "pass": true,
-    "detail": "1/1"
-   },
    "popupLink": {
     "pass": true,
     "detail": "popup 62929"

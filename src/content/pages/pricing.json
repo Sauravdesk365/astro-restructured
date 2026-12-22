@@ -43,7 +43,7 @@
       },
       {
         "property": "og:updated_time",
-        "content": "2026-12-21T07:41:24+00:00"
+        "content": "2026-12-22T06:44:47+00:00"
       },
       {
         "property": "og:image",
@@ -114,23 +114,7 @@
     "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/pricing/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/pricing/\",\"name\":\"pricing-new (currency selection)\"}}]}]}"
   ],
   "hints": [
-    "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
-    "<link href=\"https://cdn.snitcher.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
-    "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
-    "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
-    "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
-    "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
-    "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
-    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2\" rel=\"preload\">",
-    "<link crossorigin=\"\" as=\"font\" href=\"/fonts/elementor/fa-solid-900.woff2\" rel=\"preload\">",
-    "<link rel=\"preload\" as=\"image\" href=\"/wp-content/uploads/2026/02/Frame-19717.png\" fetchpriority=\"high\">",
+    "<link href=\"https://fonts.gstatic.com\" crossorigin=\"\" rel=\"preconnect\">",
     "<link rel=\"dns-prefetch\" href=\"/\">"
   ],
   "styles": [
@@ -154,9 +138,6 @@
     "/css/elementor/widget-icon-box.min.css",
     "/css/elementor/e-animation-grow.min.css",
     "/css/elementor/widget-accordion.min.css",
-    "/css/elementor/swiper.min.css",
-    "/css/elementor/e-swiper.min.css",
-    "/css/elementor/widget-image-carousel.min.css",
     "/css/elementor/post-36602.css",
     "/css/elementor/post-42115.css",
     "/css/elementor/post-38995.css",
@@ -188,7 +169,8 @@
   "footer": "footer-38995",
   "current": [],
   "sections": [
-    "section-78872"
+    "section-78872",
+    "section-63672"
   ],
   "popups": [
     "popup-66787",
@@ -200,7 +182,7 @@
     "popup-42229",
     "popup-42136",
     "popup-42132",
-    "popup-42123"
+    "popup-42123.v2"
   ],
   "mainTag": "main"
 }

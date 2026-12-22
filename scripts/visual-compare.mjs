@@ -33,6 +33,9 @@ const all = args.includes('--all');
 const resumeSince = opt('--resume', null);
 // --reuse-live: compare against live screenshots already on disk instead of reloading live.
 const reuseLive = args.includes('--reuse-live');
+// --live-suffix '?x=1': appended to live URLs, e.g. to bypass WP Rocket's page cache right
+// after a content change (WP Rocket doesn't serve cached pages for query strings).
+const liveSuffix = opt('--live-suffix', '');
 const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 const pages = urls.map((u) => ({ url: u, path: new URL(u).pathname, slug: slugOf(new URL(u).pathname) }));
@@ -173,7 +176,7 @@ async function compare(p, browser) {
         if (reuseLive && fs.existsSync(path.join(dir, `${w}-live.png`))) continue;
         await liveBudget();
       }
-      const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
+      const res = await page.goto(base + p.path + (side === 'live' ? liveSuffix : ''), { waitUntil: 'load', timeout: 90_000 });
       if (side === 'live' && [403, 429].includes(res.status())) stopAll(`live returned ${res.status()} for ${p.path}`);
       await page.addStyleTag({ content: FREEZE });
       await settle(page);

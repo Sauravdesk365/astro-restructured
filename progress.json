@@ -32,7 +32,7 @@
   "mobile": "Pass",
   "functionality": "Pass",
   "seo": "Pass",
-  "issues": "tablet visual diff at 1024/768px",
+  "issues": "Logo carousel section (63672) added on live 2026-12-22 and imported; visual re-check against uncached live pending. Also: tablet CTA 'GET STARTED' wrap to re-check.",
   "url": "https://www.desk365.io/pricing/",
   "path": "/pricing/",
   "astro": "src/pages/[...slug].astro → src/content/pages/pricing.{json,html}",
