@@ -29,6 +29,10 @@ const opt = (name, def) => {
 const LOCAL = opt('--local', 'http://localhost:4322');
 const WIDTHS = opt('--widths', '1920,1440,1280,1024,768,430,390,375,320').split(',').map(Number);
 const all = args.includes('--all');
+// --resume <ISO time>: skip pages already checked (all widths) since that time.
+const resumeSince = opt('--resume', null);
+// --reuse-live: compare against live screenshots already on disk instead of reloading live.
+const reuseLive = args.includes('--reuse-live');
 const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 const pages = urls.map((u) => ({ url: u, path: new URL(u).pathname, slug: slugOf(new URL(u).pathname) }));
@@ -108,6 +112,28 @@ function diff(aBuf, bBuf, outFile) {
   return { mismatch: +((n / (w * h)) * 100).toFixed(3), liveHeight: a.height, localHeight: b.height };
 }
 
+// desk365.io WAF: >25 404s or 403s per minute bans the IP. Every live response is counted
+// (including sub-resources the page itself requests); known-missing files are never requested,
+// the run pauses when 404s reach 8 in a rolling minute, and it stops on the first 403/429.
+const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
+const live404 = [];
+let stopped = false;
+async function liveBudget() {
+  for (;;) {
+    while (live404.length && Date.now() - live404[0] > 60_000) live404.shift();
+    if (live404.length < 8) return;
+    console.log(`  pausing: ${live404.length} live 404s in the last minute`);
+    await new Promise((r) => setTimeout(r, 60_000 - (Date.now() - live404[0]) + 1000));
+  }
+}
+function stopAll(reason) {
+  if (stopped) return;
+  stopped = true;
+  console.error(`STOP: ${reason}`);
+  fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
+  process.exit(2);
+}
+
 const report = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
 async function compare(p, browser) {
   const dir = path.join(OUT, p.slug);
@@ -116,8 +142,21 @@ async function compare(p, browser) {
   for (const [side, base] of [['live', 'https://www.desk365.io'], ['local', LOCAL]]) {
     // The fake clock is per context, so each page gets its own.
     const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
-    await context.route('**/*', (route) => (BLOCK.test(route.request().url()) ? route.abort() : route.continue()));
+    await context.route('**/*', (route) => {
+      const url = route.request().url();
+      if (BLOCK.test(url)) return route.abort();
+      // Never ask desk365.io for files we know are missing there.
+      if (side === 'live' && /desk365\.io/.test(url) && missingOnLive.has(new URL(url).pathname)) return route.abort();
+      return route.continue();
+    });
     const page = await context.newPage();
+    if (side === 'live') {
+      page.on('response', (r) => {
+        if (!/^https:\/\/(www\.)?desk365\.io\//.test(r.url())) return;
+        if (r.status() === 403 || r.status() === 429) stopAll(`live returned ${r.status()} for ${r.url()}`);
+        if (r.status() === 404) live404.push(Date.now());
+      });
+    }
     await page.clock.install({ time: new Date('2026-12-22T10:00:00Z') });
     await page.clock.pauseAt(new Date('2026-12-22T10:00:00.001Z')); // time moves only via runFor
     page.on('pageerror', (e) => errors[side].push(e.message));
@@ -128,12 +167,14 @@ async function compare(p, browser) {
     // it (Elementor-style responsive behaviour initialises on load, not on resize).
     for (const w of WIDTHS) {
       await page.setViewportSize({ width: w, height: 900 });
-      if (process.env.VERBOSE) console.log(`  ${p.slug} ${side} ${w}`);
-      const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
-      if (side === 'live' && [403, 429].includes(res.status())) {
-        console.error(`STOP: live returned ${res.status()} for ${p.path}`);
-        process.exit(2);
+      if (process.env.VERBOSE) console.log(`  ${new Date().toISOString().slice(14, 19)} ${p.slug} ${side} ${w}`);
+      if (side === 'live') {
+        // Reuse a live reference captured earlier (live pages change rarely): no request at all.
+        if (reuseLive && fs.existsSync(path.join(dir, `${w}-live.png`))) continue;
+        await liveBudget();
       }
+      const res = await page.goto(base + p.path, { waitUntil: 'load', timeout: 90_000 });
+      if (side === 'live' && [403, 429].includes(res.status())) stopAll(`live returned ${res.status()} for ${p.path}`);
       await page.addStyleTag({ content: FREEZE });
       await settle(page);
       // Written straight to disk: holding 18 full-page PNGs per page exhausts memory.
@@ -153,8 +194,13 @@ async function compare(p, browser) {
   console.log(`${p.slug}  ${summary}${errors.local.length ? '  LOCAL ERRORS: ' + errors.local.length : ''}`);
   fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
 }
-const CONCURRENCY = +opt('--concurrency', '3');
-const queue = [...targets];
+const CONCURRENCY = +opt('--concurrency', '1'); // keep live traffic low (WAF)
+const queue = targets.filter((p) => {
+  if (!resumeSince) return true;
+  const r = report[p.slug];
+  return !(r && r.checkedAt >= resumeSince && WIDTHS.every((w) => r.widths?.[w]));
+});
+console.log(`${queue.length} of ${targets.length} pages to compare`);
 // One browser per worker, relaunched if it crashes (very tall full-page captures can
 // take Chromium down); the page is retried once.
 await Promise.all(
@@ -170,6 +216,13 @@ await Promise.all(
         } catch (e) {
           console.log(`ERROR ${p.slug} (attempt ${attempt}): ${e.message.split('\n')[0]}`);
           if (!browser.isConnected()) browser = await chromium.launch();
+          // Network dropped (e.g. Wi-Fi): wait for it to come back and retry without using up an attempt.
+          if (/ERR_INTERNET_DISCONNECTED|ERR_NETWORK_CHANGED|ERR_NAME_NOT_RESOLVED|ERR_ADDRESS_UNREACHABLE/.test(e.message)) {
+            while (!(await fetch('https://www.desk365.io/robots.txt', { method: 'HEAD' }).then((r) => r.ok).catch(() => false))) {
+              await new Promise((r) => setTimeout(r, 30_000));
+            }
+            attempt--;
+          }
         }
       }
     }

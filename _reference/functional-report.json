@@ -61,7 +61,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "counter": {
     "pass": true,
     "detail": "80 / 80"
@@ -74,7 +74,7 @@
   },
   "errors": [],
   "preexisting": [],
-  "pass": false
+  "pass": true
  },
  "features": {
   "checks": {
@@ -158,7 +158,7 @@
   "checks": {
    "megaMenu": true,
    "megaMenuCloses": true,
-   "accordion": false,
+   "accordion": true,
    "carousels": {
     "pass": true,
     "detail": "1/1"
