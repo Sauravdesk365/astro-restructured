@@ -1,4 +1,6 @@
-136 of 141 pages to compare
-features  1920:0% 1440:0% 1280:0% 1024:0.029% 768:0.032% 430:0.025% 390:0.108% 375:0.037% 320:0%  LOCAL ERRORS: 9
-changelog-2026  1920:0.001% 1440:0.001% 1280:0.006% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
-ERROR tikit-alternative (attempt 1): page.waitForTimeout: Target page, context or browser has been closed
+134 of 141 pages to compare
+kayako-alternative  1920:0% 1440:0% 1280:0.016% 1024:6.845%(h 6934/6871) 768:0% 430:0.465% 390:5.527%(h 9890/9865) 375:0.477% 320:6.505%(h 11007/10970)  LOCAL ERRORS: 9
+helprace-alternative  1920:0% 1440:0% 1280:0.016% 1024:6.703%(h 6985/6922) 768:0% 430:0.47% 390:5.38%(h 9875/9850) 375:0.48% 320:6.382%(h 10899/10862)  LOCAL ERRORS: 9
+tikit-alternative  1920:0% 1440:0% 1280:0% 1024:0.728% 768:0% 430:0% 390:0% 375:0% 320:0%  LOCAL ERRORS: 9
+glossary__email-forwarding  1920:0% 1440:0.036% 1280:0% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%
+glossary__email-fetching  1920:0.043% 1440:0% 1280:0.065% 1024:0% 768:0% 430:0% 390:0% 375:0% 320:0%

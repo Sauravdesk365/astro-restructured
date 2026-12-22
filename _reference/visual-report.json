@@ -707,49 +707,63 @@
   }
  },
  "tikit-alternative": {
-  "checkedAt": "2026-12-21T20:35:16.016Z",
+  "checkedAt": "2026-12-22T06:40:35.633Z",
   "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 11316,
+    "localHeight": 11316
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 10286,
+    "localHeight": 10286
+   },
    "390": {
     "mismatch": 0,
     "liveHeight": 10155,
     "localHeight": 10155
    },
-   "768": {
+   "430": {
     "mismatch": 0,
+    "liveHeight": 9698,
+    "localHeight": 9698
+   },
+   "768": {
+    "mismatch": 6.782,
     "liveHeight": 7680,
     "localHeight": 7680
    },
+   "1024": {
+    "mismatch": 9.045,
+    "liveHeight": 6883,
+    "localHeight": 6883
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 6332,
+    "localHeight": 6332
+   },
    "1440": {
-    "mismatch": 0.014,
+    "mismatch": 0,
+    "liveHeight": 6332,
+    "localHeight": 6332
+   },
+   "1920": {
+    "mismatch": 0,
     "liveHeight": 6332,
     "localHeight": 6332
    }
   },
   "errors": {
-   "live": [
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "Invalid or unexpected token",
-    "Invalid or unexpected token",
-    "jQuery is not defined",
-    "Cannot read properties of null (reading 'style')",
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "Invalid or unexpected token",
-    "Invalid or unexpected token",
-    "jQuery is not defined",
-    "Cannot read properties of null (reading 'style')",
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "jQuery is not defined",
-    "Invalid or unexpected token",
-    "Invalid or unexpected token",
-    "jQuery is not defined",
-    "Cannot read properties of null (reading 'style')"
-   ],
+   "live": [],
    "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
@@ -1322,6 +1336,134 @@
     "Cannot read properties of null (reading 'style')"
    ],
    "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
+   ]
+  }
+ },
+ "kayako-alternative": {
+  "checkedAt": "2026-12-22T06:40:29.149Z",
+  "widths": {
+   "320": {
+    "mismatch": 6.505,
+    "liveHeight": 11007,
+    "localHeight": 10970
+   },
+   "375": {
+    "mismatch": 0.477,
+    "liveHeight": 10081,
+    "localHeight": 10081
+   },
+   "390": {
+    "mismatch": 5.527,
+    "liveHeight": 9890,
+    "localHeight": 9865
+   },
+   "430": {
+    "mismatch": 0.465,
+    "liveHeight": 9336,
+    "localHeight": 9336
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 7572,
+    "localHeight": 7572
+   },
+   "1024": {
+    "mismatch": 0.017,
+    "liveHeight": 6934,
+    "localHeight": 6934
+   },
+   "1280": {
+    "mismatch": 0.019,
+    "liveHeight": 6422,
+    "localHeight": 6422
+   },
+   "1440": {
+    "mismatch": 0.014,
+    "liveHeight": 6422,
+    "localHeight": 6422
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 6422,
+    "localHeight": 6422
+   }
+  },
+  "errors": {
+   "live": [],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"
+   ]
+  }
+ },
+ "helprace-alternative": {
+  "checkedAt": "2026-12-22T06:40:21.971Z",
+  "widths": {
+   "320": {
+    "mismatch": 6.382,
+    "liveHeight": 10899,
+    "localHeight": 10862
+   },
+   "375": {
+    "mismatch": 0.48,
+    "liveHeight": 10024,
+    "localHeight": 10024
+   },
+   "390": {
+    "mismatch": 5.38,
+    "liveHeight": 9875,
+    "localHeight": 9850
+   },
+   "430": {
+    "mismatch": 0.47,
+    "liveHeight": 9234,
+    "localHeight": 9234
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 7519,
+    "localHeight": 7519
+   },
+   "1024": {
+    "mismatch": 0.017,
+    "liveHeight": 6985,
+    "localHeight": 6985
+   },
+   "1280": {
+    "mismatch": 0.02,
+    "liveHeight": 6387,
+    "localHeight": 6387
+   },
+   "1440": {
+    "mismatch": 0.014,
+    "liveHeight": 6387,
+    "localHeight": 6387
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 6387,
+    "localHeight": 6387
+   }
+  },
+  "errors": {
+   "live": [],
+   "local": [
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
+    "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png",
     "404 http://localhost:4322/wp-content/uploads/2024/06/Group-192.png"

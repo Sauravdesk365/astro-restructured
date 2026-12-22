@@ -19,6 +19,8 @@ concurrency:
 
 jobs:
   build:
+    # Preview hosting is set up on Sauravdesk365/desk365_astro only.
+    if: github.repository == 'Sauravdesk365/desk365_astro'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

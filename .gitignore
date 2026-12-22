@@ -5,3 +5,5 @@ _reference/html/
 _reference/raw-assets/
 .DS_Store
 _reference/visual/
+dist-next/
+dist-old/

@@ -1,6 +1,6 @@
 // Elementor image carousel and Elementor Pro testimonial carousel, on Swiper 8
 // (the version Elementor's markup and CSS target). Option mapping follows
-// Elementor's own handlers; per-device values apply at <=767 / <=1024 / desktop.
+// Elementor's own handlers.
 // Swiper 8's package "exports" omit its type declarations, so types come by path.
 // @ts-expect-error untyped entry point (see above)
 import SwiperModule, { Autoplay, EffectFade, Navigation, Pagination } from 'swiper';
@@ -26,8 +26,11 @@ const inherit = (s: S, key: string, d: Device) => {
   return undefined;
 };
 
+// Elementor hands Swiper its breakpoint values (767 / 1024) as min-widths, so carousels
+// switch to the tablet layout at 767px and to desktop at 1024px — one pixel below the CSS
+// breakpoints. Kept as-is for fidelity.
 function withBreakpoints(base: SwiperOptions, perDevice: (d: Device) => SwiperOptions): SwiperOptions {
-  return { ...base, ...perDevice('mobile'), breakpoints: { 768: perDevice('tablet'), 1025: perDevice('desktop') } };
+  return { ...base, ...perDevice('mobile'), breakpoints: { 767: perDevice('tablet'), 1024: perDevice('desktop') } };
 }
 
 function autoplay(s: S, swiperEl: HTMLElement, opts: SwiperOptions) {
