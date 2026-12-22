@@ -2223,5 +2223,733 @@
    ],
    "local": []
   }
+ },
+ "glossary__automations": {
+  "checkedAt": "2026-12-22T06:48:09.688Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4409,
+    "localHeight": 4409
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 4108,
+    "localHeight": 4108
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 4037,
+    "localHeight": 4037
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3848,
+    "localHeight": 3848
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2933,
+    "localHeight": 2933
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2738,
+    "localHeight": 2738
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__backlog-tickets": {
+  "checkedAt": "2026-12-22T06:48:16.332Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4159,
+    "localHeight": 4159
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3992,
+    "localHeight": 3992
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3876,
+    "localHeight": 3876
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3743,
+    "localHeight": 3743
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2854,
+    "localHeight": 2854
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2795,
+    "localHeight": 2795
+   },
+   "1280": {
+    "mismatch": 0.042,
+    "liveHeight": 2389,
+    "localHeight": 2389
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2389,
+    "localHeight": 2389
+   },
+   "1920": {
+    "mismatch": 0.028,
+    "liveHeight": 2389,
+    "localHeight": 2389
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__billing-history": {
+  "checkedAt": "2026-12-22T06:49:27.096Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3940,
+    "localHeight": 3940
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3722,
+    "localHeight": 3722
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3677,
+    "localHeight": 3677
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3568,
+    "localHeight": 3568
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2727,
+    "localHeight": 2727
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2642,
+    "localHeight": 2642
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2306,
+    "localHeight": 2306
+   },
+   "1440": {
+    "mismatch": 0.039,
+    "liveHeight": 2306,
+    "localHeight": 2306
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2306,
+    "localHeight": 2306
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__agent": {
+  "checkedAt": "2026-12-22T06:49:58.826Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3978,
+    "localHeight": 3978
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3776,
+    "localHeight": 3776
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3729,
+    "localHeight": 3729
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3637,
+    "localHeight": 3637
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2766,
+    "localHeight": 2766
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2607,
+    "localHeight": 2607
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2263,
+    "localHeight": 2263
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2263,
+    "localHeight": 2263
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2263,
+    "localHeight": 2263
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__agent-collision": {
+  "checkedAt": "2026-12-22T06:50:05.777Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 3955,
+    "localHeight": 3955
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3779,
+    "localHeight": 3779
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3734,
+    "localHeight": 3734
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3566,
+    "localHeight": 3566
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2728,
+    "localHeight": 2728
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2604,
+    "localHeight": 2604
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2264,
+    "localHeight": 2264
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2264,
+    "localHeight": 2264
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2264,
+    "localHeight": 2264
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__agent-escalation": {
+  "checkedAt": "2026-12-22T06:51:17.295Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4123,
+    "localHeight": 4123
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3910,
+    "localHeight": 3910
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3891,
+    "localHeight": 3891
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3735,
+    "localHeight": 3735
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2848,
+    "localHeight": 2848
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2772,
+    "localHeight": 2772
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2416,
+    "localHeight": 2416
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2416,
+    "localHeight": 2416
+   },
+   "1920": {
+    "mismatch": 0.028,
+    "liveHeight": 2416,
+    "localHeight": 2416
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__agent-portal": {
+  "checkedAt": "2026-12-22T06:51:47.461Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4060,
+    "localHeight": 4060
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3910,
+    "localHeight": 3910
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3841,
+    "localHeight": 3841
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3751,
+    "localHeight": 3751
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2793,
+    "localHeight": 2793
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2733,
+    "localHeight": 2733
+   },
+   "1280": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   },
+   "1440": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2369,
+    "localHeight": 2369
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
+ },
+ "glossary__api": {
+  "checkedAt": "2026-12-22T06:51:56.228Z",
+  "widths": {
+   "320": {
+    "mismatch": 0,
+    "liveHeight": 4091,
+    "localHeight": 4091
+   },
+   "375": {
+    "mismatch": 0,
+    "liveHeight": 3900,
+    "localHeight": 3900
+   },
+   "390": {
+    "mismatch": 0,
+    "liveHeight": 3856,
+    "localHeight": 3856
+   },
+   "430": {
+    "mismatch": 0,
+    "liveHeight": 3747,
+    "localHeight": 3747
+   },
+   "768": {
+    "mismatch": 0,
+    "liveHeight": 2865,
+    "localHeight": 2865
+   },
+   "1024": {
+    "mismatch": 0,
+    "liveHeight": 2776,
+    "localHeight": 2776
+   },
+   "1280": {
+    "mismatch": 0.041,
+    "liveHeight": 2417,
+    "localHeight": 2417
+   },
+   "1440": {
+    "mismatch": 0.037,
+    "liveHeight": 2417,
+    "localHeight": 2417
+   },
+   "1920": {
+    "mismatch": 0,
+    "liveHeight": 2417,
+    "localHeight": 2417
+   }
+  },
+  "errors": {
+   "live": [
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')",
+    "Identifier 'rocket_pairs' has already been declared",
+    "Invalid or unexpected token",
+    "Invalid or unexpected token",
+    "Cannot read properties of null (reading 'style')"
+   ],
+   "local": []
+  }
  }
 }

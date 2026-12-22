@@ -133,7 +133,6 @@ function stopAll(reason) {
   if (stopped) return;
   stopped = true;
   console.error(`STOP: ${reason}`);
-  fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
   process.exit(2);
 }
 
@@ -195,7 +194,14 @@ async function compare(p, browser) {
     return `${w}:${r.mismatch}%${r.liveHeight !== r.localHeight ? `(h ${r.liveHeight}/${r.localHeight})` : ''}`;
   }).join(' ');
   console.log(`${p.slug}  ${summary}${errors.local.length ? '  LOCAL ERRORS: ' + errors.local.length : ''}`);
-  fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
+  saveReport(p.slug);
+}
+
+// Merge this page's result into the report on disk (another run may have updated other pages).
+function saveReport(slug) {
+  const onDisk = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
+  onDisk[slug] = report[slug];
+  fs.writeFileSync(REPORT, JSON.stringify(onDisk, null, 1));
 }
 const CONCURRENCY = +opt('--concurrency', '3'); // the shared 404 budget, not volume, protects the WAF
 const queue = targets.filter((p) => {
