@@ -1,0 +1,197 @@
+{
+ "slug": "industries__helpdesk-software-for-banking-and-finance",
+ "path": "/industries/helpdesk-software-for-banking-and-finance/",
+ "url": "https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/",
+ "bodyClass": "wp-singular page-template-default page page-id-41344 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41344",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Helpdesk Software for Banking and Finance ",
+  "canonical": "https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Transform customer service with Desk365's helpdesk software for banking and finance, offering secure and efficient solutions for all client interactions"
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Helpdesk Software for Banking and Finance "
+   },
+   {
+    "property": "og:description",
+    "content": "Transform customer service with Desk365's helpdesk software for banking and finance, offering secure and efficient solutions for all client interactions"
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-11-09T01:11:18+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/banking-1024x439.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/banking-1024x439.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "800"
+   },
+   {
+    "property": "og:image:height",
+    "content": "343"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Banking and finance illustration"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Helpdesk Software for Banking and Finance "
+   },
+   {
+    "name": "twitter:description",
+    "content": "Transform customer service with Desk365's helpdesk software for banking and finance, offering secure and efficient solutions for all client interactions"
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/banking-1024x439.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "5 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/\",\"name\":\"Helpdesk Software for Banking and Finance\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/09/Government.png.webp\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/spacer",
+  "styles/framework/swiper",
+  "styles/framework/carousel-layout",
+  "styles/framework/widgets/testimonial-carousel",
+  "styles/framework/widgets/carousel-base",
+  "styles/pages/industries__helpdesk-software-for-banking-and-finance",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/compliance-badges",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/compliance-badges"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

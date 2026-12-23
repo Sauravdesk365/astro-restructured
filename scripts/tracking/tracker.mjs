@@ -39,7 +39,7 @@ for (const url of urls) {
   const p = new URL(url).pathname;
   const slug = p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__');
   state[slug] ??= { status: 'Not Started', desktop: 'Pending', tablet: 'Pending', mobile: 'Pending', functionality: 'Pending', seo: 'Pending', issues: '' };
-  Object.assign(state[slug], { url, path: p, astro: `src/pages/[...slug].astro → src/content/pages/${slug}.{json,html}`, template: templateFor(p) });
+  Object.assign(state[slug], { url, path: p, astro: `src/pages/[...slug].astro → src/content/pages/{data,html}/${slug}.{json,html}`, template: templateFor(p) });
 }
 
 const [cmd, target, ...assignments] = process.argv.slice(2);

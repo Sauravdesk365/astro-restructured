@@ -7,18 +7,22 @@
     "dev": "astro dev",
     "build": "astro build",
     "build:production": "INDEXABLE=1 astro build",
+    "build:preview": "PREVIEW=1 astro build && node scripts/deploy/preview-rebase.mjs /desk365_astro",
+    "build:cloudfront": "node scripts/deploy/build-cloudfront-function.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
-    "build:preview": "PREVIEW=1 astro build && node scripts/deploy/preview-rebase.mjs /desk365_astro",
-    "import:pages": "node scripts/import/import-pages.mjs",
-    "import:assets": "node scripts/import/fetch-assets.mjs",
+    "assets:unused": "node scripts/assets/unused-assets.mjs",
+    "assets:optimize-images": "node scripts/assets/optimize-images.mjs",
     "verify:functional": "node scripts/verify/functional-check.mjs",
     "verify:seo": "node scripts/verify/seo-check.mjs",
     "verify:slashes": "node scripts/verify/trailing-slash-audit.mjs",
+    "verify:regression": "node scripts/verify/regression-compare.mjs",
     "tracker": "node scripts/tracking/tracker.mjs",
     "report": "node scripts/tracking/report.mjs",
-    "build:cloudfront": "node scripts/deploy/build-cloudfront-function.mjs"
+    "migration:import": "node scripts/migration/import-pages.mjs",
+    "migration:fetch-assets": "node scripts/migration/fetch-assets.mjs",
+    "migration:restructure": "node scripts/migration/restructure.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14",
@@ -30,6 +34,7 @@
     "pixelmatch": "^7.1.0",
     "playwright": "^1.57.0",
     "pngjs": "^7.0.0",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "engines": {

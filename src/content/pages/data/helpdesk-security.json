@@ -1,0 +1,201 @@
+{
+ "slug": "helpdesk-security",
+ "path": "/helpdesk-security/",
+ "url": "https://www.desk365.io/helpdesk-security/",
+ "bodyClass": "wp-singular page-template-default page page-id-65073 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-65073",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Helpdesk Security | Desk365 Helpdesk Software",
+  "canonical": "https://www.desk365.io/helpdesk-security/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Secure your support with Desk365’s top-tier helpdesk security: HIPAA-ready controls, GDPR compliance, SOC 2 certification & more."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Helpdesk Security | Desk365 Helpdesk Software"
+   },
+   {
+    "property": "og:description",
+    "content": "Secure your support with Desk365’s top-tier helpdesk security: HIPAA-ready controls, GDPR compliance, SOC 2 certification & more."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/helpdesk-security/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-11-25T10:39:06+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20814.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20814.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "1402"
+   },
+   {
+    "property": "og:image:height",
+    "content": "935"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Desk365 data redaction settings"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Helpdesk Security | Desk365 Helpdesk Software"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Secure your support with Desk365’s top-tier helpdesk security: HIPAA-ready controls, GDPR compliance, SOC 2 certification & more."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/06/Frame-20814.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "4 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/helpdesk-security/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/helpdesk-security/\",\"name\":\"Helpdesk security\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/10/Group-234.svg\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/icon-box",
+  "styles/framework/widgets/accordion",
+  "styles/pages/helpdesk-security",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/cta-free-trial-2",
+  "styles/partials/sections/customer-testimonials",
+  "styles/partials/sections/why-choose-desk365",
+  "styles/partials/sections/security-compliance",
+  "styles/framework/widgets/spacer",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/cta-free-trial-2",
+  "sections/customer-logos",
+  "sections/customer-testimonials-v2",
+  "sections/why-choose-desk365",
+  "sections/security-compliance"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

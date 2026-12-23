@@ -1,0 +1,208 @@
+{
+ "slug": "industries__msp",
+ "path": "/industries/msp/",
+ "url": "https://www.desk365.io/industries/msp/",
+ "bodyClass": "wp-singular page-template-default page page-id-41289 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41289",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Helpdesk Software for MSPs | Desk365",
+  "canonical": "https://www.desk365.io/industries/msp/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Helpdesk Software for MSPs | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/industries/msp/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-15T10:45:31+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "519"
+   },
+   {
+    "property": "og:image:height",
+    "content": "470"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Managed service provider illustration"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Helpdesk Software for MSPs | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Desk365 helps MSPs manage support tickets, organize client requests, automate routine tasks, and deliver faster, more reliable customer service."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/08/Frame-21550.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "3 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/industries/msp/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/industries/msp/\",\"name\":\"Helpdesk for MSPs\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2026/08/Frame-21550.png.webp\" imagesrcset=\"/images/2026/08/Frame-21550.png.webp 519w, /images/2026/08/Frame-21550-300x272.png.webp 300w\" imagesizes=\"(max-width: 519px) 100vw, 519px\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/partials/popups/video-asset-types",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-ai-agent",
+  "styles/framework/animations/grow",
+  "styles/framework/widgets/icon-box",
+  "styles/framework/widgets/accordion",
+  "styles/pages/industries__msp",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/cta-free-trial-2",
+  "styles/partials/sections/customer-stories",
+  "styles/partials/sections/customer-testimonials",
+  "styles/partials/sections/why-choose-desk365",
+  "styles/partials/sections/security-compliance",
+  "styles/framework/widgets/spacer",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/cta-free-trial-2",
+  "sections/customer-stories",
+  "sections/customer-testimonials-v2",
+  "sections/why-choose-desk365",
+  "sections/security-compliance"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/video-asset-types",
+  "popups/video-product-overview",
+  "popups/video-ai-agent",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

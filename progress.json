@@ -9,7 +9,7 @@
   "issues": "",
   "url": "https://www.desk365.io/",
   "path": "/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/home.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/home.{json,html}",
   "template": "Home"
  },
  "round-robin-ticket-assignment": {
@@ -22,7 +22,7 @@
   "issues": "",
   "url": "https://www.desk365.io/round-robin-ticket-assignment/",
   "path": "/round-robin-ticket-assignment/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/round-robin-ticket-assignment.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/round-robin-ticket-assignment.{json,html}",
   "template": "Feature / solution"
  },
  "pricing": {
@@ -35,7 +35,7 @@
   "issues": "tablet visual diff at 1024/768px",
   "url": "https://www.desk365.io/pricing/",
   "path": "/pricing/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/pricing.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/pricing.{json,html}",
   "template": "Pricing"
  },
  "faq": {
@@ -48,7 +48,7 @@
   "issues": "",
   "url": "https://www.desk365.io/faq/",
   "path": "/faq/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/faq.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/faq.{json,html}",
   "template": "Company / resource"
  },
  "automated-help-desk": {
@@ -61,7 +61,7 @@
   "issues": "",
   "url": "https://www.desk365.io/automated-help-desk/",
   "path": "/automated-help-desk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/automated-help-desk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/automated-help-desk.{json,html}",
   "template": "Feature / solution"
  },
  "features": {
@@ -74,7 +74,7 @@
   "issues": "",
   "url": "https://www.desk365.io/features/",
   "path": "/features/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/features.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/features.{json,html}",
   "template": "Feature / solution"
  },
  "changelog-2026": {
@@ -87,7 +87,7 @@
   "issues": "",
   "url": "https://www.desk365.io/changelog-2026/",
   "path": "/changelog-2026/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/changelog-2026.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/changelog-2026.{json,html}",
   "template": "Changelog"
  },
  "tikit-alternative": {
@@ -100,7 +100,7 @@
   "issues": "",
   "url": "https://www.desk365.io/tikit-alternative/",
   "path": "/tikit-alternative/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/tikit-alternative.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/tikit-alternative.{json,html}",
   "template": "Alternative / comparison"
  },
  "helprace-alternative": {
@@ -113,7 +113,7 @@
   "issues": "tablet visual diff at 1024px; mobile visual diff at 390/320px",
   "url": "https://www.desk365.io/helprace-alternative/",
   "path": "/helprace-alternative/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/helprace-alternative.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/helprace-alternative.{json,html}",
   "template": "Alternative / comparison"
  },
  "kayako-alternative": {
@@ -126,7 +126,7 @@
   "issues": "tablet visual diff at 1024px; mobile visual diff at 390/320px",
   "url": "https://www.desk365.io/kayako-alternative/",
   "path": "/kayako-alternative/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/kayako-alternative.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/kayako-alternative.{json,html}",
   "template": "Alternative / comparison"
  },
  "black-friday-offer": {
@@ -139,7 +139,7 @@
   "issues": "tablet visual diff at 768px",
   "url": "https://www.desk365.io/black-friday-offer/",
   "path": "/black-friday-offer/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/black-friday-offer.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/black-friday-offer.{json,html}",
   "template": "Pricing"
  },
  "glossary__email-forwarding": {
@@ -152,7 +152,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-forwarding/",
   "path": "/glossary/email-forwarding/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-forwarding.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-forwarding.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-fetching": {
@@ -165,7 +165,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-fetching/",
   "path": "/glossary/email-fetching/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-fetching.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-fetching.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-notification": {
@@ -178,7 +178,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-notification/",
   "path": "/glossary/email-notification/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-notification.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-notification.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-support": {
@@ -191,7 +191,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-support/",
   "path": "/glossary/email-support/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-support.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-support.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-templates": {
@@ -204,7 +204,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-templates/",
   "path": "/glossary/email-templates/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-templates.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-templates.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-ticketing": {
@@ -217,7 +217,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-ticketing/",
   "path": "/glossary/email-ticketing/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-ticketing.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-ticketing.{json,html}",
   "template": "Glossary term"
  },
  "glossary__email-transcript": {
@@ -230,7 +230,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/email-transcript/",
   "path": "/glossary/email-transcript/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__email-transcript.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__email-transcript.{json,html}",
   "template": "Glossary term"
  },
  "glossary__access-control": {
@@ -243,7 +243,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/access-control/",
   "path": "/glossary/access-control/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__access-control.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__access-control.{json,html}",
   "template": "Glossary term"
  },
  "glossary__activity-log": {
@@ -256,7 +256,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/activity-log/",
   "path": "/glossary/activity-log/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__activity-log.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__activity-log.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent-activity": {
@@ -269,7 +269,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-activity/",
   "path": "/glossary/agent-activity/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent-activity.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent-activity.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent-interaction": {
@@ -282,7 +282,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-interaction/",
   "path": "/glossary/agent-interaction/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent-interaction.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent-interaction.{json,html}",
   "template": "Glossary term"
  },
  "glossary__automations": {
@@ -295,7 +295,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/automations/",
   "path": "/glossary/automations/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__automations.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__automations.{json,html}",
   "template": "Glossary term"
  },
  "glossary__backlog-tickets": {
@@ -308,7 +308,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/backlog-tickets/",
   "path": "/glossary/backlog-tickets/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__backlog-tickets.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__backlog-tickets.{json,html}",
   "template": "Glossary term"
  },
  "glossary__billing-history": {
@@ -321,7 +321,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/billing-history/",
   "path": "/glossary/billing-history/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__billing-history.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__billing-history.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent": {
@@ -334,7 +334,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent/",
   "path": "/glossary/agent/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent-collision": {
@@ -347,7 +347,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-collision/",
   "path": "/glossary/agent-collision/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent-collision.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent-collision.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent-escalation": {
@@ -360,7 +360,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-escalation/",
   "path": "/glossary/agent-escalation/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent-escalation.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent-escalation.{json,html}",
   "template": "Glossary term"
  },
  "glossary__agent-portal": {
@@ -373,7 +373,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/agent-portal/",
   "path": "/glossary/agent-portal/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__agent-portal.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__agent-portal.{json,html}",
   "template": "Glossary term"
  },
  "glossary__api": {
@@ -386,7 +386,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/api/",
   "path": "/glossary/api/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__api.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__api.{json,html}",
   "template": "Glossary term"
  },
  "glossary__average-first-response-time": {
@@ -399,7 +399,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-first-response-time/",
   "path": "/glossary/average-first-response-time/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__average-first-response-time.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__average-first-response-time.{json,html}",
   "template": "Glossary term"
  },
  "glossary__average-resolution-time": {
@@ -412,7 +412,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-resolution-time/",
   "path": "/glossary/average-resolution-time/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__average-resolution-time.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__average-resolution-time.{json,html}",
   "template": "Glossary term"
  },
  "glossary__average-time-taken-by-agents": {
@@ -425,7 +425,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/average-time-taken-by-agents/",
   "path": "/glossary/average-time-taken-by-agents/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__average-time-taken-by-agents.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__average-time-taken-by-agents.{json,html}",
   "template": "Glossary term"
  },
  "glossary__channel": {
@@ -438,7 +438,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/channel/",
   "path": "/glossary/channel/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__channel.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__channel.{json,html}",
   "template": "Glossary term"
  },
  "glossary__customer-portal": {
@@ -451,7 +451,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/customer-portal/",
   "path": "/glossary/customer-portal/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__customer-portal.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__customer-portal.{json,html}",
   "template": "Glossary term"
  },
  "glossary__customer-satisfaction-survey-csat": {
@@ -464,7 +464,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/customer-satisfaction-survey-csat/",
   "path": "/glossary/customer-satisfaction-survey-csat/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__customer-satisfaction-survey-csat.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__customer-satisfaction-survey-csat.{json,html}",
   "template": "Glossary term"
  },
  "glossary__escalation-management": {
@@ -477,7 +477,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/escalation-management/",
   "path": "/glossary/escalation-management/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__escalation-management.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__escalation-management.{json,html}",
   "template": "Glossary term"
  },
  "glossary__exporting-tickets": {
@@ -490,7 +490,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/exporting-tickets/",
   "path": "/glossary/exporting-tickets/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__exporting-tickets.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__exporting-tickets.{json,html}",
   "template": "Glossary term"
  },
  "glossary__first-call-resolution": {
@@ -503,7 +503,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/first-call-resolution/",
   "path": "/glossary/first-call-resolution/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__first-call-resolution.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__first-call-resolution.{json,html}",
   "template": "Glossary term"
  },
  "glossary__first-contact-resolution-rate": {
@@ -516,7 +516,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/first-contact-resolution-rate/",
   "path": "/glossary/first-contact-resolution-rate/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__first-contact-resolution-rate.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__first-contact-resolution-rate.{json,html}",
   "template": "Glossary term"
  },
  "glossary__help-desk": {
@@ -529,7 +529,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/help-desk/",
   "path": "/glossary/help-desk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__help-desk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__help-desk.{json,html}",
   "template": "Glossary term"
  },
  "glossary__knowledge-base": {
@@ -542,7 +542,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/knowledge-base/",
   "path": "/glossary/knowledge-base/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__knowledge-base.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__knowledge-base.{json,html}",
   "template": "Glossary term"
  },
  "glossary__merge-tickets": {
@@ -555,7 +555,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/merge-tickets/",
   "path": "/glossary/merge-tickets/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__merge-tickets.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__merge-tickets.{json,html}",
   "template": "Glossary term"
  },
  "glossary__multi-brand-helpdesk": {
@@ -568,7 +568,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/multi-brand-helpdesk/",
   "path": "/glossary/multi-brand-helpdesk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__multi-brand-helpdesk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__multi-brand-helpdesk.{json,html}",
   "template": "Glossary term"
  },
  "glossary__self-service": {
@@ -581,7 +581,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/self-service/",
   "path": "/glossary/self-service/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__self-service.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__self-service.{json,html}",
   "template": "Glossary term"
  },
  "glossary__service-level-agreement": {
@@ -594,7 +594,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/service-level-agreement/",
   "path": "/glossary/service-level-agreement/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__service-level-agreement.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__service-level-agreement.{json,html}",
   "template": "Glossary term"
  },
  "glossary__ticket-escalation": {
@@ -607,7 +607,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/ticket-escalation/",
   "path": "/glossary/ticket-escalation/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__ticket-escalation.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__ticket-escalation.{json,html}",
   "template": "Glossary term"
  },
  "customers__concurrent": {
@@ -620,7 +620,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/concurrent/",
   "path": "/customers/concurrent/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__concurrent.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__concurrent.{json,html}",
   "template": "Customer story"
  },
  "customers__mmro": {
@@ -633,7 +633,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/mmro/",
   "path": "/customers/mmro/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__mmro.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__mmro.{json,html}",
   "template": "Customer story"
  },
  "customers__cmcfc": {
@@ -646,7 +646,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/cmcfc/",
   "path": "/customers/cmcfc/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__cmcfc.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__cmcfc.{json,html}",
   "template": "Customer story"
  },
  "customers__intech": {
@@ -659,7 +659,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/intech/",
   "path": "/customers/intech/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__intech.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__intech.{json,html}",
   "template": "Customer story"
  },
  "customers__tuttnauer": {
@@ -672,7 +672,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/tuttnauer/",
   "path": "/customers/tuttnauer/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__tuttnauer.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__tuttnauer.{json,html}",
   "template": "Customer story"
  },
  "customers__hpsc": {
@@ -685,7 +685,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/hpsc/",
   "path": "/customers/hpsc/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__hpsc.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__hpsc.{json,html}",
   "template": "Customer story"
  },
  "customers__cckeys": {
@@ -698,7 +698,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/cckeys/",
   "path": "/customers/cckeys/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__cckeys.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__cckeys.{json,html}",
   "template": "Customer story"
  },
  "customers__toleco": {
@@ -711,7 +711,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/toleco/",
   "path": "/customers/toleco/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__toleco.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__toleco.{json,html}",
   "template": "Customer story"
  },
  "customers__cts-uk": {
@@ -724,7 +724,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/cts-uk/",
   "path": "/customers/cts-uk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__cts-uk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__cts-uk.{json,html}",
   "template": "Customer story"
  },
  "customers__desk365": {
@@ -737,7 +737,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/desk365/",
   "path": "/customers/desk365/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__desk365.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__desk365.{json,html}",
   "template": "Customer story"
  },
  "customers__omest": {
@@ -750,7 +750,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/omest/",
   "path": "/customers/omest/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__omest.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__omest.{json,html}",
   "template": "Customer story"
  },
  "customers__azured": {
@@ -763,7 +763,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/azured/",
   "path": "/customers/azured/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__azured.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__azured.{json,html}",
   "template": "Customer story"
  },
  "customers__spendcare": {
@@ -776,7 +776,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/spendcare/",
   "path": "/customers/spendcare/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__spendcare.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__spendcare.{json,html}",
   "template": "Customer story"
  },
  "customers__qsure": {
@@ -789,7 +789,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/qsure/",
   "path": "/customers/qsure/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__qsure.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__qsure.{json,html}",
   "template": "Customer story"
  },
  "customers__jdatsg": {
@@ -802,7 +802,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/jdatsg/",
   "path": "/customers/jdatsg/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers__jdatsg.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers__jdatsg.{json,html}",
   "template": "Customer story"
  },
  "desk365-review-methodology": {
@@ -815,7 +815,7 @@
   "issues": "",
   "url": "https://www.desk365.io/desk365-review-methodology/",
   "path": "/desk365-review-methodology/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/desk365-review-methodology.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/desk365-review-methodology.{json,html}",
   "template": "Legal / policy"
  },
  "changelog-2025": {
@@ -828,7 +828,7 @@
   "issues": "",
   "url": "https://www.desk365.io/changelog-2025/",
   "path": "/changelog-2025/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/changelog-2025.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/changelog-2025.{json,html}",
   "template": "Changelog"
  },
  "changelog-2024": {
@@ -841,7 +841,7 @@
   "issues": "",
   "url": "https://www.desk365.io/changelog-2024/",
   "path": "/changelog-2024/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/changelog-2024.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/changelog-2024.{json,html}",
   "template": "Changelog"
  },
  "industries": {
@@ -854,7 +854,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/",
   "path": "/industries/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries.{json,html}",
   "template": "Industries index"
  },
  "jp": {
@@ -867,7 +867,7 @@
   "issues": "",
   "url": "https://www.desk365.io/jp/",
   "path": "/jp/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/jp.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/jp.{json,html}",
   "template": "Localized home"
  },
  "ko": {
@@ -880,7 +880,7 @@
   "issues": "",
   "url": "https://www.desk365.io/ko/",
   "path": "/ko/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/ko.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/ko.{json,html}",
   "template": "Localized home"
  },
  "cn": {
@@ -893,7 +893,7 @@
   "issues": "",
   "url": "https://www.desk365.io/cn/",
   "path": "/cn/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/cn.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/cn.{json,html}",
   "template": "Localized home"
  },
  "pl": {
@@ -906,7 +906,7 @@
   "issues": "",
   "url": "https://www.desk365.io/pl/",
   "path": "/pl/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/pl.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/pl.{json,html}",
   "template": "Localized home"
  },
  "sv": {
@@ -919,7 +919,7 @@
   "issues": "",
   "url": "https://www.desk365.io/sv/",
   "path": "/sv/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/sv.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/sv.{json,html}",
   "template": "Localized home"
  },
  "pt": {
@@ -932,7 +932,7 @@
   "issues": "",
   "url": "https://www.desk365.io/pt/",
   "path": "/pt/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/pt.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/pt.{json,html}",
   "template": "Localized home"
  },
  "pt-br": {
@@ -945,7 +945,7 @@
   "issues": "",
   "url": "https://www.desk365.io/pt-br/",
   "path": "/pt-br/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/pt-br.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/pt-br.{json,html}",
   "template": "Localized home"
  },
  "es-latam": {
@@ -958,7 +958,7 @@
   "issues": "",
   "url": "https://www.desk365.io/es-latam/",
   "path": "/es-latam/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/es-latam.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/es-latam.{json,html}",
   "template": "Localized home"
  },
  "it": {
@@ -971,7 +971,7 @@
   "issues": "",
   "url": "https://www.desk365.io/it/",
   "path": "/it/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/it.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/it.{json,html}",
   "template": "Localized home"
  },
  "fr": {
@@ -984,7 +984,7 @@
   "issues": "",
   "url": "https://www.desk365.io/fr/",
   "path": "/fr/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/fr.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/fr.{json,html}",
   "template": "Localized home"
  },
  "es": {
@@ -997,7 +997,7 @@
   "issues": "",
   "url": "https://www.desk365.io/es/",
   "path": "/es/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/es.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/es.{json,html}",
   "template": "Localized home"
  },
  "nl": {
@@ -1010,7 +1010,7 @@
   "issues": "",
   "url": "https://www.desk365.io/nl/",
   "path": "/nl/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/nl.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/nl.{json,html}",
   "template": "Localized home"
  },
  "industries__msp": {
@@ -1023,7 +1023,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/msp/",
   "path": "/industries/msp/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__msp.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__msp.{json,html}",
   "template": "Industry"
  },
  "de": {
@@ -1036,7 +1036,7 @@
   "issues": "",
   "url": "https://www.desk365.io/de/",
   "path": "/de/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/de.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/de.{json,html}",
   "template": "Localized home"
  },
  "microsoft-teams-integration": {
@@ -1049,7 +1049,7 @@
   "issues": "",
   "url": "https://www.desk365.io/microsoft-teams-integration/",
   "path": "/microsoft-teams-integration/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/microsoft-teams-integration.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/microsoft-teams-integration.{json,html}",
   "template": "Feature / solution"
  },
  "microsoft-entra-id-sync-sso": {
@@ -1062,7 +1062,7 @@
   "issues": "",
   "url": "https://www.desk365.io/microsoft-entra-id-sync-sso/",
   "path": "/microsoft-entra-id-sync-sso/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/microsoft-entra-id-sync-sso.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/microsoft-entra-id-sync-sso.{json,html}",
   "template": "Feature / solution"
  },
  "microsoft-intune-integration": {
@@ -1075,7 +1075,7 @@
   "issues": "",
   "url": "https://www.desk365.io/microsoft-intune-integration/",
   "path": "/microsoft-intune-integration/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/microsoft-intune-integration.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/microsoft-intune-integration.{json,html}",
   "template": "Feature / solution"
  },
  "ai-end-user-notice": {
@@ -1088,7 +1088,7 @@
   "issues": "",
   "url": "https://www.desk365.io/ai-end-user-notice/",
   "path": "/ai-end-user-notice/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/ai-end-user-notice.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/ai-end-user-notice.{json,html}",
   "template": "Legal / policy"
  },
  "sub-processors": {
@@ -1101,7 +1101,7 @@
   "issues": "",
   "url": "https://www.desk365.io/sub-processors/",
   "path": "/sub-processors/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/sub-processors.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/sub-processors.{json,html}",
   "template": "Legal / policy"
  },
  "ai-add-on-terms": {
@@ -1114,7 +1114,7 @@
   "issues": "",
   "url": "https://www.desk365.io/ai-add-on-terms/",
   "path": "/ai-add-on-terms/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/ai-add-on-terms.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/ai-add-on-terms.{json,html}",
   "template": "Legal / policy"
  },
  "privacy-policy": {
@@ -1127,7 +1127,7 @@
   "issues": "",
   "url": "https://www.desk365.io/privacy-policy/",
   "path": "/privacy-policy/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/privacy-policy.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/privacy-policy.{json,html}",
   "template": "Legal / policy"
  },
  "dpa": {
@@ -1140,7 +1140,7 @@
   "issues": "",
   "url": "https://www.desk365.io/dpa/",
   "path": "/dpa/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/dpa.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/dpa.{json,html}",
   "template": "Legal / policy"
  },
  "terms-of-service": {
@@ -1153,7 +1153,7 @@
   "issues": "",
   "url": "https://www.desk365.io/terms-of-service/",
   "path": "/terms-of-service/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/terms-of-service.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/terms-of-service.{json,html}",
   "template": "Legal / policy"
  },
  "support-bot": {
@@ -1166,7 +1166,7 @@
   "issues": "",
   "url": "https://www.desk365.io/support-bot/",
   "path": "/support-bot/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/support-bot.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/support-bot.{json,html}",
   "template": "Feature / solution"
  },
  "microsoft-teams-ai-agent": {
@@ -1179,7 +1179,7 @@
   "issues": "",
   "url": "https://www.desk365.io/microsoft-teams-ai-agent/",
   "path": "/microsoft-teams-ai-agent/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/microsoft-teams-ai-agent.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/microsoft-teams-ai-agent.{json,html}",
   "template": "Feature / solution"
  },
  "agent-bot": {
@@ -1192,7 +1192,7 @@
   "issues": "",
   "url": "https://www.desk365.io/agent-bot/",
   "path": "/agent-bot/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/agent-bot.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/agent-bot.{json,html}",
   "template": "Feature / solution"
  },
  "ai-agent": {
@@ -1205,7 +1205,7 @@
   "issues": "",
   "url": "https://www.desk365.io/ai-agent/",
   "path": "/ai-agent/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/ai-agent.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/ai-agent.{json,html}",
   "template": "Feature / solution"
  },
  "security": {
@@ -1218,7 +1218,7 @@
   "issues": "",
   "url": "https://www.desk365.io/security/",
   "path": "/security/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/security.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/security.{json,html}",
   "template": "Company / resource"
  },
  "about": {
@@ -1231,7 +1231,7 @@
   "issues": "",
   "url": "https://www.desk365.io/about/",
   "path": "/about/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/about.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/about.{json,html}",
   "template": "Company / resource"
  },
  "pylon-alternatives": {
@@ -1244,7 +1244,7 @@
   "issues": "",
   "url": "https://www.desk365.io/pylon-alternatives/",
   "path": "/pylon-alternatives/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/pylon-alternatives.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/pylon-alternatives.{json,html}",
   "template": "Alternative / comparison"
  },
  "wsdesk-alternative": {
@@ -1257,7 +1257,7 @@
   "issues": "",
   "url": "https://www.desk365.io/wsdesk-alternative/",
   "path": "/wsdesk-alternative/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/wsdesk-alternative.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/wsdesk-alternative.{json,html}",
   "template": "Alternative / comparison"
  },
  "faveo-helpdesk-alternatives": {
@@ -1270,7 +1270,7 @@
   "issues": "",
   "url": "https://www.desk365.io/faveo-helpdesk-alternatives/",
   "path": "/faveo-helpdesk-alternatives/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/faveo-helpdesk-alternatives.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/faveo-helpdesk-alternatives.{json,html}",
   "template": "Alternative / comparison"
  },
  "knowledge-base": {
@@ -1283,7 +1283,7 @@
   "issues": "",
   "url": "https://www.desk365.io/knowledge-base/",
   "path": "/knowledge-base/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/knowledge-base.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/knowledge-base.{json,html}",
   "template": "Company / resource"
  },
  "industries__helpdesk-software-for-saas-companies": {
@@ -1296,7 +1296,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-saas-companies/",
   "path": "/industries/helpdesk-software-for-saas-companies/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-saas-companies.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-saas-companies.{json,html}",
   "template": "Industry"
  },
  "customers": {
@@ -1309,7 +1309,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customers/",
   "path": "/customers/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customers.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customers.{json,html}",
   "template": "Customers index"
  },
  "alternatives": {
@@ -1322,7 +1322,7 @@
   "issues": "",
   "url": "https://www.desk365.io/alternatives/",
   "path": "/alternatives/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/alternatives.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/alternatives.{json,html}",
   "template": "Alternative / comparison"
  },
  "videos": {
@@ -1335,7 +1335,7 @@
   "issues": "",
   "url": "https://www.desk365.io/videos/",
   "path": "/videos/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/videos.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/videos.{json,html}",
   "template": "Company / resource"
  },
  "contact-management": {
@@ -1348,7 +1348,7 @@
   "issues": "",
   "url": "https://www.desk365.io/contact-management/",
   "path": "/contact-management/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/contact-management.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/contact-management.{json,html}",
   "template": "Feature / solution"
  },
  "asset-management": {
@@ -1361,7 +1361,7 @@
   "issues": "",
   "url": "https://www.desk365.io/asset-management/",
   "path": "/asset-management/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/asset-management.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/asset-management.{json,html}",
   "template": "Feature / solution"
  },
  "helpdesk-security": {
@@ -1374,7 +1374,7 @@
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-security/",
   "path": "/helpdesk-security/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/helpdesk-security.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/helpdesk-security.{json,html}",
   "template": "Feature / solution"
  },
  "legal-helpdesk": {
@@ -1387,7 +1387,7 @@
   "issues": "",
   "url": "https://www.desk365.io/legal-helpdesk/",
   "path": "/legal-helpdesk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/legal-helpdesk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/legal-helpdesk.{json,html}",
   "template": "Feature / solution"
  },
  "it-help-desk": {
@@ -1400,7 +1400,7 @@
   "issues": "",
   "url": "https://www.desk365.io/it-help-desk/",
   "path": "/it-help-desk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/it-help-desk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/it-help-desk.{json,html}",
   "template": "Feature / solution"
  },
  "hr-helpdesk-software": {
@@ -1413,7 +1413,7 @@
   "issues": "",
   "url": "https://www.desk365.io/hr-helpdesk-software/",
   "path": "/hr-helpdesk-software/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/hr-helpdesk-software.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/hr-helpdesk-software.{json,html}",
   "template": "Feature / solution"
  },
  "facility-management-helpdesk": {
@@ -1426,7 +1426,7 @@
   "issues": "",
   "url": "https://www.desk365.io/facility-management-helpdesk/",
   "path": "/facility-management-helpdesk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/facility-management-helpdesk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/facility-management-helpdesk.{json,html}",
   "template": "Feature / solution"
  },
  "customer-support": {
@@ -1439,7 +1439,7 @@
   "issues": "",
   "url": "https://www.desk365.io/customer-support/",
   "path": "/customer-support/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/customer-support.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/customer-support.{json,html}",
   "template": "Feature / solution"
  },
  "industries__school-helpdesk-software": {
@@ -1452,7 +1452,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/school-helpdesk-software/",
   "path": "/industries/school-helpdesk-software/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__school-helpdesk-software.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__school-helpdesk-software.{json,html}",
   "template": "Industry"
  },
  "partner-program": {
@@ -1465,7 +1465,7 @@
   "issues": "",
   "url": "https://www.desk365.io/partner-program/",
   "path": "/partner-program/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/partner-program.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/partner-program.{json,html}",
   "template": "Contact / form"
  },
  "helpdesk-time-tracking": {
@@ -1478,7 +1478,7 @@
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-time-tracking/",
   "path": "/helpdesk-time-tracking/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/helpdesk-time-tracking.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/helpdesk-time-tracking.{json,html}",
   "template": "Feature / solution"
  },
  "tools__ai-email-writer": {
@@ -1491,7 +1491,7 @@
   "issues": "",
   "url": "https://www.desk365.io/tools/ai-email-writer/",
   "path": "/tools/ai-email-writer/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/tools__ai-email-writer.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/tools__ai-email-writer.{json,html}",
   "template": "Company / resource"
  },
  "glossary": {
@@ -1504,7 +1504,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/",
   "path": "/glossary/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary.{json,html}",
   "template": "Glossary index"
  },
  "industries__helpdesk-software-for-travel-hospitality": {
@@ -1517,7 +1517,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-travel-hospitality/",
   "path": "/industries/helpdesk-software-for-travel-hospitality/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-travel-hospitality.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-travel-hospitality.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-telecom": {
@@ -1530,7 +1530,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-telecom/",
   "path": "/industries/helpdesk-software-for-telecom/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-telecom.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-telecom.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-retail": {
@@ -1543,7 +1543,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-retail/",
   "path": "/industries/helpdesk-software-for-retail/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-retail.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-retail.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-real-estate": {
@@ -1556,7 +1556,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-real-estate/",
   "path": "/industries/helpdesk-software-for-real-estate/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-real-estate.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-real-estate.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-oil-and-energy": {
@@ -1569,7 +1569,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-oil-and-energy/",
   "path": "/industries/helpdesk-software-for-oil-and-energy/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-oil-and-energy.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-oil-and-energy.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-non-profit-ngo": {
@@ -1582,7 +1582,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-non-profit-ngo/",
   "path": "/industries/helpdesk-software-for-non-profit-ngo/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-non-profit-ngo.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-non-profit-ngo.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-manufacturing-industry": {
@@ -1595,7 +1595,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-manufacturing-industry/",
   "path": "/industries/helpdesk-software-for-manufacturing-industry/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-manufacturing-industry.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-manufacturing-industry.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-logistics": {
@@ -1608,7 +1608,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-logistics/",
   "path": "/industries/helpdesk-software-for-logistics/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-logistics.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-logistics.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-insurance-companies": {
@@ -1621,7 +1621,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-insurance-companies/",
   "path": "/industries/helpdesk-software-for-insurance-companies/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-insurance-companies.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-insurance-companies.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-government-organization": {
@@ -1634,7 +1634,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-government-organization/",
   "path": "/industries/helpdesk-software-for-government-organization/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-government-organization.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-government-organization.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-e-commerce": {
@@ -1647,7 +1647,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-e-commerce/",
   "path": "/industries/helpdesk-software-for-e-commerce/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-e-commerce.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-e-commerce.{json,html}",
   "template": "Industry"
  },
  "industries__helpdesk-software-for-banking-and-finance": {
@@ -1660,7 +1660,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-banking-and-finance/",
   "path": "/industries/helpdesk-software-for-banking-and-finance/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-banking-and-finance.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-banking-and-finance.{json,html}",
   "template": "Industry"
  },
  "sales-management-helpdesk": {
@@ -1673,7 +1673,7 @@
   "issues": "",
   "url": "https://www.desk365.io/sales-management-helpdesk/",
   "path": "/sales-management-helpdesk/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/sales-management-helpdesk.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/sales-management-helpdesk.{json,html}",
   "template": "Feature / solution"
  },
  "industries__helpdesk-software-for-healthcare": {
@@ -1686,7 +1686,7 @@
   "issues": "",
   "url": "https://www.desk365.io/industries/helpdesk-software-for-healthcare/",
   "path": "/industries/helpdesk-software-for-healthcare/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/industries__helpdesk-software-for-healthcare.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/industries__helpdesk-software-for-healthcare.{json,html}",
   "template": "Industry"
  },
  "glossary__net-promoter-score": {
@@ -1699,7 +1699,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/net-promoter-score/",
   "path": "/glossary/net-promoter-score/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__net-promoter-score.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__net-promoter-score.{json,html}",
   "template": "Glossary term"
  },
  "sla-management": {
@@ -1712,7 +1712,7 @@
   "issues": "",
   "url": "https://www.desk365.io/sla-management/",
   "path": "/sla-management/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/sla-management.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/sla-management.{json,html}",
   "template": "Feature / solution"
  },
  "glossary__advanced-web-form": {
@@ -1725,7 +1725,7 @@
   "issues": "",
   "url": "https://www.desk365.io/glossary/advanced-web-form/",
   "path": "/glossary/advanced-web-form/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/glossary__advanced-web-form.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/glossary__advanced-web-form.{json,html}",
   "template": "Glossary term"
  },
  "draft-with-ai": {
@@ -1738,7 +1738,7 @@
   "issues": "",
   "url": "https://www.desk365.io/draft-with-ai/",
   "path": "/draft-with-ai/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/draft-with-ai.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/draft-with-ai.{json,html}",
   "template": "Feature / solution"
  },
  "contact": {
@@ -1751,7 +1751,7 @@
   "issues": "",
   "url": "https://www.desk365.io/contact/",
   "path": "/contact/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/contact.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/contact.{json,html}",
   "template": "Contact / form"
  },
  "help-desk-customization": {
@@ -1764,7 +1764,7 @@
   "issues": "",
   "url": "https://www.desk365.io/help-desk-customization/",
   "path": "/help-desk-customization/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/help-desk-customization.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/help-desk-customization.{json,html}",
   "template": "Feature / solution"
  },
  "request-demo": {
@@ -1777,7 +1777,7 @@
   "issues": "",
   "url": "https://www.desk365.io/request-demo/",
   "path": "/request-demo/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/request-demo.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/request-demo.{json,html}",
   "template": "Contact / form"
  },
  "change-approval-management": {
@@ -1790,7 +1790,7 @@
   "issues": "",
   "url": "https://www.desk365.io/change-approval-management/",
   "path": "/change-approval-management/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/change-approval-management.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/change-approval-management.{json,html}",
   "template": "Feature / solution"
  },
  "helpdesk-notifications": {
@@ -1803,7 +1803,7 @@
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-notifications/",
   "path": "/helpdesk-notifications/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/helpdesk-notifications.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/helpdesk-notifications.{json,html}",
   "template": "Feature / solution"
  },
  "watcher-and-share-to-features": {
@@ -1816,7 +1816,7 @@
   "issues": "",
   "url": "https://www.desk365.io/watcher-and-share-to-features/",
   "path": "/watcher-and-share-to-features/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/watcher-and-share-to-features.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/watcher-and-share-to-features.{json,html}",
   "template": "Feature / solution"
  },
  "helpdesk-reporting-analytics": {
@@ -1829,7 +1829,7 @@
   "issues": "",
   "url": "https://www.desk365.io/helpdesk-reporting-analytics/",
   "path": "/helpdesk-reporting-analytics/",
-  "astro": "src/pages/[...slug].astro → src/content/pages/helpdesk-reporting-analytics.{json,html}",
+  "astro": "src/pages/[...slug].astro → src/content/pages/{data,html}/helpdesk-reporting-analytics.{json,html}",
   "template": "Feature / solution"
  }
 }

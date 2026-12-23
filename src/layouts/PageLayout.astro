@@ -1,10 +1,13 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import Analytics from '../components/Analytics.astro';
-import SeoHead from '../components/SeoHead.astro';
-import Favicons from '../components/Favicons.astro';
-import ElementorTemplate from '../components/ElementorTemplate.astro';
-import { pageBody } from '../lib/templates';
+import Analytics from '../components/analytics/Analytics.astro';
+import SeoHead from '../components/seo/SeoHead.astro';
+import Favicons from '../components/seo/Favicons.astro';
+import Header from '../components/header/Header.astro';
+import Footer from '../components/footer/Footer.astro';
+import Partial from '../components/Partial.astro';
+import { pageBody } from '../lib/partials';
+import { pageStyles } from '../lib/styles';
 
 interface Props {
   page: CollectionEntry<'pages'>['data'];
@@ -18,6 +21,7 @@ const noindex = preview || process.env.INDEXABLE !== '1';
 const seo = noindex
   ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
   : page.seo;
+const styles = pageStyles(page.styles);
 ---
 <!doctype html>
 <html lang={seo.lang} dir={seo.dir} prefix="og: https://ogp.me/ns#">
@@ -27,8 +31,7 @@ const seo = noindex
 		<Analytics />
 		<SeoHead seo={seo} schema={page.schema} />
 		<Fragment set:html={page.hints.join('\n')} />
-		{page.styles.map((href) => <link rel="stylesheet" href={href} media="all" />)}
-		{page.animations.map((href) => <link rel="stylesheet" href={href} media="all" />)}
+		{styles.map(({ href }) => <link rel="stylesheet" href={href} media="all" />)}
 		<Favicons />
 		<Fragment set:html={page.headScripts.join('\n')} />
 	</head>
@@ -40,10 +43,10 @@ const seo = noindex
 				<!-- End Google Tag Manager (noscript) -->
 			</>
 		)}
-		{page.header && <ElementorTemplate name={page.header} current={page.current} />}
+		{page.header && <Header current={page.current} />}
 		<Fragment set:html={pageBody(page.slug)} />
-		{page.footer && <ElementorTemplate name={page.footer} current={page.current} />}
-		{page.popups.map((name) => <ElementorTemplate name={name} />)}
+		{page.footer && <Footer current={page.current} />}
+		{page.popups.map((name) => <Partial name={name} />)}
 		<script>
 			import '../scripts/site';
 		</script>

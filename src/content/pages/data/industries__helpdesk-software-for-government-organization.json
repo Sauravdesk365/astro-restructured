@@ -1,0 +1,181 @@
+{
+ "slug": "industries__helpdesk-software-for-government-organization",
+ "path": "/industries/helpdesk-software-for-government-organization/",
+ "url": "https://www.desk365.io/industries/helpdesk-software-for-government-organization/",
+ "bodyClass": "wp-singular page-template-default page page-id-41222 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41222",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Helpdesk Software for Government Organizations",
+  "canonical": "https://www.desk365.io/industries/helpdesk-software-for-government-organization/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Streamline public service delivery with Desk365's helpdesk software for government organizations to meet the unique needs of government agencies efficiently."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Helpdesk Software for Government Organizations"
+   },
+   {
+    "property": "og:description",
+    "content": "Streamline public service delivery with Desk365's helpdesk software for government organizations to meet the unique needs of government agencies efficiently."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/industries/helpdesk-software-for-government-organization/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-11-09T01:12:16+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Government-1024x372.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Government-1024x372.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "800"
+   },
+   {
+    "property": "og:image:height",
+    "content": "291"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Government buildings illustration"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Helpdesk Software for Government Organizations"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Streamline public service delivery with Desk365's helpdesk software for government organizations to meet the unique needs of government agencies efficiently."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Government-1024x372.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "4 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/industries/helpdesk-software-for-government-organization/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/industries/helpdesk-software-for-government-organization/\",\"name\":\"Helpdesk Software for Government Organizations\"}}]}]}"
+ ],
+ "hints": [
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/spacer",
+  "styles/framework/swiper",
+  "styles/framework/carousel-layout",
+  "styles/framework/widgets/testimonial-carousel",
+  "styles/framework/widgets/carousel-base",
+  "styles/pages/industries__helpdesk-software-for-government-organization",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/compliance-badges",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/compliance-badges"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions-v2"
+ ],
+ "mainTag": "main"
+}

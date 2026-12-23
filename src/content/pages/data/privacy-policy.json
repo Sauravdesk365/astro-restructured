@@ -1,0 +1,187 @@
+{
+ "slug": "privacy-policy",
+ "path": "/privacy-policy/",
+ "url": "https://www.desk365.io/privacy-policy/",
+ "bodyClass": "wp-singular page-template-default page page-id-81102 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-81102",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Privacy Policy | Desk365",
+  "canonical": "https://www.desk365.io/privacy-policy/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "At Desk365, we take your privacy seriously and will only use your personal information to administer your account."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Privacy Policy | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "At Desk365, we take your privacy seriously and will only use your personal information to administer your account."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/privacy-policy/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-01T16:37:54+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "875"
+   },
+   {
+    "property": "og:image:height",
+    "content": "875"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Data security illustration"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Privacy Policy | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "At Desk365, we take your privacy seriously and will only use your personal information to administer your account."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/Mega-menu-icons-53.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "12 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/privacy-policy/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/privacy-policy/\",\"name\":\"Privacy Policy\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://www.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://scripts.clarity.ms\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://connect.facebook.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.redditstatic.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://bat.bing.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://snap.licdn.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://googleads.g.doubleclick.net\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/04/Mega-menu-icons-53-768x768.png.webp\" imagesrcset=\"/images/2024/04/Mega-menu-icons-53-768x768.png.webp 768w, /images/2024/04/Mega-menu-icons-53-300x300.png.webp 300w, /images/2024/04/Mega-menu-icons-53-150x150.png.webp 150w, /images/2024/04/Mega-menu-icons-53.png.webp 875w\" imagesizes=\"(max-width: 768px) 100vw, 768px\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/pages/privacy-policy",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

@@ -1,0 +1,15 @@
+---
+// Site header: logo, main navigation (desktop hover menus open the popups in
+// src/content/partials/popups/menu-*.html) and the mobile menu toggle.
+// Markup: header.html. Styles: header.css, included in each page's stylesheet bundle at its
+// original cascade position (page `styles` list, see src/lib/styles.ts).
+// The current page's menu item gets its active classes at build time.
+import { markCurrent, type CurrentItem } from '../../lib/partials';
+import markup from './header.html?raw';
+
+interface Props {
+  current?: CurrentItem[];
+}
+const { current = [] } = Astro.props;
+---
+<Fragment set:html={markCurrent(markup, current)} />

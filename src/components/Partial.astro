@@ -1,0 +1,10 @@
+---
+// Renders a shared partial (a popup or reusable section) from src/content/partials.
+import { partial } from '../lib/partials';
+
+interface Props {
+  name: string;
+}
+const { name } = Astro.props;
+---
+<Fragment set:html={partial(name)} />
