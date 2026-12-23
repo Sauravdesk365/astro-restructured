@@ -116,7 +116,6 @@
  "hints": [
   "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
   "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
-  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/06/Group-192.png\" fetchpriority=\"high\">",
   "<link rel=\"dns-prefetch\" href=\"/\">"
  ],
  "styles": [

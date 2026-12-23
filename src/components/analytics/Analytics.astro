@@ -1,10 +1,12 @@
 ---
 // Google Ads / Google Tag Manager tags and the CookieYes banner, as on the original site.
 // (The WordPress cookie-law-info plugin bridge is not carried over; see docs/DECISIONS.md.)
-// Left out of shareable preview builds (PREVIEW=1) so previews don't pollute tracking.
-const preview = process.env.PREVIEW === '1';
+// Left out of shareable preview builds (PREVIEW=1) and the dev server (`npm run dev`), so
+// previews and local development don't send visits to analytics (and the services, which only
+// accept www.desk365.io, don't fill the console with errors). Production builds include them.
+const enabled = process.env.PREVIEW !== '1' && !import.meta.env.DEV;
 ---
-{!preview && (<>
+{enabled && (<>
 <script is:inline>
 	  window.dataLayer = window.dataLayer || [];
 	  function gtag(){dataLayer.push(arguments);}

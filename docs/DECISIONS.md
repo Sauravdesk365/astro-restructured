@@ -68,7 +68,8 @@
     mobile menu, anchor scrolling, UTM capture, language grid, conversions, etc.
   - `ad-tracking.ts` – port of the theme's ad-tracking.js.
   - Page-specific inline scripts written by the site (e.g. rotating hero text) stay inline.
-- **Third-party tags kept:** Google Ads gtag + consent defaults, GTM, CookieYes CDN script,
+- **Third-party tags kept:** (production builds only: they are left out of the dev server and
+  preview builds, so local work doesn't send visits to analytics) Google Ads gtag + consent defaults, GTM, CookieYes CDN script,
   Zoho/Tally embeds. Jetpack stats (WordPress.com) dropped.
 - **URLs.** `trailingSlash: 'always'`, `build.format: 'directory'` → `/pricing/index.html`,
   identical to WordPress URLs. Links to in-scope pages are root-relative; links to pages

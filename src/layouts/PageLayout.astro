@@ -43,7 +43,7 @@ const hints = page.hints.filter((h) => !/rel="prefetch"/.test(h));
 		<Fragment set:html={page.headScripts.join('\n')} />
 	</head>
 	<body class={page.bodyClass}>
-		{!preview && (
+		{!preview && !import.meta.env.DEV && (
 			<>
 				<!-- Google Tag Manager (noscript) -->
 				<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5THKF8Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>

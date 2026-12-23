@@ -44,7 +44,6 @@ function imageCarousel(widget: HTMLElement) {
   const s = settings(widget);
   const el = widget.querySelector<HTMLElement>('.elementor-image-carousel-wrapper, .swiper');
   if (!el) return;
-  const slides = el.querySelectorAll('.swiper-slide').length;
   const desktop = +s.slides_to_show || 3;
   const single = desktop === 1;
   const defaults: Record<Device, number> = { desktop, tablet: single ? 1 : 2, mobile: 1 };
@@ -60,7 +59,6 @@ function imageCarousel(widget: HTMLElement) {
     if (opts.effect === 'fade') opts.fadeEffect = { crossFade: true };
   }
   if (s.image_spacing_custom?.size !== undefined && s.image_spacing_custom.size !== '') opts.spaceBetween = +s.image_spacing_custom.size;
-  if (opts.loop) opts.loopAdditionalSlides = slides;
   autoplay(s, opts);
   if (nav === 'arrows' || nav === 'both') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (nav === 'dots' || nav === 'both') opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: 'bullets', clickable: true };
@@ -83,7 +81,6 @@ function testimonialCarousel(widget: HTMLElement) {
     { modules, loop: s.loop === 'yes', speed: s.speed ?? 500, observer: true, observeParents: true },
     (d) => ({ slidesPerView: perView(d), slidesPerGroup: Math.min(slides, +s[deviceKey('slides_to_scroll', d)] || 1), spaceBetween: space(d) }),
   );
-  if (opts.loop) opts.loopAdditionalSlides = slides;
   autoplay(s, opts);
   if (s.show_arrows === 'yes') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (s.pagination) opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: s.pagination, clickable: true };

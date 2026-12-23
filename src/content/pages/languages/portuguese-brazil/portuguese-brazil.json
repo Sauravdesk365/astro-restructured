@@ -186,11 +186,9 @@
   "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
   "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
   "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
-  "<link href=\"https://i0.wp.com\" rel=\"dns-prefetch\">",
   "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
   "<link rel=\"preload\" as=\"image\" href=\"/images/2026/09/Frame-21802-1-scaled-1.png.webp\" imagesrcset=\"/images/2026/09/Frame-21802-1-scaled-1.png.webp 2560w, /images/2026/09/Frame-21802-1-scaled-1-300x183.png.webp 300w, /images/2026/09/Frame-21802-1-scaled-1-1024x624.png.webp 1024w, /images/2026/09/Frame-21802-1-scaled-1-768x468.png.webp 768w, /images/2026/09/Frame-21802-1-scaled-1-1536x936.png.webp 1536w, /images/2026/09/Frame-21802-1-scaled-1-2048x1248.png.webp 2048w\" imagesizes=\"(max-width: 2560px) 100vw, 2560px\" fetchpriority=\"high\">",
-  "<link rel=\"dns-prefetch\" href=\"/\">",
-  "<link rel=\"preload\" as=\"image\" href=\"https://i0.wp.com/www.desk365.io/wp-content/uploads/2026/06/hero-image.png\" fetchpriority=\"high\">"
+  "<link rel=\"dns-prefetch\" href=\"/\">"
  ],
  "styles": [
   "styles/global/utilities",

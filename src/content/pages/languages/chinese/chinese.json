@@ -181,12 +181,10 @@
  "hints": [
   "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
   "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
-  "<link href=\"https://i0.wp.com\" rel=\"dns-prefetch\">",
   "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
   "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
   "<link rel=\"preload\" as=\"image\" href=\"/images/2026/06/home-page-hero.png.webp\" fetchpriority=\"high\">",
-  "<link rel=\"dns-prefetch\" href=\"/\">",
-  "<link rel=\"preload\" as=\"image\" href=\"https://i0.wp.com/www.desk365.io/wp-content/uploads/2026/06/hero-image.png\" fetchpriority=\"high\">"
+  "<link rel=\"dns-prefetch\" href=\"/\">"
  ],
  "styles": [
   "styles/global/utilities",

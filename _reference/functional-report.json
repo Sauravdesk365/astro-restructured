@@ -36,9 +36,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "js: Cannot read properties of null (reading 'classList')"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "faq": {
@@ -48,9 +46,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "automated-help-desk": {
@@ -83,9 +79,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "changelog-2026": {
@@ -113,9 +107,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "helprace-alternative": {
@@ -129,9 +121,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "kayako-alternative": {
@@ -145,9 +135,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "black-friday-offer": {
@@ -162,10 +150,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "js: Cannot read properties of null (reading 'classList')",
-   "js: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'."
-  ],
+  "preexisting": [],
   "pass": true
  },
  "glossary__email-forwarding": {
@@ -649,11 +634,14 @@
   "pass": true
  },
  "customers__spendcare": {
-  "pass": false,
-  "checks": {},
-  "errors": [
-   "runner: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4513/customers/spendcare/\", waiting until \"load\"\u001b[22m\n"
-  ]
+  "checks": {
+   "megaMenu": true,
+   "megaMenuCloses": true,
+   "mobileMenu": true
+  },
+  "errors": [],
+  "preexisting": [],
+  "pass": true
  },
  "customers__qsure": {
   "checks": {
@@ -682,9 +670,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "changelog-2025": {
@@ -1120,9 +1106,7 @@
    "mobileMenu": true
   },
   "errors": [],
-  "preexisting": [
-   "404 /images/2024/06/Group-192.png"
-  ],
+  "preexisting": [],
   "pass": true
  },
  "videos": {

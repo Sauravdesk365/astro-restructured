@@ -42,7 +42,7 @@ margin-right: 160px !important;
 }/* End custom CSS */
 /* Start custom CSS for column, class: .elementor-element-163c0012 *//* Add animation to the background image */
 .background-animate {
-  background-image: url('/images/2024/06/Group-192.png');
+  background-image: none /* the image this used (Group-192.png) never existed */;
   background-size: cover;
   background-position: center;
   animation: animateBackground 2s infinite alternate;
