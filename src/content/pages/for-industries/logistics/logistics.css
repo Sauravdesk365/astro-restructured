@@ -285,7 +285,6 @@ margin-right: 1px !important;
 
 /* Transform the button and image when hovering over the column */
 .overlay-button:hover .elementor-widget-image {
-    transform: sc); /* Slightly scale up the image */
 }
 
 .overlay-button:hover .elementor-widget-button {

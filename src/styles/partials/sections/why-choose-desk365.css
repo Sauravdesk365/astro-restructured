@@ -27,7 +27,6 @@ margin-right:20px;
 
 /* Transform the button and image when hovering over the column */
 .overlay-button:hover .elementor-widget-image {
-    transform: sc); /* Slightly scale up the image */
 }
 
 .overlay-button:hover .elementor-widget-button {
@@ -45,72 +44,9 @@ margin-right:20px;
 
 /**/
 
-{
-.swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
-    background-color: #3f51b5;
-     border-radius: 15px;
-   
-}
 
 
 
-/* Desktop-specific styles for swiper pagination progressbar */
-@media only screen and (min-width: 600px) {
-    .swiper-pagination-progressbar {
-        background-color: #C3C9EB;
-        width: 100%;
-        border-radius: 15px;
-        position: relative;
-        margin-bottom: 15px;
-    }
-}
-     
-    @media (max-width: 600px) {
-    .swiper-pagination-progressbar {
-        width: 280%; /* Set a fixed width for mobile */
-     
-    }
-}
-}
-
-{
-.elementor-swiper-button {
-    position: absolute;
-    top: auto;
-    bottom: -30px; /* Adjust distance from the bottom of the slider */
-    transform: translateX(-50%);
-    left: 3%; /* Centering the buttons */
-    z-index: 10;}
-    @media (max-width: 600px) {
-    .elementor-swiper-button {
-        left: 45%;
-       
-
-    }
-}
-
-/* Styling for the previous button */
- .elementor-swiper-button-prev {
-    transform: translateX(-14px); /* Moves it to the left of center */
-    background-image: url('/images/2025/01/left-arrow-1.svg'); /* Custom left arrow image */
-    width: 28px; /* Width of the arrow */
-    height: 28px; /* Height of the arrow */
-    background-size: cover;
-}
-
-/* Styling for the next button */
-.elementor-swiper-button-next {
-    transform: translateX(20px); /* Moves it to the right of center */
-    background-image: url('/images/2025/01/Right-arrow.svg'); /* Custom right arrow image */
-    width: 28px; /* Width of the arrow */
-    height: 28px; /* Height of the arrow */
-    background-size: cover;
-}
-
-/* Optional: Hide default arrow icons inside the buttons */
-.elementor-swiper-button i {
-    display: none;
-}}
 
 
 /* Mobile-specific styles */

@@ -46,7 +46,7 @@ let imports = 0;
 for (const f of ['src/content', 'src/components', 'src/styles'].flatMap((d) => walk(path.join(ROOT, d)))) {
   const text = fs.readFileSync(f, 'utf8');
   const updated = text
-    .replace(LEADING_IMPORT, (all, start, query) => {
+    .replace(LEADING_IMPORT, (_, start, query) => {
       const name = GOOGLE_FONTS[query.replace(/&amp;/g, '&')];
       if (!name) throw new Error(`${f}: no self-hosted copy of ${query}`);
       imports++;

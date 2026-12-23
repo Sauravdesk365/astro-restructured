@@ -99,9 +99,7 @@
 }
  
  
-{
-    font-family: roboto;
-}
+
  
 /* ===== d365-hipaa: HIPAA-ready wording (Nov 2026). Sub-lines + Security, Safety and Compliance badge cards ===== */
 .d365-hipaa-sub{display:block;margin-top:2px;font-size:12.5px;line-height:1.35;font-weight:400;color:#6b7280;letter-spacing:0}

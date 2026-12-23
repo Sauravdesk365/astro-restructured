@@ -29,7 +29,7 @@ function withBreakpoints(base: SwiperOptions, perDevice: (d: Device) => SwiperOp
   return { ...base, ...perDevice('mobile'), breakpoints: { 767: perDevice('tablet'), 1024: perDevice('desktop') } };
 }
 
-function autoplay(s: S, swiperEl: HTMLElement, opts: SwiperOptions) {
+function autoplay(s: S, opts: SwiperOptions) {
   if (s.autoplay !== 'yes') return;
   opts.autoplay = { delay: s.autoplay_speed ?? 5000, disableOnInteraction: s.pause_on_interaction === 'yes' };
 }
@@ -61,7 +61,7 @@ function imageCarousel(widget: HTMLElement) {
   }
   if (s.image_spacing_custom?.size !== undefined && s.image_spacing_custom.size !== '') opts.spaceBetween = +s.image_spacing_custom.size;
   if (opts.loop) opts.loopAdditionalSlides = slides;
-  autoplay(s, el, opts);
+  autoplay(s, opts);
   if (nav === 'arrows' || nav === 'both') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (nav === 'dots' || nav === 'both') opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: 'bullets', clickable: true };
   pauseOnHover(s, el, new Swiper(el, opts));
@@ -84,7 +84,7 @@ function testimonialCarousel(widget: HTMLElement) {
     (d) => ({ slidesPerView: perView(d), slidesPerGroup: Math.min(slides, +s[deviceKey('slides_to_scroll', d)] || 1), spaceBetween: space(d) }),
   );
   if (opts.loop) opts.loopAdditionalSlides = slides;
-  autoplay(s, el, opts);
+  autoplay(s, opts);
   if (s.show_arrows === 'yes') opts.navigation = { prevEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-prev'), nextEl: widget.querySelector<HTMLElement>('.elementor-swiper-button-next') };
   if (s.pagination) opts.pagination = { el: widget.querySelector<HTMLElement>('.swiper-pagination'), type: s.pagination, clickable: true };
   pauseOnHover(s, el, new Swiper(el, opts));

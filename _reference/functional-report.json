@@ -649,14 +649,11 @@
   "pass": true
  },
  "customers__spendcare": {
-  "checks": {
-   "megaMenu": true,
-   "megaMenuCloses": true,
-   "mobileMenu": true
-  },
-  "errors": [],
-  "preexisting": [],
-  "pass": true
+  "pass": false,
+  "checks": {},
+  "errors": [
+   "runner: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://localhost:4513/customers/spendcare/\", waiting until \"load\"\u001b[22m\n"
+  ]
  },
  "customers__qsure": {
   "checks": {

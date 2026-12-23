@@ -45,7 +45,7 @@ export function pageBody(file: string): string {
   const html = pageMarkup[`${base}.html`];
   if (html === undefined) throw new Error(`Missing page markup: ${base}.html`);
   const scripts = scriptBlocks(pageScripts[`${base}.js`]);
-  const withScripts = html.replace(/(<script\b[^>]*>)\/\* @script (\d+) \*\/(<\/script>)/g, (all, open: string, n: string, close: string) => {
+  const withScripts = html.replace(/(<script\b[^>]*>)\/\* @script (\d+) \*\/(<\/script>)/g, (_, open: string, n: string, close: string) => {
     const code = scripts[+n - 1];
     if (code === undefined) throw new Error(`${base}.js has no @script ${n}`);
     return open + code + close;

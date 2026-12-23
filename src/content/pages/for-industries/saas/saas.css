@@ -384,23 +384,13 @@ border-left: none !important;
 
 .elementor-button-text {
     transition: all 0.3s ease; /* Ensure non-active buttons also have transition */
-}
 
-.glowbutton
-{  /* background-color: red;
-    color: red !important;
-    border-radius: 5px 5px 5px 5px; /* Top left, top right, bottom right, bottom left */*/
-}
 
 /*.onnbutton {
     background-color: #;
     color: #fff !important;
     border-radius: 5px 5px 5px 5px; /* Top left, top right, bottom right, bottom left */
-}
-.onnbutton .buttton1
-{
-    color: #fff;
-}
+
 .onnbutton .buttton2
 {
     color: #fff;
