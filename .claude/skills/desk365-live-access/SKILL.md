@@ -38,6 +38,6 @@ reference files that 404 on the live site itself.
 ## Implementation already in place
 - `scripts/verify/visual-compare.mjs` (default `--concurrency 3`, one shared 404 counter): rules 1–4 and 6 (route blocking of missing files, rolling
   404 budget, `stopAll` on 403/429, `--reuse-live`, waits for the network after drops).
-- `scripts/import/fetch-assets.mjs`: sequential, throttled, 404 budget, stops on 403/429.
+- `scripts/migration/fetch-assets.mjs`: sequential, throttled, 404 budget, stops on 403/429.
 - Any new script that touches live must reuse the same guard (copy the `liveBudget` /
   `stopAll` pattern from visual-compare.mjs) before it is run.

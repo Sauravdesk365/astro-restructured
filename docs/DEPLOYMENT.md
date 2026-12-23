@@ -22,13 +22,18 @@ Optional build-time environment variables (see `.env.example`):
 1. Create a private bucket (Block Public Access on); CloudFront reads it via Origin Access Control.
 2. Upload with sensible caching:
    ```sh
-   # Long-lived, content-stable assets
+   # Content-hashed bundles: stylesheets (/css/<hash>.css) and the JS (/_astro/).
+   # No --delete: pages cached before this deploy still reference the previous bundles
+   # (prune bundles older than a few days now and then).
+   aws s3 sync dist/css    s3://BUCKET/css    --cache-control "public,max-age=31536000,immutable"
+   aws s3 sync dist/_astro s3://BUCKET/_astro --cache-control "public,max-age=31536000,immutable"
+   # Images and fonts keep their file names: cached for a day and revalidated in the
+   # background, so a replaced file reaches visitors without an invalidation
+   aws s3 sync dist/images s3://BUCKET/images --delete --cache-control "public,max-age=86400,stale-while-revalidate=604800"
+   aws s3 sync dist/fonts  s3://BUCKET/fonts  --delete --cache-control "public,max-age=86400,stale-while-revalidate=604800"
+   # Pages, sitemaps, robots.txt, favicons (sync never deletes the excluded prefixes)
    aws s3 sync dist/ s3://BUCKET/ --delete \
-     --exclude "*.html" --exclude "*.xml" --exclude "robots.txt" \
-     --cache-control "public,max-age=31536000,immutable"
-   # Hashed Astro bundles are under /_astro/; /wp-content, /css and /fonts keep original
-   # names, so if they ever change, invalidate them (or drop "immutable" for those paths).
-   aws s3 sync dist/ s3://BUCKET/ --exclude "*" --include "*.html" --include "*.xml" --include "robots.txt" \
+     --exclude "css/*" --exclude "_astro/*" --exclude "images/*" --exclude "fonts/*" \
      --cache-control "public,max-age=300,must-revalidate"
    ```
 
@@ -43,7 +48,10 @@ Optional build-time environment variables (see `.env.example`):
 - **Blog and other WordPress content (out of scope):** add path behaviours to the WordPress
   origin for everything this project does not serve, e.g. `/blog/*`, `/post-sitemap.xml`,
   `/author-sitemap.xml`, `/author/*`, `/category/*`, `/wp-admin/*`, `/wp-json/*`,
-  `/wp-login.php`, `/feed/*`. Pages link to `/blog/...` root-relatively, exactly as before.
+  `/wp-login.php`, `/feed/*`, and **`/wp-content/*`**. This site's own images are under
+  `/images/`; `/wp-content/uploads/*` stays on WordPress for the blog's images and for the
+  Open Graph / JSON-LD / sitemap image URLs, which keep their original addresses.
+  Pages link to `/blog/...` root-relatively, exactly as before.
 - **Canonical host:** redirect `desk365.io` → `https://www.desk365.io` (separate distribution
   or a CloudFront Function on the apex), as WordPress did.
 - **404:** custom error responses 403 and 404 → `/404.html` with status 404 (a private S3
