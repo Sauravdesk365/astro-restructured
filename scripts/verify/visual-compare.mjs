@@ -10,6 +10,7 @@
 // first 403/429 (desk365.io WAF).
 import fs from 'node:fs';
 import { VISUAL_DIR, VISUAL_REPORT } from '../lib/paths.mjs';
+import { BLOCK, FREEZE, fullPageScreenshot, settle } from '../lib/capture.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
@@ -40,63 +41,6 @@ const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').tri
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 const pages = urls.map((u) => ({ url: u, path: new URL(u).pathname, slug: slugOf(new URL(u).pathname) }));
 const targets = all ? pages : pages.filter((p) => args.includes(p.slug));
-
-const BLOCK = /googletagmanager|google-analytics|doubleclick|googleadservices|cookieyes|clarity\.ms|snitcher|factors\.ai|apollo\.io|g2\.com|licdn|bing\.com|redditstatic|reddit\.com|facebook|openai\.com|stats\.wp\.com|pixel\.wp\.com|hotjar|zohopublic|salesiq/;
-
-const FREEZE = `*,*::before,*::after{transition:none!important;animation-duration:0s!important;animation-delay:0s!important;caret-color:transparent!important}`;
-
-// Timers run on Playwright's fake clock (installed before navigation) and advance well
-// under a second in total, so rotating text, carousels, rotators and counters are compared
-// in their initial state on both sites. Timed behaviour is covered by functional checks.
-async function settle(page) {
-  // WP Rocket delays some scripts until user interaction; trigger it on both sites.
-  await page.mouse.move(5, 5);
-  await page.mouse.move(10, 10);
-  // Let delayed scripts load in real time while the clock barely moves, so timers
-  // start at the same fake time on both sites.
-  for (let i = 0; i < 20; i++) {
-    await page.clock.runFor(20);
-    await page.waitForTimeout(100);
-  }
-  await page.waitForLoadState('networkidle', { timeout: 4000 }).catch(() => {});
-  // Scroll through the page so scroll-triggered states initialise.
-  // A fixed number of steps keeps the fake-time sequence identical on both sites.
-  const height = await page.evaluate(() => document.documentElement.scrollHeight);
-  for (let i = 0; i <= 30; i++) {
-    await page.evaluate((top) => window.scrollTo({ top, behavior: 'instant' }), (height * i) / 30);
-    await page.waitForTimeout(60);
-    await page.clock.runFor(5);
-  }
-  await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }));
-  await page.waitForTimeout(300);
-  await page.clock.runFor(100);
-  await page.evaluate(() => {
-    // Full-page captures don't scroll, so make sure every image is actually loaded.
-    document.querySelectorAll('img[loading="lazy"]').forEach((img) => (img.loading = 'eager'));
-    // WP Rocket lazy images on the live site.
-    document.querySelectorAll('img[data-lazy-src]').forEach((img) => {
-      img.src = img.dataset.lazySrc;
-      if (img.dataset.lazySrcset) img.srcset = img.dataset.lazySrcset;
-      if (img.dataset.lazySizes) img.sizes = img.dataset.lazySizes;
-    });
-    document.querySelectorAll('.elementor-popup-modal').forEach((m) => (m.style.display = 'none'));
-    // The theme sets scroll-behavior:smooth, which can't progress on a paused clock.
-    window.scrollTo({ top: 0, behavior: 'instant' });
-    // Full-page captures stitch the page while position:fixed elements stay put, painting
-    // the sticky header mid-page. Put sticky elements back in normal flow (and drop their
-    // spacers) on both sites; a stylesheet rule, because Elementor's sticky script rewrites
-    // inline styles on resize.
-    const pin = document.createElement('style');
-    pin.textContent = '.elementor-location-header .elementor-sticky--active{position:relative!important;top:auto!important}.elementor-location-header .elementor-sticky__spacer{display:none!important}';
-    document.head.appendChild(pin);
-  });
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 6000 }).catch(() => {});
-  // Let animation-frame/throttled scroll handlers (e.g. Elementor sticky) settle at the top.
-  await page.evaluate(() => window.dispatchEvent(new Event('scroll')));
-  await page.clock.runFor(250);
-  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 3000 }).catch(() => {});
-  await page.waitForTimeout(200);
-}
 
 function diff(aBuf, bBuf, outFile) {
   const a = PNG.sync.read(aBuf);
@@ -180,7 +124,7 @@ async function compare(p, browser) {
       await page.addStyleTag({ content: FREEZE });
       await settle(page);
       // Written straight to disk: holding 18 full-page PNGs per page exhausts memory.
-      await page.screenshot({ fullPage: true, path: path.join(dir, `${w}-${side}.png`) });
+      await fullPageScreenshot(page, path.join(dir, `${w}-${side}.png`));
     }
     await context.close();
   }
