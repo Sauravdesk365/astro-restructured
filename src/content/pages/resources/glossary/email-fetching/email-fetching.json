@@ -1,0 +1,181 @@
+{
+ "slug": "glossary__email-fetching",
+ "path": "/glossary/email-fetching/",
+ "url": "https://www.desk365.io/glossary/email-fetching/",
+ "bodyClass": "wp-singular page-template-default page page-id-30369 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-30369",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "What Is Email Fetching? Definition & Examples | Desk365",
+  "canonical": "https://www.desk365.io/glossary/email-fetching/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Email fetching allows the ticketing system to pull in and centralize support requests or tickets sent via email. Learn more."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "What Is Email Fetching? Definition & Examples | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "Email fetching allows the ticketing system to pull in and centralize support requests or tickets sent via email. Learn more."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/glossary/email-fetching/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-19T08:24:05+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/11/Desk365s-logo.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/11/Desk365s-logo.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "500"
+   },
+   {
+    "property": "og:image:height",
+    "content": "500"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "email fetching"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "What Is Email Fetching? Definition & Examples | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Email fetching allows the ticketing system to pull in and centralize support requests or tickets sent via email. Learn more."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/11/Desk365s-logo.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "1 minute"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/glossary/email-fetching/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/glossary/email-fetching/\",\"name\":\"Email Fetching\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/01/pp.svg\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/spacer",
+  "styles/framework/widgets/progress-tracker",
+  "content/pages/resources/glossary/email-fetching/email-fetching",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

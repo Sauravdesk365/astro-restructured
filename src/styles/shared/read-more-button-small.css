@@ -1,0 +1,13 @@
+.read-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: roboto;
+  font-size: 14px;
+  color: #3F51BF !important;
+}
+
+.read-more-btn .arrow {
+  width: 10px;
+  height: 10px;
+}

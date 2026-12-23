@@ -11,8 +11,10 @@ import { pageStyles } from '../lib/styles';
 
 interface Props {
   page: CollectionEntry<'pages'>['data'];
+  /** The page's JSON file; its markup, styles and scripts sit next to it. */
+  file: string;
 }
-const { page } = Astro.props;
+const { page, file } = Astro.props;
 // Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
 const preview = process.env.PREVIEW === '1';
 // Every build is "noindex, nofollow" until the site goes live: build with INDEXABLE=1 to
@@ -22,6 +24,10 @@ const seo = noindex
   ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
   : page.seo;
 const styles = pageStyles(page.styles);
+// Prefetches of images further down the page or in tabs wait until the page has loaded
+// (src/scripts/idle-prefetch.ts), so they never compete with the first render.
+const idlePrefetch = page.hints.filter((h) => /rel="prefetch"/.test(h));
+const hints = page.hints.filter((h) => !/rel="prefetch"/.test(h));
 ---
 <!doctype html>
 <html lang={seo.lang} dir={seo.dir} prefix="og: https://ogp.me/ns#">
@@ -30,7 +36,8 @@ const styles = pageStyles(page.styles);
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<Analytics />
 		<SeoHead seo={seo} schema={page.schema} />
-		<Fragment set:html={page.hints.join('\n')} />
+		<Fragment set:html={hints.join('\n')} />
+		{idlePrefetch.length > 0 && <template data-idle-prefetch set:html={idlePrefetch.join('\n')} />}
 		{styles.map(({ href }) => <link rel="stylesheet" href={href} media="all" />)}
 		<Favicons />
 		<Fragment set:html={page.headScripts.join('\n')} />
@@ -44,7 +51,7 @@ const styles = pageStyles(page.styles);
 			</>
 		)}
 		{page.header && <Header current={page.current} />}
-		<Fragment set:html={pageBody(page.slug)} />
+		<Fragment set:html={pageBody(file)} />
 		{page.footer && <Footer current={page.current} />}
 		{page.popups.map((name) => <Partial name={name} />)}
 		<script>

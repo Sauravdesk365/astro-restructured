@@ -1,0 +1,176 @@
+/* Logo slider styles. Kept here (not in Advanced > Custom CSS) so they load together with the logos instead of in the footer */
+.L5pQ7_wrap,
+    .L5pQ7_wrap * {
+        font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+        box-sizing: border-box;
+    }
+
+    .L5pQ7_wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 8px 18px;
+        user-select: none;
+    }
+
+    .L5pQ7_viewport {
+        overflow: hidden;
+        width: 100%;
+        cursor: grab;
+    }
+
+    .L5pQ7_viewport.L5pQ7_grabbing {
+        cursor: grabbing;
+    }
+
+    .L5pQ7_track {
+        display: flex;
+        transition: transform 0.6s ease-in-out;
+        will-change: transform;
+    }
+
+    .L5pQ7_slide {
+        flex: 0 0 100%;
+    }
+
+    .L5pQ7_grid {
+        display: grid;
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        gap: 0;
+    }
+
+    .L5pQ7_item {
+        margin: 0;
+        padding: 8px 10px;
+        background: transparent;
+    }
+
+    .L5pQ7_img {
+        display: block;
+        max-width: 100%;
+        max-height: 60px;
+        object-fit: contain;
+        margin: 0 auto;
+        pointer-events: none;
+        -webkit-user-drag: none;
+        user-drag: none;
+    }
+
+    .L5pQ7_cap {
+        text-align: right;
+        margin-top: -2px;
+    }
+
+    .L5pQ7_pill {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 0;
+        padding: 5px 9px 5px 9px;
+        border-radius: 999px;
+        font-size: 9px;
+        line-height: 1;
+        font-weight: 600;
+        font-style: normal;
+        background: #EBEDF8;
+        color: #3f51b5;
+        border: 0.4px solid #D9D9D9;
+        cursor: pointer;
+        outline: none;
+        text-decoration: none;
+        transition: padding-right .22s ease, background-color .18s ease;
+    }
+
+    .L5pQ7_pill:hover,
+    .L5pQ7_pill:focus {
+        padding-right: 24px;
+        background-color: #E2E4F4;
+    }
+
+    .L5pQ7_pill:focus {
+        box-shadow: 0 0 0 3px rgba(63, 81, 181, 0.18);
+    }
+
+    .L5pQ7_arrow {
+        position: absolute;
+        right: 8px;
+        top: 53%;
+        transform: translateY(-50%) scale(0.9);
+        font-weight: 700;
+        font-size: 10px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity .18s ease, transform .18s ease;
+    }
+
+    .L5pQ7_pill:hover .L5pQ7_arrow,
+    .L5pQ7_pill:focus .L5pQ7_arrow {
+        opacity: 1;
+        transform: translateY(-50%) scale(1);
+    }
+
+    .L5pQ7_dots {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        margin-top: 14px;
+        border: none !important;
+        outline: none !important;
+    }
+
+    .L5pQ7_dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        border: none !important;
+        padding: 0;
+        outline: none;
+        background: #BBBEC8 !important;
+        cursor: pointer;
+    }
+
+    .L5pQ7_dot--active {
+        width: 20px;
+        background: #A5A8B6 !important;
+        outline: none !important;
+    }
+
+    .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_viewport,
+    .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_dots {
+        visibility: hidden;
+    }
+
+    .L5pQ7_wrap.L5pQ7_is-ready .L5pQ7_viewport,
+    .L5pQ7_wrap.L5pQ7_is-ready .L5pQ7_dots {
+        visibility: visible;
+    }
+
+    @media (max-width: 1024px) {
+        .L5pQ7_item {
+            padding: 6px 8px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .L5pQ7_grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .L5pQ7_item {
+            padding: 6px 10px;
+        }
+
+        .L5pQ7_img {
+            max-height: 50px;
+        }
+    }
+
+/* Before the slider script runs (is-loading), show the first slide in its final grid so the logos don't jump */
+.L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_track{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0}
+.L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_item:nth-child(n+15){display:none}
+.L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_dots{min-height:6px}
+/* show logos immediately */ .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_viewport,.L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_dots{visibility:visible}
+@media (max-width: 640px){
+  .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_track{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_item:nth-child(n+5){display:none}
+  .L5pQ7_wrap.L5pQ7_is-loading .L5pQ7_viewport{min-height:167px}
+}

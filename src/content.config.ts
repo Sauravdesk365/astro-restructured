@@ -2,11 +2,11 @@ import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
 
-// One entry per sitemap page:
-//   src/content/pages/data/<slug>.json  SEO metadata and page configuration (this collection)
-//   src/content/pages/html/<slug>.html  the page's main markup (see src/lib/partials.ts)
+// One entry per sitemap page, in a folder per page grouped by site section:
+//   src/content/pages/<section>/<page>/<page>.json  SEO metadata and configuration (this collection)
+//   src/content/pages/<section>/<page>/<page>.html  markup, .css styles, .js inline scripts
 const pages = defineCollection({
-  loader: glob({ pattern: '*.json', base: './src/content/pages/data' }),
+  loader: glob({ pattern: '**/*.json', base: './src/content/pages' }),
   schema: z.object({
     slug: z.string(),
     path: z.string(),

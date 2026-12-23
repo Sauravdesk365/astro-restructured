@@ -1,0 +1,192 @@
+{
+ "slug": "sales-management-helpdesk",
+ "path": "/sales-management-helpdesk/",
+ "url": "https://www.desk365.io/sales-management-helpdesk/",
+ "bodyClass": "wp-singular page-template-default page page-id-41625 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41625",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Help Desk Support Software for Sales Management | Desk365",
+  "canonical": "https://www.desk365.io/sales-management-helpdesk/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Boost your sales team's efficiency with Desk365, facilitating smooth management of client interactions and support to drive sales growth."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Help Desk Support Software for Sales Management | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "Boost your sales team's efficiency with Desk365, facilitating smooth management of client interactions and support to drive sales growth."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/sales-management-helpdesk/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-11-09T01:10:55+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/05/Black-Modern-Music-Channel-YouTube-Banner-52-1024x576.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/05/Black-Modern-Music-Channel-YouTube-Banner-52-1024x576.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "800"
+   },
+   {
+    "property": "og:image:height",
+    "content": "450"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Modern helpdesk ticketing system"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Help Desk Support Software for Sales Management | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Boost your sales team's efficiency with Desk365, facilitating smooth management of client interactions and support to drive sales growth."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/05/Black-Modern-Music-Channel-YouTube-Banner-52-1024x576.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "4 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/sales-management-helpdesk/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/sales-management-helpdesk/\",\"name\":\"Teams-sales\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2024/08/qmark9764_Imagine_a_flat_illustration_to_show_that_a_sales_team_fefbf141-0b95-4571-baa1-232cd29eff20-1.svg\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/partials/popups/video-ticketing-system",
+  "styles/partials/popups/video-automation-rules-2",
+  "styles/partials/popups/video-share-tickets-2",
+  "styles/framework/widgets/spacer",
+  "styles/framework/swiper",
+  "styles/framework/carousel-layout",
+  "styles/framework/widgets/image-carousel",
+  "styles/framework/widgets/icon-box",
+  "styles/framework/animations/grow",
+  "content/pages/for-teams/sales/sales",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/compliance-badges",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/compliance-badges"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/video-ticketing-system",
+  "popups/video-automation-rules-2",
+  "popups/video-share-tickets-2",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

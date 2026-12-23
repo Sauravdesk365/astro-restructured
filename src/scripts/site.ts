@@ -4,6 +4,7 @@ import { initPopups } from './popups';
 import { initWidgets } from './widgets';
 import { initSnippets } from './snippets';
 import { initAdTracking } from './ad-tracking';
+import { initIdlePrefetch } from './idle-prefetch';
 
 // Elementor tagged <body> with user-agent classes; some styles key off them.
 const ua = navigator.userAgent;
@@ -20,3 +21,4 @@ initPopups();
 initWidgets();
 initSnippets();
 initAdTracking();
+initIdlePrefetch();

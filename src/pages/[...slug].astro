@@ -5,12 +5,12 @@ import PageLayout from '../layouts/PageLayout.astro';
 export async function getStaticPaths() {
   // The 404 entry is rendered by src/pages/404.astro.
   const pages = await getCollection('pages', ({ data }) => data.slug !== '404');
-  return pages.map(({ data }) => ({
+  return pages.map(({ data, filePath }) => ({
     params: { slug: data.path === '/' ? undefined : data.path.replace(/^\/|\/$/g, '') },
-    props: { page: data },
+    props: { page: data, file: filePath! },
   }));
 }
 
-const { page } = Astro.props;
+const { page, file } = Astro.props;
 ---
-<PageLayout page={page} />
+<PageLayout page={page} file={file} />

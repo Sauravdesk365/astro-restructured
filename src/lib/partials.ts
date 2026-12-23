@@ -1,15 +1,28 @@
-// Shared markup, loaded as raw HTML at build time:
-//   src/content/pages/html/<slug>.html          main markup of each page
-//   src/content/partials/{popups,sections}/*.html  reusable popups and sections, referenced
-//                                                from page markup as <!--@partial:sections/name-->
+// Page markup, assembled at build time from:
+//   src/content/pages/<section>/<page>/<page>.html  the page's markup
+//   src/content/pages/<section>/<page>/<page>.js    its inline scripts, put back into the markup
+//                                                   at their <script>/* @script N */</script> placeholders
+//   src/content/partials/{popups,sections}/*.html    shared popups and sections, placed with
+//                                                   <!--@partial:sections/name-->
+// and shared stylesheets placed with <!--@stylesheet:styles/shared/name-->, which become a
+// <link> at that exact spot (same cascade position as the inline <style> they replaced).
+import { stylesheetHref } from './styles';
+
+// (import.meta.glob options must be written inline: Vite reads them statically.)
 const partials = import.meta.glob<string>('/src/content/partials/**/*.html', { query: '?raw', import: 'default', eager: true });
-const pageBodies = import.meta.glob<string>('/src/content/pages/html/*.html', { query: '?raw', import: 'default', eager: true });
+const pageMarkup = import.meta.glob<string>('/src/content/pages/**/*.html', { query: '?raw', import: 'default', eager: true });
+const pageScripts = import.meta.glob<string>('/src/content/pages/**/*.js', { query: '?raw', import: 'default', eager: true });
 
 /** Markup of a partial, e.g. `popups/menu-solutions` or `sections/customer-logos`. */
 export function partial(name: string): string {
   const html = partials[`/src/content/partials/${name}.html`];
   if (html === undefined) throw new Error(`Unknown partial: ${name}`);
-  return html;
+  return expandStylesheets(html);
+}
+
+/** Replaces `<!--@stylesheet:id-->` placeholders with links to that stylesheet. */
+function expandStylesheets(html: string): string {
+  return html.replace(/<!--@stylesheet:([\w./-]+)-->/g, (_, id: string) => `<link rel="stylesheet" href="${stylesheetHref(id)}">`);
 }
 
 /** Replaces `<!--@partial:name-->` placeholders with the partial's markup. */
@@ -17,10 +30,27 @@ export function expandPartials(html: string): string {
   return html.replace(/<!--@partial:([\w./-]+)-->/g, (_, name: string) => partial(name));
 }
 
-export function pageBody(slug: string): string {
-  const html = pageBodies[`/src/content/pages/html/${slug}.html`];
-  if (html === undefined) throw new Error(`Missing page markup: ${slug}`);
-  return expandPartials(html);
+/** The blocks of a page's <page>.js file, by number (see scripts/migration/organize-pages.mjs). */
+function scriptBlocks(js: string | undefined): string[] {
+  if (!js) return [];
+  const parts = js.split(/\n\/\/ @script (\d+)\n/);
+  const blocks: string[] = [];
+  for (let i = 1; i < parts.length; i += 2) blocks[+parts[i] - 1] = parts[i + 1].replace(/\n$/, '');
+  return blocks;
+}
+
+/** Full markup of the page whose JSON file is `file` (e.g. src/content/pages/features/ai-agent/ai-agent.json). */
+export function pageBody(file: string): string {
+  const base = '/' + file.replace(/^\/+/, '').replace(/\.json$/, '');
+  const html = pageMarkup[`${base}.html`];
+  if (html === undefined) throw new Error(`Missing page markup: ${base}.html`);
+  const scripts = scriptBlocks(pageScripts[`${base}.js`]);
+  const withScripts = html.replace(/(<script\b[^>]*>)\/\* @script (\d+) \*\/(<\/script>)/g, (all, open: string, n: string, close: string) => {
+    const code = scripts[+n - 1];
+    if (code === undefined) throw new Error(`${base}.js has no @script ${n}`);
+    return open + code + close;
+  });
+  return expandStylesheets(expandPartials(withScripts));
 }
 
 export interface CurrentItem {
