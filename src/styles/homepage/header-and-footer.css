@@ -130,7 +130,7 @@ html.homepage-scroll-lock { overflow: hidden; }
 /* ---------- Footer ---------- */
 .homepage-footer { background: #324191; color: #fff; padding: 80px var(--gutter) 48px; font-size: 12px; line-height: 18px; }
 .homepage-footer :focus-visible { outline-color: #fff; }
-.homepage-footer a { transition: opacity 0.2s; } .homepage-footer a:hover { opacity: 0.8; text-decoration: underline; text-underline-offset: 3px; }
+.homepage-footer a { transition: opacity 0.2s; } .homepage-footer a:hover { opacity: 0.8; text-decoration: none; }
 .homepage-footer__columns { max-width: 1520px; margin-inline: auto; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 40px; }
 .homepage-footer__logo { display: block; margin-bottom: 20px; }
 .homepage-footer__brand { font-size: 14px; line-height: 21px; }

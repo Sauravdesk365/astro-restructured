@@ -169,3 +169,6 @@ side at 75% (was 60%). Phone: ring unchanged, card titles 18 and text 16. The an
 
 **Section titles 48px** (user request; 52 was tried first): all 12 titles below the hero, from 1180px up (were 32). They ease down to 28px on phones, and
 wrapped titles get balanced line breaks from 900px up.
+
+**Section details** (user request): smaller ITSM screenshots with a wider gap, plain feature cards (no link, no hover), 18px comparison table
+text on desktop, a smaller compliance diagram with unchanged seals and labels, original blog thumbnails, no underline on footer link hover.

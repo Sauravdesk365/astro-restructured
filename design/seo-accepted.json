@@ -88,7 +88,6 @@
     "/ai-agent/",
     "/asset-management/",
     "/asset-management/",
-    "/automated-help-desk/",
     "/blog/",
     "/blog/",
     "/blog/desk365-2026-roundup/",
@@ -106,14 +105,8 @@
     "/customers/mmro/",
     "/customers/mmro/",
     "/features/",
-    "/features/",
-    "/features/",
-    "/features/",
-    "/helpdesk-notifications/",
-    "/helpdesk-reporting-analytics/",
     "/helpdesk-security/",
     "/it-help-desk/",
-    "/knowledge-base/",
     "/knowledge-base/",
     "/microsoft-teams-ai-agent/",
     "/microsoft-teams-integration/",
@@ -125,10 +118,8 @@
     "/pricing/",
     "/request-demo/",
     "/request-demo/",
-    "/round-robin-ticket-assignment/",
     "/security/",
     "/security/",
-    "/sla-management/",
     "https://www.g2.com/products/desk365/reviews/"
    ]
   }

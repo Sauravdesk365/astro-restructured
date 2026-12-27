@@ -50,7 +50,7 @@ Quote 21/31, name 15.5, role 13.5 (22, 16, 16); Reviewers title 24 (16); Securit
 Navigation 14; Header buttons 15; Menu title 16/19, subtext 12/18; Footer heading 14, links 12 (14), contact 14.
 Service loop: shown at 1008px (artboard 1400 x 0.72, 360px ring), labels 16 Medium, side titles 17 Medium, text and centre 17
 (phone: labels 14, card titles 18, card text 16/24); inactive side at 75%.
-Weights stay as designed. No counterpart on the current site, so chosen to match: banner 16/14/12, capability chips 16, blog cover title 24.
+Weights stay as designed. No counterpart on the current site, so chosen to match: banner 16/14/12, capability chips 16.
 "AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
 Menu icons: 36px tiles (32px in the phone menu), components "Home / Menu icon / …", from "Lighter BG Icons Sets" (10693:251),
 files in `public/images/homepage/menu/`, set per item in `src/data/homepage-navigation.ts`.
@@ -93,3 +93,7 @@ AI Copilot: Generate KB Article | Create comprehensive knowledge base articles b
 - Hero demo step 4 (9.5 s): Tickets filter "ALL AGENTS" → "All IT Support Agents", ticket counts update → status chart tooltip →
   a task is ticked. Average Times and the status chart keep their values: in the product they have their own filters.
 - Mobile: step 1 shows the knowledge cue beside the typing dots; step 4 taps the Tickets filter and picks a group.
+
+Later user changes (Figma and code): ITSM screenshots 580 wide with a 128 gap (468 / 95 at 1280); feature cards have no link and no hover;
+comparison table text 18/26 on desktop (phones 16 / 15); compliance diagram 680x416 with the seals and labels at their old size; blog covers are
+the posts' own thumbnails from the current website (`public/images/homepage/blog`); footer links have no hover underline.

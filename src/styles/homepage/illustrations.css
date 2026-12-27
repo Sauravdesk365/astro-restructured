@@ -1200,9 +1200,9 @@
 .testimonial-waves__waves-group-layer{position:absolute;inset:-0.78% -0.13%}
 .testimonial-waves__waves-group{position:absolute;inset:12.5% -0.52% 20.83% -0.52%}
 .testimonial-waves__waves{position:absolute;height:480px;left:50%;overflow:clip;top:20px;width:1920px;translate:-50% 0}
-.compliance-orbit__rings{position:absolute;height:520px;left:0;top:0;width:1018px}
+.compliance-orbit__rings{position:absolute;height:416px;left:0;top:0;width:680px}
 .compliance-orbit__desk365-logo-mark{height:88px;position:relative;flex-shrink:0;width:90px}
-.compliance-orbit__desk365-logo-badge{position:absolute;background-color:#3f51b5;align-content:stretch;display:flex;align-items:center;justify-content:center;left:354px;border-radius:64px;width:128px;height:128px;top:20px}
+.compliance-orbit__desk365-logo-badge{position:absolute;background-color:#3f51b5;align-content:stretch;display:flex;align-items:center;justify-content:center;left:276px;border-radius:64px;width:128px;height:128px;top:20px}
 .compliance-orbit__soc-2-seal-shape-image,
 .footer-compliance-seals__soc-2-artwork-2-image,
 .mobile-compliance-seals__soc-2-artwork-2-image{position:absolute;height:199.3%;left:0;max-width:none;top:-22.69%;width:356.9%}
@@ -1210,19 +1210,19 @@
 .compliance-orbit__soc-2-seal{grid-template-columns:max-content;grid-template-rows:max-content;display:inline-grid;line-height:0;place-items:start;position:relative;flex-shrink:0}
 .compliance-orbit__seal{background-color:#f5f6ff;align-content:stretch;display:flex;align-items:flex-start;padding:8px;position:relative;border-radius:70px;flex-shrink:0}
 .compliance-orbit__badge-soc-2-text{word-break:break-word;font-family:'Roboto',Roboto,sans-serif;font-weight:500;line-height:1.4;position:relative;flex-shrink:0;font-size:16px;color:#26316d;white-space:nowrap}
-.compliance-orbit__badge-soc-2{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:116.04px;top:164px}
+.compliance-orbit__badge-soc-2{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:94.04px;top:128px}
 .compliance-orbit__gdpr-seal-shape-image,
 .footer-compliance-seals__gdpr-artwork-2-image,
 .mobile-compliance-seals__gdpr-artwork-2-image{position:absolute;height:199.3%;left:-106.05%;max-width:none;top:-22.69%;width:330.71%}
 .compliance-orbit__gdpr-seal-shape{grid-column:1;height:123.837px;-webkit-mask-source-type:alpha;mask-mode:alpha;-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-clip:no-clip;mask-clip:no-clip;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:36.5px 9.853px;mask-position:36.5px 9.853px;-webkit-mask-size:103.93px 103.929px;mask-size:103.93px 103.929px;margin-left:-36.5px;margin-top:-9.85px;position:relative;grid-row:1;width:159.137px;mask-image:url("/images/homepage/illustrations/compliance-orbit-soc-2-seal-shape-mask.svg");-webkit-mask-image:url("/images/homepage/illustrations/compliance-orbit-soc-2-seal-shape-mask.svg")}
-.compliance-orbit__badge-gdpr{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:358.04px;top:304px}
+.compliance-orbit__badge-gdpr{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:280.04px;top:234px}
 .compliance-orbit__hipaa-seal-shape-image,
 .mobile-compliance-seals__hipaa-artwork-3-image{position:absolute;height:192.7%;left:-239%;max-width:none;top:-21.94%;width:359.21%}
 .compliance-orbit__hipaa-seal-shape{grid-column:1;height:107.425px;-webkit-mask-source-type:alpha;mask-mode:alpha;-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-clip:no-clip;mask-clip:no-clip;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:5.758px 0px;mask-position:5.758px 0px;-webkit-mask-size:103.93px 103.929px;mask-size:103.93px 103.929px;margin-left:-5.76px;margin-top:0;position:relative;grid-row:1;width:122.884px;mask-image:url("/images/homepage/illustrations/compliance-orbit-hipaa-seal-shape-mask.svg");-webkit-mask-image:url("/images/homepage/illustrations/compliance-orbit-hipaa-seal-shape-mask.svg")}
 .compliance-orbit__hipaa-seal-shape-2{grid-column:1;-webkit-mask-source-type:alpha;mask-mode:alpha;-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-clip:no-clip;mask-clip:no-clip;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:103.93px 103.929px;mask-size:103.93px 103.929px;margin-left:0;margin-top:0;position:relative;grid-row:1;width:103.929px;height:103.929px;mask-image:url("/images/homepage/illustrations/compliance-orbit-hipaa-seal-shape-mask.svg");-webkit-mask-image:url("/images/homepage/illustrations/compliance-orbit-hipaa-seal-shape-mask.svg")}
 .compliance-orbit__hipaa-seal-group{grid-column:1;grid-template-columns:max-content;grid-template-rows:max-content;display:inline-grid;margin-left:0;margin-top:0;place-items:start;position:relative;grid-row:1}
-.compliance-orbit__badge-hipaa{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:600.04px;top:164px}
-.compliance-orbit__compliance-diagram{height:520px;position:relative;flex-shrink:0;width:100%}
+.compliance-orbit__badge-hipaa{position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:12px;align-items:center;left:466.04px;top:128px}
+.compliance-orbit__compliance-diagram{height:416px;position:relative;flex-shrink:0;width:100%}
 .closing-cta-dashboard__breadcrumb{word-break:break-word;align-content:stretch;display:flex;font-family:'Roboto',Roboto,sans-serif;font-weight:400;gap:4.167px;align-items:flex-start;line-height:normal;position:relative;flex-shrink:0;font-size:11.667px;white-space:nowrap}
 .closing-cta-dashboard__icon-add-circle{position:relative;flex-shrink:0;width:12.5px;height:12.5px}
 .closing-cta-dashboard__button-new-text{word-break:break-word;font-family:'Roboto',Roboto,sans-serif;font-weight:500;line-height:normal;position:relative;flex-shrink:0;color:#444963;font-size:11.5px;white-space:nowrap}

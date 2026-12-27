@@ -1,21 +1,6 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1018" height="520" viewBox="0 0 1018 520" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Rings">
-<path id="Rings shape" d="M268 74C268 113.782 283.804 151.936 311.934 180.066C340.064 208.196 378.218 224 418 224C457.782 224 495.936 208.196 524.066 180.066C552.196 151.936 568 113.782 568 74" stroke-width="2.5" stroke="url(#paint0_linear_0_30568)"/>
-<path id="Rings shape_2" d="M138 74C138 148.261 167.5 219.48 220.01 271.99C272.52 324.5 343.739 354 418 354C492.261 354 563.48 324.5 615.99 271.99C668.5 219.48 698 148.261 698 74" stroke-width="2.5" stroke="url(#paint1_linear_0_30568)" stroke-opacity="0.8"/>
-<path id="Rings shape_3" d="M18 74C18 180.087 60.1427 281.828 135.157 356.843C210.172 431.857 311.913 474 418 474C524.087 474 625.828 431.857 700.843 356.843C775.857 281.828 818 180.087 818 74" stroke-width="2.5" stroke="url(#paint2_linear_0_30568)" stroke-opacity="0.55"/>
-</g>
-<defs>
-<linearGradient id="paint0_linear_0_30568" x1="-182" y1="84" x2="-182" y2="284" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B2B9E1" stop-opacity="0"/>
-<stop offset="1" stop-color="#B2B9E1"/>
-</linearGradient>
-<linearGradient id="paint1_linear_0_30568" x1="-182" y1="84" x2="-182" y2="284" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B2B9E1" stop-opacity="0"/>
-<stop offset="1" stop-color="#B2B9E1"/>
-</linearGradient>
-<linearGradient id="paint2_linear_0_30568" x1="-182" y1="84" x2="-182" y2="284" gradientUnits="userSpaceOnUse">
-<stop stop-color="#B2B9E1" stop-opacity="0"/>
-<stop offset="1" stop-color="#B2B9E1"/>
-</linearGradient>
-</defs>
+<svg width="680" height="416" viewBox="0 0 680 416" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M225 74A115 115 0 0 0 455 74" stroke="url(#fade)" stroke-width="2.5"/>
+<path d="M122 74A218 218 0 0 0 558 74" stroke="url(#fade)" stroke-width="2.5" stroke-opacity="0.8"/>
+<path d="M12 74A328 328 0 0 0 668 74" stroke="url(#fade)" stroke-width="2.5" stroke-opacity="0.55"/>
+<defs><linearGradient id="fade" x1="0" y1="84" x2="0" y2="284" gradientUnits="userSpaceOnUse"><stop stop-color="#B2B9E1" stop-opacity="0"/><stop offset="1" stop-color="#B2B9E1"/></linearGradient></defs>
 </svg>
