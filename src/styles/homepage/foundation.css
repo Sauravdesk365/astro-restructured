@@ -50,11 +50,11 @@
   --gutter: clamp(20px, calc(20px + 180 * (100vw - 390px) / 1530), 200px);
   --section-y: clamp(56px, calc(56px + 64 * (100vw - 390px) / 1530), 120px);
 
-  /* type: phone size + difference to the desktop size (the current website's; H1 is 66 and section titles 52), reached at 900px (--type-unit: 0 → 1px) */
+  /* type: phone size + difference to the desktop size (the current website's; H1 is 66 and section titles 48), reached at 900px (--type-unit: 0 → 1px) */
   --type-unit: clamp(0px, calc((100vw - 390px) / 510), 1px);
   --font-size-h1: calc(min(34px, 9vw) + 32 * var(--type-unit));
   --title-unit: clamp(0px, calc((100vw - 390px) / 790), 1px); /* section titles: full size from 1180px, where the desktop layout starts */
-  --font-size-h2: calc(28px + 24 * var(--title-unit));
+  --font-size-h2: calc(28px + 20 * var(--title-unit));
   --font-size-h3: calc(22px + 2 * var(--type-unit));
   --font-size-h4: 18px;
   --font-size-body-l: calc(16px + 2 * var(--type-unit));
@@ -89,7 +89,7 @@ body.homepage { margin: 0; }
 
 /* ---------- Type ---------- */
 .homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 34 * var(--type-unit)); letter-spacing: calc(-1.98 * var(--type-unit)); color: var(--color-heading); }
-.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 28 * var(--title-unit)); letter-spacing: calc(-1.04 * var(--title-unit)); color: var(--color-heading); }
+.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 24 * var(--title-unit)); letter-spacing: calc(-0.96 * var(--title-unit)); color: var(--color-heading); }
 @media (min-width: 900px) { .homepage-heading-2 { text-wrap: balance; } }
 .homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.24 * var(--type-unit)); color: var(--color-heading); }
 .homepage-heading-4 { font-weight: 500; font-size: var(--font-size-h4); line-height: 1.32; color: var(--color-heading); }
