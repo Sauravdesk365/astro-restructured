@@ -50,16 +50,16 @@
   --gutter: clamp(20px, calc(20px + 180 * (100vw - 390px) / 1530), 200px);
   --section-y: clamp(56px, calc(56px + 64 * (100vw - 390px) / 1530), 120px);
 
-  /* type: phone size + difference to the desktop size (the current website's; H1 is 66 and section titles 48), reached at 900px (--type-unit: 0 → 1px) */
+  /* type: phone size + difference to the desktop size (the current website's; H1 is 66 and section titles 48), reached at 900px; body and card text is 18 there, card titles 20 or more (--type-unit: 0 → 1px) */
   --type-unit: clamp(0px, calc((100vw - 390px) / 510), 1px);
   --font-size-h1: calc(min(34px, 9vw) + 32 * var(--type-unit));
   --title-unit: clamp(0px, calc((100vw - 390px) / 790), 1px); /* section titles: full size from 1180px, where the desktop layout starts */
   --font-size-h2: calc(28px + 20 * var(--title-unit));
   --font-size-h3: calc(22px + 2 * var(--type-unit));
-  --font-size-h4: 18px;
+  --font-size-h4: calc(18px + 2 * var(--type-unit));
   --font-size-body-l: calc(16px + 2 * var(--type-unit));
   --font-size-body-m: calc(16px + 2 * var(--type-unit));
-  --font-size-body-s: 16px;
+  --font-size-body-s: calc(16px + 2 * var(--type-unit));
   --font-size-eyebrow: calc(16px + 2 * var(--type-unit));
   --font-size-label: 16px;
 
@@ -95,7 +95,7 @@ body.homepage { margin: 0; }
 .homepage-heading-4 { font-weight: 500; font-size: var(--font-size-h4); line-height: 1.32; color: var(--color-heading); }
 .homepage-body-large { font-size: var(--font-size-body-l); line-height: 1.5; }
 .homepage-body-medium { font-size: var(--font-size-body-m); line-height: 1.5; }
-.homepage-body-small { font-size: var(--font-size-body-s); line-height: 1.52; }
+.homepage-body-small { font-size: var(--font-size-body-s); line-height: 1.5; }
 .homepage-small-print { font-size: 14px; line-height: 21px; }
 .homepage-caption { font-size: 14px; line-height: 21px; }
 .homepage-highlight-ai { background: var(--ai-gradient); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }

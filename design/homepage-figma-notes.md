@@ -95,5 +95,9 @@ AI Copilot: Generate KB Article | Create comprehensive knowledge base articles b
 - Mobile: step 1 shows the knowledge cue beside the typing dots; step 4 taps the Tickets filter and picks a group.
 
 Later user changes (Figma and code): ITSM screenshots 580 wide with a 128 gap (468 / 95 at 1280); feature cards have no link and no hover;
-comparison table text 18/26 on desktop (phones 16 / 15); compliance diagram 680x416 with the seals and labels at their old size; blog covers are
+comparison table text 16/24 and its button 16 on desktop, the note under it 14 (phones 16 / 15 / 16 / 14); compliance diagram 680x416 with the seals and labels at their old size; blog covers are
 the posts' own thumbnails from the current website (`public/images/homepage/blog`); footer links have no hover underline.
+
+**Body and card text is 18/27 on desktop** (user choice, replaces the smaller sizes listed above): card descriptions, card links, blog category,
+security note, metrics labels, chips, testimonial name and role. Card titles went from 18-19 to 20/26 so they stay above the text. Unchanged:
+buttons 16, the comparison table 16, notes under buttons 14, demo and artwork labels, header, footer, and all phone sizes.
