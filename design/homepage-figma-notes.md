@@ -112,3 +112,5 @@ buttons 16, the comparison table 16, notes under buttons 14, demo and artwork la
 - 48-120px white space between the closing panel and the footer. Banner 48px high (was 72).
 - Menu text 15px, dropdown descriptions 15px, 12px between entries (4px on screens lower than 820px). Footer links 15px, headings 16px.
 - Footer background #26316d, the banner's blue, without gradient (desktop and phone). Language menu 15px, wide names on one line.
+- Demo, step 1: after the answer the AI Agent asks "Do you still want to create a ticket?", the customer types "Yes, create a ticket." and step 2 shows
+  that ticket. The messages scroll inside the chat. The scene is 13s long (9.9s on phones). The chat is titled "Chat with AI Agent" everywhere.

@@ -33,7 +33,7 @@ parts.push(async () => { // ---- product demo
   await see(p, '.product-demo__controls');
   for (const i of [1, 2, 3, 0]) { await p.locator('[data-demo-tab]').nth(i).click(); await p.waitForTimeout(500); ok(`demo tab ${i}`, await p.locator('[data-demo-stage="desktop"] [data-screen]').nth(i).isVisible() && (await p.locator('[data-demo-stage="desktop"] [data-screen].is-on').count()) === 1); }
   await p.click('[data-demo-pause]'); await p.waitForTimeout(60); const w1 = await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform); await p.waitForTimeout(500); ok('demo pauses', w1 === await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform)); await p.click('[data-demo-pause]'); await p.waitForTimeout(400); ok('demo resumes', w1 !== await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform));
-  await p.waitForTimeout(10600); ok('demo auto-advances', await p.locator('[data-demo-tab]').nth(1).evaluate((e) => e.classList.contains('is-active')));
+  await p.waitForTimeout(13000); ok('demo auto-advances', await p.locator('[data-demo-tab]').nth(1).evaluate((e) => e.classList.contains('is-active')));
   await p.evaluate(() => scrollTo(0, 0)); const h0 = await p.locator('.hero__word.is-in').textContent(); await p.waitForTimeout(3400); ok('headline rotates', h0 !== await p.locator('.hero__word.is-in').textContent());
   await p.context().close();
 });
@@ -145,6 +145,10 @@ parts.push(async () => { // ---- demo: chat fills the stage, dashboard interacti
     await see(p, '.product-demo__controls'); await p.waitForTimeout(300);
     if (stage === 'desktop') { ok('chat page fills the stage', await p.evaluate(() => { const a = document.querySelector('[data-demo-stage="desktop"]').getBoundingClientRect(), b = document.querySelector('.ai-chat-screen__support-portal').getBoundingClientRect(); return Math.abs(a.width - b.width) < 2 && Math.abs(a.height - b.height) < 2; })); await at(6700); ok('knowledge match shown', await shown('Knowledge match') && await shown('Match label') && await shown('Article token')); }
     else { await at(4400); ok('m knowledge cue shown', await shown('Knowledge cue')); }
+    const chat = () => p.evaluate((q) => { const box = document.querySelector(q + '[class$="__thread"]').getBoundingClientRect(); return Object.fromEntries(['Customer bubble', 'Answer bubble', 'Ticket question', 'Ticket reply'].map((l) => { const e = document.querySelector(q + `[data-layer="${l}"]`), r = e.getBoundingClientRect(); return [l, getComputedStyle(e).opacity === '1' && r.top >= box.top - 0.5 && r.bottom <= box.bottom + 0.5 && r.left >= box.left && r.right <= box.right]; })); }, q);
+    const [asked, end2] = stage === 'desktop' ? [9900, 12990] : [7200, 9890]; await at(asked); const c1 = await chat(); await at(end2); const c2 = await chat();
+    ok(`${stage} AI Agent asks about a ticket`, c1['Answer bubble'] && c1['Ticket question'] && !c1['Ticket reply'], c1); ok(`${stage} customer says yes`, Object.values(c2).every(Boolean), c2);
+    ok(`${stage} chat title`, !(await p.locator('main').textContent()).includes('RTX AI Agent') && (await p.locator(q).first().textContent()).includes('Chat with AI Agent'));
     await p.locator('[data-demo-tab]').nth(3).click(); await p.waitForTimeout(400); await at(1500); await p.waitForTimeout(80); ok(`${stage} all agents`, /^52 30 17 10/.test(await text()) && await shown('Filter all'), await text());
     await at(3200); ok(`${stage} filter menu open`, await shown('Agent menu'));
     await at(4400); await p.waitForTimeout(80); ok(`${stage} filtered`, (await text()) === end.All && await shown('Filter group') && !(await shown('Agent menu')), await text());

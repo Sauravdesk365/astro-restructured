@@ -6,6 +6,8 @@ import { $, $$, animate, INOUT, OUT, reduced, whileVisible, type Track } from '.
 interface Scene { d: number; tracks: Track[]; filterAt?: number }
 const show = (ms: number, y = 10, dur = 450): Track[1] => [[ms, { opacity: 0, transform: `translateY(${y}px)`, easing: OUT }], [ms + dur, { opacity: 1, transform: 'none' }]];
 const dots = (from: number, to: number): Track => ['[data-layer="Typing dots"]', [[0, { opacity: 0 }], [from, { opacity: 0 }], [from + 200, { opacity: 1 }], [to - 100, { opacity: 1 }], [to, { opacity: 0 }]]];
+/** Typing dots that show twice: before the answer and, `shift` px lower, before the ticket question. */
+const dotsTwice = (a: number, b: number, c: number, d: number, shift: number): Track => { const at = `translateY(${shift}px)`; return ['[data-layer="Typing dots"]', [[0, { opacity: 0, transform: 'none' }], [a, { opacity: 0, transform: 'none' }], [a + 200, { opacity: 1, transform: 'none' }], [b - 100, { opacity: 1, transform: 'none' }], [b, { opacity: 0, transform: 'none' }], [b + 10, { opacity: 0, transform: at }], [c, { opacity: 0, transform: at }], [c + 200, { opacity: 1, transform: at }], [d - 100, { opacity: 1, transform: at }], [d, { opacity: 0, transform: at }]]]; };
 const bar = (name: string, ms: number, dur: number): Track => [`[data-layer="Bar / ${name}"]`, [[ms, { transform: 'scaleY(0.01)', easing: OUT }], [ms + dur, { transform: 'none' }]]];
 /** The dashboard's Tickets dropdown: opens, highlights a group, then applies it to the KPI cards. */
 const filter = (open: number, hover: number, apply: number): Track[] => [
@@ -18,21 +20,27 @@ const filter = (open: number, hover: number, apply: number): Track[] => [
 ];
 
 const DESKTOP: Scene[] = [
-  // the customer opens the chat, asks a question, and the AI Agent finds the answer in the knowledge base
-  { d: 10600, tracks: [
+  // the customer opens the chat and asks a question; the AI Agent finds the answer in the knowledge base,
+  // asks whether to create a ticket, and the customer says yes: the ticket of the next scene
+  { d: 13000, tracks: [
     ['[data-layer="Cursor"]', [
       [100, { opacity: 0, transform: 'translate(-177px, -107px)', easing: INOUT }], [900, { opacity: 1, transform: 'translate(19px, 125px)' }], [1000, { opacity: 1, transform: 'translate(19px, 125px) scale(0.87)' }], [1150, { opacity: 1, transform: 'translate(19px, 125px)' }], [1450, { opacity: 0, transform: 'translate(19px, 125px)' }],
       [1500, { opacity: 0, transform: 'translate(27px, 32px)' }], [3400, { opacity: 0, transform: 'translate(27px, 32px)', easing: INOUT }], [4100, { opacity: 1, transform: 'translate(0, 0)' }], [4250, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [4350, { opacity: 1, transform: 'translate(0, 0) scale(0.87)' }], [4500, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [4800, { opacity: 0, transform: 'translate(0, 10px) scale(1)' }],
+      [4850, { opacity: 0, transform: 'translate(27px, 42px)' }], [10500, { opacity: 0, transform: 'translate(27px, 42px)', easing: INOUT }], [11050, { opacity: 1, transform: 'translate(0, 10px)' }], [11150, { opacity: 1, transform: 'translate(0, 10px) scale(1)' }], [11250, { opacity: 1, transform: 'translate(0, 10px) scale(0.87)' }], [11400, { opacity: 1, transform: 'translate(0, 10px) scale(1)' }], [11700, { opacity: 0, transform: 'translate(0, 20px) scale(1)' }],
     ]],
     ['[data-layer="Chat widget"]', show(1050, 60, 500)],
     ['[data-layer="Composer"]', [[1700, { top: '587.97px', height: '49.6px' }], [1850, { top: '568px', height: '69.4px' }], [4500, { top: '568px', height: '69.4px' }], [4700, { top: '587.97px', height: '49.6px' }]]],
-    ['[data-layer="Placeholder"]', [[1700, { opacity: 1 }], [1800, { opacity: 0 }], [4500, { opacity: 0 }], [4700, { opacity: 1 }]]],
+    ['[data-layer="Placeholder"]', [[1700, { opacity: 1 }], [1800, { opacity: 0 }], [4500, { opacity: 0 }], [4700, { opacity: 1 }], [10100, { opacity: 1 }], [10200, { opacity: 0 }], [11350, { opacity: 0 }], [11550, { opacity: 1 }]]],
+    ['[data-layer="Typed reply"]', [[0, { opacity: 1, width: '0px' }], [10200, { opacity: 1, width: '0px', easing: 'linear' }], [10900, { opacity: 1, width: '150px' }], [11350, { opacity: 1, width: '150px' }], [11370, { opacity: 0, width: '150px' }]]],
     ['[data-layer="Composer divider"]', [[1700, { top: '570.3px' }], [1850, { top: '551px' }], [4500, { top: '551px' }], [4700, { top: '570.3px' }]]],
     ['[data-layer="Typed line 1"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [1850, { opacity: 1, width: '0px', easing: 'linear' }], [2850, { opacity: 1, width: '333px' }], [4500, { opacity: 1, width: '333px' }], [4520, { opacity: 0, width: '333px' }]]],
     ['[data-layer="Typed line 2"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [2850, { opacity: 1, width: '0px', easing: 'linear' }], [3800, { opacity: 1, width: '322px' }], [4500, { opacity: 1, width: '322px' }], [4520, { opacity: 0, width: '322px' }]]],
-    ['[data-layer="Send button"]', [[1700, { top: '596.8px', backgroundColor: '#9ca6d9' }], [1850, { top: '587px', backgroundColor: '#3f51b5' }], [4250, { top: '587px', backgroundColor: '#3f51b5' }], [4350, { top: '587px', backgroundColor: '#282c81' }], [4500, { top: '587px', backgroundColor: '#3f51b5' }], [4700, { top: '596.8px', backgroundColor: '#9ca6d9' }]]],
+    ['[data-layer="Send button"]', [[1700, { top: '596.8px', backgroundColor: '#9ca6d9' }], [1850, { top: '587px', backgroundColor: '#3f51b5' }], [4250, { top: '587px', backgroundColor: '#3f51b5' }], [4350, { top: '587px', backgroundColor: '#282c81' }], [4500, { top: '587px', backgroundColor: '#3f51b5' }], [4700, { top: '596.8px', backgroundColor: '#9ca6d9' }], [10200, { top: '596.8px', backgroundColor: '#9ca6d9' }], [10350, { top: '596.8px', backgroundColor: '#3f51b5' }], [11150, { top: '596.8px', backgroundColor: '#3f51b5' }], [11250, { top: '596.8px', backgroundColor: '#282c81' }], [11400, { top: '596.8px', backgroundColor: '#3f51b5' }], [11550, { top: '596.8px', backgroundColor: '#9ca6d9' }]]],
     ['[data-layer="Customer bubble"]', show(4550)],
-    dots(5100, 7600),
+    dotsTwice(5100, 7600, 8600, 9350, 135),
+    ['[data-layer="Messages"]', [[0, { transform: 'none' }], [8500, { transform: 'none', easing: OUT }], [8950, { transform: 'translateY(-36px)' }], [11400, { transform: 'translateY(-36px)', easing: OUT }], [11900, { transform: 'translateY(-112px)' }]]],
+    ['[data-layer="Ticket question"]', show(9350)],
+    ['[data-layer="Ticket reply"]', show(11400)],
     ['[data-layer="Knowledge match"]', [[5100, { opacity: 0, transform: 'translateX(-455px)' }], [5450, { opacity: 1, transform: 'translateX(-455px)', easing: INOUT }], [6050, { opacity: 1, transform: 'none' }]]],
     ['[data-layer="Match label"]', show(6050, 8, 300)],
     ['[data-layer="Article token"]', [[6200, { opacity: 0, transform: 'translate(-116px, -160px) scale(0.6)', easing: OUT }], [6550, { opacity: 1, transform: 'translate(-116px, -160px)' }], [6750, { opacity: 1, transform: 'translate(-116px, -160px)', easing: INOUT }], [7400, { opacity: 1, transform: 'none' }], [7650, { opacity: 0, transform: 'scale(0.6)' }]]],
@@ -72,12 +80,16 @@ const DESKTOP: Scene[] = [
 ];
 
 const MOBILE: Scene[] = [
-  { d: 8250, tracks: [
-    ['[data-layer="Composer"] > p', [[850, { opacity: 1 }], [900, { opacity: 0 }], [2550, { opacity: 0 }], [2750, { opacity: 1 }]]],
+  { d: 9900, tracks: [
+    ['[data-layer="Composer"] > p', [[850, { opacity: 1 }], [900, { opacity: 0 }], [2550, { opacity: 0 }], [2750, { opacity: 1 }], [7350, { opacity: 1 }], [7400, { opacity: 0 }], [8300, { opacity: 0 }], [8500, { opacity: 1 }]]],
+    ['[data-layer="Typed reply"]', [[0, { opacity: 1, width: '0px' }], [7400, { opacity: 1, width: '0px', easing: 'linear' }], [8050, { opacity: 1, width: '150px' }], [8250, { opacity: 1, width: '150px' }], [8300, { opacity: 0, width: '150px' }]]],
     ['[data-layer="Typed text"]', [[900, { width: '0px', opacity: 1, easing: 'linear' }], [2400, { width: '222px', opacity: 1 }], [2700, { width: '222px', opacity: 1 }], [2750, { width: '222px', opacity: 0 }]]],
-    ['[data-layer="Send"]', [[850, { backgroundColor: '#a9b0d8' }], [950, { backgroundColor: '#3f51b5' }], [2550, { backgroundColor: '#3f51b5', transform: 'none' }], [2650, { backgroundColor: '#282c81', transform: 'scale(0.9)' }], [2750, { backgroundColor: '#a9b0d8', transform: 'none' }]]],
+    ['[data-layer="Send"]', [[850, { backgroundColor: '#a9b0d8' }], [950, { backgroundColor: '#3f51b5' }], [2550, { backgroundColor: '#3f51b5', transform: 'none' }], [2650, { backgroundColor: '#282c81', transform: 'scale(0.9)' }], [2750, { backgroundColor: '#a9b0d8', transform: 'none' }], [7350, { backgroundColor: '#a9b0d8', transform: 'none' }], [7450, { backgroundColor: '#3f51b5', transform: 'none' }], [8100, { backgroundColor: '#3f51b5', transform: 'none' }], [8200, { backgroundColor: '#282c81', transform: 'scale(0.9)' }], [8300, { backgroundColor: '#a9b0d8', transform: 'none' }]]],
     ['[data-layer="Customer bubble"]', [[2750, { opacity: 0, transform: 'none', easing: OUT }], [3150, { opacity: 1, transform: 'translateY(-18px)' }]]],
-    dots(3150, 4900),
+    dotsTwice(3150, 4900, 5800, 6500, 74),
+    ['[data-layer="Messages"]', [[0, { transform: 'none' }], [8300, { transform: 'none', easing: OUT }], [8750, { transform: 'translateY(-62px)' }]]],
+    ['[data-layer="Ticket question"]', show(6500, 14)],
+    ['[data-layer="Ticket reply"]', show(8300, 14)],
     ['[data-layer="Knowledge cue"]', [[3500, { opacity: 0, transform: 'translateX(-10px)', easing: OUT }], [3850, { opacity: 1, transform: 'none' }], [4800, { opacity: 1, transform: 'none' }], [4950, { opacity: 0, transform: 'none' }]]],
     ['[data-layer="Answer bubble"]', [[4900, { opacity: 0, transform: 'none', easing: OUT }], [5350, { opacity: 1, transform: 'translateY(-14px)' }]]],
   ] },

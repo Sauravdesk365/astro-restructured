@@ -19,8 +19,9 @@ concurrency:
 
 jobs:
   build:
-    # Preview hosting is set up on Sauravdesk365/astro-restructured only.
-    if: github.repository == 'Sauravdesk365/astro-restructured'
+    # Runs on Sauravdesk365/astro-restructured once GitHub Pages is available there: set the
+    # repository variable PAGES_ENABLED to "true" (private repositories need a paid GitHub plan).
+    if: github.repository == 'Sauravdesk365/astro-restructured' && vars.PAGES_ENABLED == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
