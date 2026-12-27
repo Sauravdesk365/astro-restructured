@@ -1,0 +1,187 @@
+{
+ "slug": "pricing",
+ "path": "/pricing/",
+ "url": "https://www.desk365.io/pricing/",
+ "bodyClass": "wp-singular page-template-default page page-id-36602 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-36602",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Desk365 Pricing | Plans start from just $12 per month",
+  "canonical": "https://www.desk365.io/pricing/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Explore Desk365's pricing options for helpdesk software designed for growing businesses at a fraction of the cost compared to other tools."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Desk365 Pricing | Plans start from just $12 per month"
+   },
+   {
+    "property": "og:description",
+    "content": "Explore Desk365's pricing options for helpdesk software designed for growing businesses at a fraction of the cost compared to other tools."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/pricing/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-22T06:44:47+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/10/Group-20217.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/10/Group-20217.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "1008"
+   },
+   {
+    "property": "og:image:height",
+    "content": "609"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Switch to Desk365 credit pricing"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Desk365 Pricing | Plans start from just $12 per month"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Explore Desk365's pricing options for helpdesk software designed for growing businesses at a fraction of the cost compared to other tools."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/10/Group-20217.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "13 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/pricing/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/pricing/\",\"name\":\"pricing-new (currency selection)\"}}]}]}"
+ ],
+ "hints": [
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/video",
+  "styles/framework/popup",
+  "styles/framework/widgets/divider",
+  "styles/icons/ui-icons",
+  "styles/partials/popups/video-pricing-plans",
+  "styles/framework/widgets/icon-box",
+  "styles/framework/animations/grow",
+  "styles/framework/widgets/accordion",
+  "content/pages/company/pricing/pricing",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/security-compliance",
+  "styles/framework/widgets/spacer",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [
+  "<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    const dropdownDisplay = document.getElementById('currencySelector-display');\n    const dropdownMenu = document.querySelector('.custom-dropdown__menu');\n    const dropdownOptions = document.querySelectorAll('.custom-dropdown__item');\n    const buttton1 = document.getElementById('buttton1');\n    const buttton2 = document.getElementById('buttton2');\n    const heading = document.getElementById('currencyHeading1');\n\n    // The legacy currency buttons (#buttton1/#buttton2) are no longer on the page; stop here, as\n    // the error this line used to throw did (the dropdown is handled by the page's own script).\n    if (!buttton1) return;\n    buttton1.classList.add('glowbutton');  // Start with buttton1 having the glowbutton class\n\n    dropdownDisplay.addEventListener('click', function(event) {\n        event.preventDefault(); // Prevent any default anchor behavior\n        dropdownMenu.style.display = dropdownMenu.style.display === 'none' ? 'block' : 'none';\n    });\n\n    window.selectCurrency = function(currencyCode, currencyDisplay, event) {\n        event.stopPropagation(); // Prevent the event from closing the dropdown unintentionally\n        document.getElementById('currencySelector-display').innerHTML = currencyDisplay + ' <span class=\"dropdown-icon\">&#9662;</span>';\n        document.getElementById('currencySelector').value = currencyCode;\n        updateHeading();\n        dropdownMenu.style.display = 'none';\n    };\n\n    document.addEventListener('click', function(event) {\n        // Close the dropdown if clicking outside of the dropdown\n        if (!dropdownDisplay.contains(event.target) && !dropdownMenu.contains(event.target)) {\n            dropdownMenu.style.display = 'none';\n        }\n    });\n\n    dropdownOptions.forEach(function(option) {\n        option.addEventListener('click', function(event) {\n            selectCurrency(option.textContent.trim(), option.textContent.trim(), event);\n        });\n    });\n\n    buttton1.addEventListener('click', function(event) {\n        event.preventDefault();\n        buttton1.classList.add('glowbutton');\n        buttton2.classList.remove('glowbutton');\n        updateHeading();\n    });\n\n    buttton2.addEventListener('click', function(event) {\n        event.preventDefault();\n        buttton2.classList.add('glowbutton');\n        buttton1.classList.remove('glowbutton');\n        updateHeading();\n    });\n\n    function updateHeading() {\n        const currency = document.getElementById('currencySelector').value;\n        const isButtton1Active = buttton1.classList.contains('glowbutton');\n        let price = '';\n\n        switch (currency) {\n            case 'USD':\n                price = isButtton1Active ? '$12' : '$16';\n                break;\n            case 'EUR':\n                price = isButtton1Active ? '€12' : '€16';\n                break;\n            case 'GBP':\n                price = isButtton1Active ? '£11' : '£14';\n                break;\n            case 'AUD':\n                price = isButtton1Active ? 'A$19' : 'A$26';\n                break;\n            default:\n                price = '$10';\n                break;\n        }\n\n        heading.style.transform = 'translateY(100%)';\n        setTimeout(() => {\n            heading.textContent = price;\n            heading.style.transition = 'none';\n            heading.style.transform = 'translateY(-100%)';\n            setTimeout(() => {\n                heading.style.transition = 'transform 0.25s ease-in-out'; // Speed up from 0.5s to 0.25s\n                heading.style.transform = 'translateY(0)';\n            }, 10); // Reduced the delay to make transition faster\n        }, 250); // Reduced time from 500ms to 250ms\n    }\n\n    updateHeading();\n});\n</script>",
+  "<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    var header = document.querySelector('.main-header'); // Element to hide/show\n    var stickySection = document.querySelector('.stic'); // Sticky element to observe\n    var bringSection = document.querySelector('.bring'); // Section that triggers showing the header\n\n    function checkStickyAndBringConditions() {\n        const stickyIsActive = stickySection.classList.contains('elementor-sticky--active');\n        const bringIsAtTop = bringSection.classList.contains('at-top');\n\n        if (!stickyIsActive || bringIsAtTop) {\n            header.style.display = 'block'; // Show the header if sticky is not active or bring is at top\n        } else {\n            header.style.display = 'none'; // Otherwise, hide the header\n        }\n    }\n\n    // MutationObserver for sticky section class changes\n    var stickyObserver = new MutationObserver(function(mutations) {\n        mutations.forEach(function(mutation) {\n            if (mutation.attributeName === 'class') {\n                checkStickyAndBringConditions(); // Re-evaluate conditions on class change\n            }\n        });\n    });\n\n    // The sticky section this watches is not on the page; stop here, as the error this call\n    // used to throw did.\n    if (!stickySection) return;\n    stickyObserver.observe(stickySection, {\n        attributes: true // Listen to attribute changes\n    });\n\n    // Intersection Observer for bring section\n    var bringObserver = new IntersectionObserver(function(entries) {\n        entries.forEach(entry => {\n            if (entry.isIntersecting) {\n                bringSection.classList.add('at-top'); // Add class when bring is at the viewport top\n            } else {\n                bringSection.classList.remove('at-top'); // Remove class otherwise\n            }\n            checkStickyAndBringConditions(); // Check conditions whenever bring's visibility changes\n        });\n    }, {\n        root: null, // observing relative to the viewport\n        threshold: 0.9 // Adjust threshold to ensure it triggers when .bring is near the top\n    });\n\n    bringObserver.observe(bringSection);\n\n    // Listen to scroll to handle cases when stickySection changes position styles\n    window.addEventListener('scroll', function() {\n        const computedStyle = window.getComputedStyle(stickySection);\n        if (computedStyle.position === 'absolute') {\n            stickySection.classList.remove('elementor-sticky--active');\n        } else if (computedStyle.position === 'fixed') {\n            stickySection.classList.add('elementor-sticky--active');\n        }\n        checkStickyAndBringConditions();\n    });\n\n    // Initial check\n    checkStickyAndBringConditions();\n});\n</script>"
+ ],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/security-compliance",
+  "sections/customer-logos"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/video-pricing-plans",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions-v2"
+ ],
+ "mainTag": "main"
+}

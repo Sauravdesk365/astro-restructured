@@ -1,0 +1,15 @@
+---
+// Site footer: product, solution and company link columns, social links and legal links.
+// Markup: footer.html. Styles: footer.css, included in each page's stylesheet bundle at its
+// original cascade position (page `styles` list, see src/lib/styles.ts).
+// The current page's link gets its active classes at build time.
+import { refineMarkup } from '../../lib/design';
+import { markCurrent, type CurrentItem } from '../../lib/partials';
+import markup from './footer.html?raw';
+
+interface Props {
+  current?: CurrentItem[];
+}
+const { current = [] } = Astro.props;
+---
+<Fragment set:html={refineMarkup(markCurrent(markup, current))} />

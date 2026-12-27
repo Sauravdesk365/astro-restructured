@@ -1,9 +1,9 @@
 ---
-// The theme's 404 page (Elementor "error-404" template), served as dist/404.html.
-import { getEntry } from 'astro:content';
+// The 404 page (src/content/pages/errors/page-not-found), served as dist/404.html.
+import { getCollection } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 
-const entry = await getEntry('pages', '404');
-if (!entry) throw new Error('Missing 404 page content');
+const [entry] = await getCollection('pages', ({ data }) => data.slug === '404');
+if (!entry?.filePath) throw new Error('Missing 404 page content');
 ---
-<PageLayout page={entry.data} />
+<PageLayout page={entry.data} file={entry.filePath} />

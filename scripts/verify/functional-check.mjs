@@ -4,7 +4,7 @@
 // toggles, carousels, video overlays, counters, table of contents, popup action links, forms.
 // Writes _reference/functional-report.json.
 import fs from 'node:fs';
-import { VISUAL_REPORT } from '../lib/paths.mjs';
+import { VISUAL_REPORT, missingOnLive } from '../lib/paths.mjs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 
@@ -23,7 +23,7 @@ const click = (loc) => loc.click({ timeout: 4000 }).catch(() => loc.click({ forc
 // as are requests for assets that are missing on the live site too.
 const liveReport = fs.existsSync(VISUAL_REPORT) ? JSON.parse(fs.readFileSync(VISUAL_REPORT, 'utf8')) : {};
 const capturedLiveErrors = JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/live-errors.json'), 'utf8'));
-const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
+const knownMissing = missingOnLive();
 const visible = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].some((e) => e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none'), sel);
 
 async function check(browser, p) {
@@ -38,7 +38,7 @@ async function check(browser, p) {
   page.on('response', (r) => {
     if (!r.url().startsWith(LOCAL) || r.status() < 400) return;
     const p = new URL(r.url()).pathname;
-    (missingOnLive.has(p) ? result.preexisting : result.errors).push(`${r.status()} ${p}`);
+    (knownMissing.has(p) ? result.preexisting : result.errors).push(`${r.status()} ${p}`);
   });
   await page.goto(LOCAL + p.path, { waitUntil: 'load' });
   await page.waitForTimeout(500);

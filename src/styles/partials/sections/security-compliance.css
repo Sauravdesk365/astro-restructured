@@ -1,0 +1,47 @@
+.elementor-78872 .elementor-element.elementor-element-3f5312d{border-style:solid;border-width:1px 0px 0px 0px;border-color:var( --e-global-color-e127c9c );}.elementor-78872 .elementor-element.elementor-element-b4a17d9:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap, .elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-c23bdaa );}.elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated{border-style:none;transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;margin:4px 4px 4px 4px;--e-column-margin-right:4px;--e-column-margin-left:4px;}.elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated, .elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated > .elementor-background-overlay, .elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-background-slideshow{border-radius:40px 40px 40px 40px;}.elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-78872 .elementor-element.elementor-element-e7c9f5b{--spacer-size:5px;}.elementor-78872 .elementor-element.elementor-element-1bebc64 > .elementor-widget-container{padding:11px 11px 20px 11px;}.elementor-78872 .elementor-element.elementor-element-1bebc64{text-align:center;}.elementor-78872 .elementor-element.elementor-element-1bebc64 .elementor-heading-title{font-family:"Roboto";font-weight:700;color:#282C81;}.elementor-78872 .elementor-element.elementor-element-1ab1a94{margin-top:-20px;margin-bottom:-5px;}.elementor-bc-flex-widget .elementor-78872 .elementor-element.elementor-element-1313c5d.elementor-column .elementor-widget-wrap{align-items:center;}.elementor-78872 .elementor-element.elementor-element-1313c5d.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated{align-content:center;align-items:center;}.elementor-78872 .elementor-element.elementor-element-97fcb51 > .elementor-widget-container{margin:30px 0px 40px 0px;padding:0px 20px 0px 0px;}.elementor-78872 .elementor-element.elementor-element-97fcb51{text-align:start;font-family:"Roboto";font-size:17px;font-weight:400;color:#333333;}.elementor-bc-flex-widget .elementor-78872 .elementor-element.elementor-element-6b35a29.elementor-column .elementor-widget-wrap{align-items:center;}.elementor-78872 .elementor-element.elementor-element-6b35a29.elementor-column.elementor-element[data-element_type="column"] > .elementor-widget-wrap.elementor-element-populated{align-content:center;align-items:center;}.elementor-78872 .elementor-element.elementor-element-58c9ef2 > .elementor-widget-container{padding:0px 20px 0px 20px;}@media(max-width:1024px){.elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated{margin:05px 05px 05px 05px;--e-column-margin-right:05px;--e-column-margin-left:05px;padding:10px 10px 10px 10px;}.elementor-78872 .elementor-element.elementor-element-97fcb51 > .elementor-widget-container{padding:0px 0px 0px 0px;}}@media(max-width:767px){.elementor-78872 .elementor-element.elementor-element-b4a17d9 > .elementor-element-populated{margin:4px 4px 4px 4px;--e-column-margin-right:4px;--e-column-margin-left:4px;padding:0px 0px 0px 0px;}.elementor-78872 .elementor-element.elementor-element-1ab1a94{padding:0px 0px 0px 0px;}.elementor-78872 .elementor-element.elementor-element-97fcb51 > .elementor-widget-container{margin:20px 0px 20px 0px;padding:0px 10px 0px 10px;}.elementor-78872 .elementor-element.elementor-element-97fcb51{text-align:start;font-size:16px;}.elementor-78872 .elementor-element.elementor-element-58c9ef2 > .elementor-widget-container{padding:0px 10px 20px 10px;}}/* Start custom CSS for column, class: .elementor-element-b4a17d9 */#grad {
+  position: relative;
+  border-radius: 41px; /* Adjusted to 40px */
+  overflow: hidden;
+}
+
+#grad::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  z-index: -1;
+  background: linear-gradient(
+    to right,
+    #4349C9 0%,
+    #D9BFF5 19%,
+    #B952DD 33%,
+    #3431AD 67%,
+    #C0C1F4 85%,
+    #4349C9 100%
+  );
+  background-clip: padding-box;
+}/* End custom CSS */
+/* Start custom CSS *//* ===== d365-hipaa: "Security, Safety and Compliance" badge cards (shared template, Nov 2026) ===== */
+.d365-certs{max-width:496px;margin:0 auto}
+.d365-certs__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.d365-certs__card{display:flex;flex-direction:column;align-items:center;gap:12px;margin:0;padding:20px 8px 16px;background:#f4f6ff;border:1px solid #c7cded;border-radius:8px;box-shadow:0 1px 3px rgba(40,44,129,.08);text-align:center}
+.d365-certs .d365-certs__logo{display:block;width:60%;max-width:96px;height:auto;aspect-ratio:1/1;border-radius:50%}
+.d365-certs .d365-certs__logo--hipaa{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 25%,#4a50b8 0%,#282c81 70%);color:#fff;box-shadow:inset 0 0 0 4px rgba(255,255,255,.18)}
+.d365-certs__logo--hipaa svg{width:46%;height:46%}
+.d365-certs__label{font-family:Roboto,sans-serif;font-size:13px;line-height:1.45;font-weight:400;letter-spacing:.02em;text-transform:uppercase;color:#333}
+.d365-certs__note{margin:12px 0 0;font-family:Roboto,sans-serif;font-size:13px;line-height:1.45;color:#6b7280;text-align:center}
+@media (min-width:768px) and (max-width:1024px){
+  .d365-certs__grid{gap:6px}
+  .d365-certs__card{padding:16px 4px 14px;gap:10px}
+  .d365-certs .d365-certs__logo{width:66%}
+  .d365-certs__label{font-size:12px;letter-spacing:0}
+  .d365-certs__note{font-size:12px}
+}
+@media (max-width:767px){
+  .d365-certs{max-width:420px}
+  .d365-certs__card{padding:16px 6px 14px;gap:10px}
+  .d365-certs__label,.d365-certs__note{font-size:12px}
+}
+/* ===== end d365-hipaa ===== *//* End custom CSS */

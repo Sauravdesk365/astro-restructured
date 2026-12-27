@@ -1,0 +1,22 @@
+/* Reusable classes for styles that were repeated inline (style="") across the site.
+ * Precedence matches an inline style: :where() gives specificity 0 and !important beats
+ * normal rules; this file loads first, so any other !important rule still wins.
+ * Added by scripts/assets/extract-utility-classes.mjs. */
+
+:where(.text-red) { color: #eb5453 !important; }
+:where(.text-navy) { color: #282C81 !important; }
+:where(.text-lavender) { color: #a8b5ff !important; }
+:where(.text-slate) { color: #555759 !important; }
+:where(.text-muted-large) { color: rgba(84, 89, 95, 0.87) !important; font-size: 20px !important; }
+:where(.text-center) { text-align: center !important; }
+:where(.text-underline) { text-decoration: underline !important; }
+:where(.indent-40) { padding-left: 40px !important; }
+:where(.indent-80) { padding-left: 80px !important; }
+:where(.list-item-spaced) { margin-bottom: 10px !important; }
+:where(.heading-hero-navy) { font-family: 'Roboto', sans-serif !important; font-size: 46px !important; font-weight: 700 !important; line-height: 52px !important; color: #282C81 !important; }
+:where(.heading-section-navy) { font-family: 'Roboto', sans-serif !important; font-size: 32px !important; font-weight: 700 !important; line-height: 42px !important; color: #282C81 !important; }
+:where(.image-fluid-centered) { width: 100% !important; height: auto !important; display: block !important; margin: 0 auto !important; }
+:where(.image-fluid-rounded) { width: 100% !important; height: auto !important; border: 1px solid #ccd0e6 !important; border-top-left-radius: 15px !important; border-top-right-radius: 15px !important; border-bottom-left-radius: 15px !important; border-bottom-right-radius: 15px !important; }
+:where(.logo-image-small) { padding-top: 18px !important; width: 85px !important; }
+:where(.table-cell-bordered) { border: 1px solid #dddddd !important; padding: 10px 12px !important; vertical-align: top !important; }
+:where(.table-cell-half-plain) { width: 50% !important; border: none !important; background: transparent !important; padding: 6px 16px 6px 0 !important; vertical-align: top !important; overflow-wrap: anywhere !important; }

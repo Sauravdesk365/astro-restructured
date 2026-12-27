@@ -1,5 +1,5 @@
 // Elementor Pro table of contents. The list and heading anchors are generated at build
-// time (scripts/import/import-pages.mjs); this handles minimising and the active item.
+// time (scripts/migration/import-pages.mjs); this handles minimising and the active item.
 import { currentDevice, settings } from '../utils';
 
 export function initToc(widget: HTMLElement) {

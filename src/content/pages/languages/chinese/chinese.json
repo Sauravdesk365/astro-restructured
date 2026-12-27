@@ -1,0 +1,252 @@
+{
+ "slug": "cn",
+ "path": "/cn/",
+ "url": "https://www.desk365.io/cn/",
+ "bodyClass": "wp-singular page-template-default page page-id-67042 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-67042",
+ "seo": {
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "title": "适用于各种规模团队的 AI 驱动型帮助台软件 | Desk365",
+  "canonical": "https://www.desk365.io/cn/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "一款无缝的 AI 驱动帮助台解决方案，专为各种规模的企业打造。通过集成的工单管理、自动化和知识库，简化您的客户支持流程。"
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "适用于各种规模团队的 AI 驱动型帮助台软件 | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "一款无缝的 AI 驱动帮助台解决方案，专为各种规模的企业打造。通过集成的工单管理、自动化和知识库，简化您的客户支持流程。"
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/cn/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-15T10:47:40+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/09/Frame-21802-1-scaled-1-1024x624.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/09/Frame-21802-1-scaled-1-1024x624.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "800"
+   },
+   {
+    "property": "og:image:height",
+    "content": "488"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Desk365 workflow platform diagram"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "适用于各种规模团队的 AI 驱动型帮助台软件 | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "一款无缝的 AI 驱动帮助台解决方案，专为各种规模的企业打造。通过集成的工单管理、自动化和知识库，简化您的客户支持流程。"
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2026/09/Frame-21802-1-scaled-1-1024x624.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "6 minutes"
+   },
+   {
+    "name": "google-site-verification",
+    "content": "wnhcv90DOy6Kz-dhv-tTKXI2aS5pFyB0hZJF8dU_aVQ"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [
+   {
+    "hreflang": "en-US",
+    "href": "https://www.desk365.io/"
+   },
+   {
+    "hreflang": "nl-NL",
+    "href": "https://www.desk365.io/nl/"
+   },
+   {
+    "hreflang": "de-DE",
+    "href": "https://www.desk365.io/de/"
+   },
+   {
+    "hreflang": "es-ES",
+    "href": "https://www.desk365.io/es/"
+   },
+   {
+    "hreflang": "es-MX",
+    "href": "https://www.desk365.io/es-latam/"
+   },
+   {
+    "hreflang": "pt-PT",
+    "href": "https://www.desk365.io/pt/"
+   },
+   {
+    "hreflang": "pt-BR",
+    "href": "https://www.desk365.io/pt-br/"
+   },
+   {
+    "hreflang": "fr-FR",
+    "href": "https://www.desk365.io/fr/"
+   },
+   {
+    "hreflang": "it-IT",
+    "href": "https://www.desk365.io/it/"
+   },
+   {
+    "hreflang": "sv-SE",
+    "href": "https://www.desk365.io/sv/"
+   },
+   {
+    "hreflang": "pl-PL",
+    "href": "https://www.desk365.io/pl/"
+   },
+   {
+    "hreflang": "zh-CN",
+    "href": "https://www.desk365.io/cn/"
+   },
+   {
+    "hreflang": "ko-KR",
+    "href": "https://www.desk365.io/ko/"
+   },
+   {
+    "hreflang": "ja-JP",
+    "href": "https://www.desk365.io/jp/"
+   },
+   {
+    "hreflang": "x-default",
+    "href": "https://www.desk365.io/"
+   }
+  ],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/cn/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/cn/\",\"name\":\"Home-page-chinese\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2\" rel=\"preload\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2026/06/home-page-hero.png.webp\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/fonts/google-roboto-700",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/icon-box",
+  "styles/framework/widgets/spacer",
+  "content/pages/languages/chinese/chinese",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/customer-stories",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [
+  "<script>\n(function () {\n\n  // Skip bots\n  if (/bot|googlebot|crawler|spider|robot|crawling/i.test(navigator.userAgent)) {\n    return;\n  }\n\n  const STORAGE_KEY = \"desk365_lang_redirect\";\n\n  // Only once per session\n  if (sessionStorage.getItem(STORAGE_KEY)) {\n    return;\n  }\n\n  const userLang = (navigator.language || navigator.userLanguage || \"en\").toLowerCase();\n\n  // LATAM Spanish detection:\n  // - Some environments use es-419\n  // - Others use country variants like es-mx, es-ar, etc.\n  const isEsLatam =\n    userLang === \"es-419\" ||\n    userLang.startsWith(\"es-419\") ||\n    /^es-(mx|ar|co|cl|pe|ve|ec|gt|cu|bo|do|hn|py|sv|ni|cr|pa|uy|pr)\\b/.test(userLang);\n\n  // Portuguese: distinguish pt-BR vs pt-PT\n  const isPtBr =\n    userLang === \"pt-br\" ||\n    userLang.startsWith(\"pt-br\");\n\n  // Chinese: map to /cn for Simplified Chinese (zh-CN)\n  // Covers common tags like zh-cn, zh-hans, zh-sg (Simplified), etc.\n  const isZhCn =\n    userLang === \"zh-cn\" ||\n    userLang.startsWith(\"zh-cn\") ||\n    userLang.startsWith(\"zh-hans\") ||\n    userLang.startsWith(\"zh-sg\");\n\n  // Korean: map to /ko for Korean (ko-KR)\n  const isKo =\n    userLang === \"ko\" ||\n    userLang.startsWith(\"ko\");\n\n  // Japanese: map to /jp for Japanese (ja-JP)\n  const isJa =\n    userLang === \"ja\" ||\n    userLang.startsWith(\"ja\");\n\n  const lang = userLang.substring(0, 2);\n\n  const langMap = {\n    \"nl\": \"/nl\",\n    \"de\": \"/de\",\n    \"es\": isEsLatam ? \"/es-latam\" : \"/es\",\n    \"pt\": isPtBr ? \"/pt-br\" : \"/pt\",   // pt-PT -> /pt, pt-BR -> /pt-br\n    \"fr\": \"/fr\",\n    \"it\": \"/it\",\n    \"sv\": \"/sv\",\n    \"pl\": \"/pl\",\n    \"zh\": isZhCn ? \"/cn\" : null,\n    \"ko\": isKo ? \"/ko\" : null,\n    \"ja\": isJa ? \"/jp\" : null\n  };\n\n  const targetPath = langMap[lang];\n\n  // Normalize current path\n  const currentPath = (window.location.pathname || \"/\").replace(/\\/$/, \"\") || \"/\";\n\n  // Redirect only from home page\n  if (currentPath !== \"/\") {\n    return;\n  }\n\n  if (!targetPath) {\n    return;\n  }\n\n  // Avoid redirect loops\n  if (currentPath === targetPath) {\n    return;\n  }\n\n  sessionStorage.setItem(STORAGE_KEY, \"true\");\n\n  const query = window.location.search || \"\";\n  const hash  = window.location.hash || \"\";\n\n  window.location.replace(targetPath + \"/\" + query + hash);\n\n})();\n</script>"
+ ],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/customer-stories-v4"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

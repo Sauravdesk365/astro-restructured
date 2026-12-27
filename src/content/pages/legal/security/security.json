@@ -1,0 +1,186 @@
+{
+ "slug": "security",
+ "path": "/security/",
+ "url": "https://www.desk365.io/security/",
+ "bodyClass": "wp-singular page-template-default page page-id-26557 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-26557",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Helpdesk Data Security | Desk365",
+  "canonical": "https://www.desk365.io/security/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Desk365 puts security and data privacy first, with robust measures to protect your information. Learn more about our security policies."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Helpdesk Data Security | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "Desk365 puts security and data privacy first, with robust measures to protect your information. Learn more about our security policies."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/security/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-01T11:05:22+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/soc2.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/soc2.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "350"
+   },
+   {
+    "property": "og:image:height",
+    "content": "350"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "AICPA SOC badge"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Helpdesk Data Security | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Desk365 puts security and data privacy first, with robust measures to protect your information. Learn more about our security policies."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/04/soc2.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "5 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/security/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/security/\",\"name\":\"Security Policy\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2021/08/Untitled-design-38.png.webp\" imagesrcset=\"/images/2021/08/Untitled-design-38.png.webp 547w, /images/2021/08/Untitled-design-38-300x86.png.webp 300w\" imagesizes=\"(max-width: 547px) 100vw, 547px\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/image-box",
+  "content/pages/legal/security/security",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/compliance-badges",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/compliance-badges"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

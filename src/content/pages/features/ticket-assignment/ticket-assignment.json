@@ -1,0 +1,183 @@
+{
+ "slug": "round-robin-ticket-assignment",
+ "path": "/round-robin-ticket-assignment/",
+ "url": "https://www.desk365.io/round-robin-ticket-assignment/",
+ "bodyClass": "wp-singular page-template-default page page-id-41389 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-41389",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Round Robin Ticket Assignment",
+  "canonical": "https://www.desk365.io/round-robin-ticket-assignment/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "Effortlessly manage support requests with the Round Robin Ticket Assignment. Automatically distribute tickets among support agents to ensure balanced workloads."
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Round Robin Ticket Assignment"
+   },
+   {
+    "property": "og:description",
+    "content": "Effortlessly manage support requests with the Round Robin Ticket Assignment. Automatically distribute tickets among support agents to ensure balanced workloads."
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/round-robin-ticket-assignment/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-12-21T14:38:07+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Video-Thumbnail-4-1024x576.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Video-Thumbnail-4-1024x576.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "800"
+   },
+   {
+    "property": "og:image:height",
+    "content": "450"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Round-robin ticket assignment"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Round Robin Ticket Assignment"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Effortlessly manage support requests with the Round Robin Ticket Assignment. Automatically distribute tickets among support agents to ensure balanced workloads."
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2024/09/Video-Thumbnail-4-1024x576.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "2 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/round-robin-ticket-assignment/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/round-robin-ticket-assignment/\",\"name\":\"Ticket-assignment\"}}]}]}"
+ ],
+ "hints": [
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/partials/popups/video-round-robin-assignment",
+  "styles/framework/animations/grow",
+  "styles/framework/widgets/accordion",
+  "content/pages/features/ticket-assignment/ticket-assignment",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/cta-free-trial-2",
+  "styles/partials/sections/cta-free-trial",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/cta-free-trial-2",
+  "sections/cta-free-trial"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/video-round-robin-assignment",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

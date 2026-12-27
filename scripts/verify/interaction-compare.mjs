@@ -10,7 +10,6 @@ import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 
-const ROOT = path.resolve(import.meta.dirname, '../..');
 const OUT = path.join(VISUAL_DIR, '_interactions');
 fs.mkdirSync(OUT, { recursive: true });
 const args = process.argv.slice(2);

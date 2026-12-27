@@ -1,0 +1,191 @@
+{
+ "slug": "customers",
+ "path": "/customers/",
+ "url": "https://www.desk365.io/customers/",
+ "bodyClass": "wp-singular page-template-default page page-id-60608 wp-custom-logo wp-theme-hello-elementor eio-default elementor-default elementor-kit-55 elementor-page elementor-page-60608",
+ "seo": {
+  "lang": "en-US",
+  "dir": "ltr",
+  "title": "Desk365 Customer Success Stories | Desk365",
+  "canonical": "https://www.desk365.io/customers/",
+  "metas": [
+   {
+    "name": "description",
+    "content": "See how Desk365 is transforming customer service, streamlining productivity, and powering business success through real customer stories!"
+   },
+   {
+    "name": "robots",
+    "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+   },
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   },
+   {
+    "property": "og:type",
+    "content": "article"
+   },
+   {
+    "property": "og:title",
+    "content": "Desk365 Customer Success Stories | Desk365"
+   },
+   {
+    "property": "og:description",
+    "content": "See how Desk365 is transforming customer service, streamlining productivity, and powering business success through real customer stories!"
+   },
+   {
+    "property": "og:url",
+    "content": "https://www.desk365.io/customers/"
+   },
+   {
+    "property": "og:site_name",
+    "content": "Desk365"
+   },
+   {
+    "property": "og:updated_time",
+    "content": "2026-11-27T11:33:49+00:00"
+   },
+   {
+    "property": "og:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/07/image-340.png"
+   },
+   {
+    "property": "og:image:secure_url",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/07/image-340.png"
+   },
+   {
+    "property": "og:image:width",
+    "content": "1440"
+   },
+   {
+    "property": "og:image:height",
+    "content": "740"
+   },
+   {
+    "property": "og:image:alt",
+    "content": "Concurrent logo"
+   },
+   {
+    "property": "og:image:type",
+    "content": "image/png"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Desk365 Customer Success Stories | Desk365"
+   },
+   {
+    "name": "twitter:description",
+    "content": "See how Desk365 is transforming customer service, streamlining productivity, and powering business success through real customer stories!"
+   },
+   {
+    "name": "twitter:site",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:creator",
+    "content": "@Desk365Official"
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/07/image-340.png"
+   },
+   {
+    "name": "twitter:label1",
+    "content": "Time to read"
+   },
+   {
+    "name": "twitter:data1",
+    "content": "9 minutes"
+   },
+   {
+    "name": "msapplication-TileImage",
+    "content": "https://www.desk365.io/wp-content/uploads/2025/04/Untitled-design-61.png"
+   }
+  ],
+  "alternates": [],
+  "prev": null,
+  "next": null
+ },
+ "schema": [
+  "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"@id\":\"https://www.desk365.io/customers/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://www.desk365.io/blog\",\"name\":\"Blog\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://www.desk365.io/customers/\",\"name\":\"Desk365 Customer Success Stories | Desk365\"}}]}]}"
+ ],
+ "hints": [
+  "<link href=\"https://bzrcdn.openai.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://app.factors.ai\" rel=\"dns-prefetch\">",
+  "<link href=\"https://www.googletagmanager.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://cdn-cookieyes.com\" rel=\"dns-prefetch\">",
+  "<link href=\"https://assets.apollo.io\" rel=\"dns-prefetch\">",
+  "<link href=\"https://tracking-api.g2.com\" rel=\"dns-prefetch\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2\" rel=\"preload\">",
+  "<link crossorigin=\"\" as=\"font\" href=\"/fonts/icons/fa-solid-900.woff2\" rel=\"preload\">",
+  "<link rel=\"preload\" as=\"image\" href=\"/images/2025/07/image-340.png.webp\" imagesrcset=\"/images/2025/07/image-340.png.webp 1440w, /images/2025/07/image-340-300x154.png.webp 300w, /images/2025/07/image-340-1024x526.png.webp 1024w, /images/2025/07/image-340-768x395.png.webp 768w\" imagesizes=\"(max-width: 1440px) 100vw, 1440px\" fetchpriority=\"high\">",
+  "<link rel=\"dns-prefetch\" href=\"/\">"
+ ],
+ "styles": [
+  "styles/global/utilities",
+  "styles/base/block-buttons",
+  "styles/base/global-presets",
+  "styles/base/reset",
+  "styles/base/content-defaults",
+  "styles/framework/core",
+  "styles/global/design-tokens",
+  "styles/partials/popups/language-switcher",
+  "styles/partials/popups/mobile-menu",
+  "styles/framework/widgets/image",
+  "styles/framework/sticky",
+  "styles/framework/widgets/icon-list",
+  "styles/framework/widgets/heading",
+  "styles/framework/widgets/divider",
+  "styles/framework/popup",
+  "styles/framework/widgets/video",
+  "styles/icons/ui-icons",
+  "styles/framework/widgets/icon-box",
+  "content/pages/customers/more-case-studies/more-case-studies",
+  "components/header/header",
+  "components/footer/footer",
+  "styles/partials/popups/menu-features",
+  "styles/partials/popups/video-teams-bots-2",
+  "styles/partials/popups/video-product-overview",
+  "styles/partials/popups/video-teams-bots",
+  "styles/partials/popups/menu-resources",
+  "styles/partials/popups/menu-microsoft-integrations",
+  "styles/partials/popups/menu-solutions",
+  "styles/fonts/roboto",
+  "styles/fonts/robotoslab",
+  "styles/fonts/montserrat",
+  "styles/fonts/inter",
+  "styles/icons/font-awesome",
+  "styles/icons/font-awesome-solid",
+  "styles/icons/font-awesome-brands",
+  "styles/base/custom-snippets",
+  "styles/partials/sections/customer-testimonials",
+  "styles/partials/sections/security-compliance",
+  "styles/framework/widgets/spacer",
+  "styles/framework/dialog"
+ ],
+ "headScripts": [],
+ "header": true,
+ "footer": true,
+ "current": [],
+ "sections": [
+  "sections/customer-logos",
+  "sections/customer-testimonials-v2",
+  "sections/security-compliance"
+ ],
+ "popups": [
+  "popups/language-switcher",
+  "popups/mobile-menu",
+  "popups/menu-features",
+  "popups/video-teams-bots-2",
+  "popups/video-product-overview",
+  "popups/video-teams-bots",
+  "popups/menu-resources",
+  "popups/menu-microsoft-integrations",
+  "popups/menu-solutions"
+ ],
+ "mainTag": "main"
+}

@@ -1,0 +1,11 @@
+---
+// Design layer: tokens, global refinements and component styles. Rendered at the
+// end of <head> so it follows every Elementor/theme stylesheet in the cascade.
+import '../../styles/design-system/tokens.css';
+import '../../styles/design-system/enhance.css';
+import '../../styles/design-system/components.css';
+---
+<script is:inline>
+	// Motion is opt-in per visitor: set before first paint so revealed content never flashes.
+	if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('d-motion');
+</script>

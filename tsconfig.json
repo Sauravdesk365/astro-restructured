@@ -1,5 +1,16 @@
 {
   "extends": "astro/tsconfigs/strict",
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", "_reference", "public", "serverless", "_audit"]
+  "include": [
+    ".astro/types.d.ts",
+    "**/*"
+  ],
+  "exclude": [
+    "dist",
+    "_reference",
+    "public",
+    "serverless",
+    "src/content/**/*.js",
+    "_audit",
+    "_baseline"
+  ]
 }

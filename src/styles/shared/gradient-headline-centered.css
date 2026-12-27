@@ -1,0 +1,21 @@
+  
+  .gxA91pQ {
+      background: conic-gradient(
+        from 0deg,
+        #ff48c9 6%,
+        #9b23ea 54%,
+        #ff48c9 100%
+      );
+      background-position: 40% 40%;
+      background-size: 200%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline;
+    }
+
+  /* Specific class for centering the heading */
+  .centered-heading {
+    text-align: center; /* Center align the text */
+    margin: 0; /* Remove default margin to ensure proper centering */
+  }

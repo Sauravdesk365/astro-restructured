@@ -5,6 +5,7 @@ import { initWidgets } from './widgets';
 import { initSnippets } from './snippets';
 import { initAdTracking } from './ad-tracking';
 import { initMotion } from './motion';
+import { initIdlePrefetch } from './idle-prefetch';
 
 // Elementor tagged <body> with user-agent classes; some styles key off them.
 const ua = navigator.userAgent;
@@ -22,3 +23,4 @@ initWidgets();
 initSnippets();
 initAdTracking();
 initMotion();
+initIdlePrefetch();

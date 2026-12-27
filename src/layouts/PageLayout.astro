@@ -1,28 +1,34 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import Analytics from '../components/Analytics.astro';
-import SeoHead from '../components/SeoHead.astro';
-import Favicons from '../components/Favicons.astro';
-import ElementorTemplate from '../components/ElementorTemplate.astro';
-import DesignSystem from '../components/DesignSystem.astro';
-import HeroDemo from '../components/HeroDemo.astro';
-import ServiceLoop from '../components/ServiceLoop.astro';
-import { embedHints, splitEmbeds } from '../lib/design';
-import { pageBody } from '../lib/templates';
+import Analytics from '../components/analytics/Analytics.astro';
+import SeoHead from '../components/seo/SeoHead.astro';
+import Favicons from '../components/seo/Favicons.astro';
+import Header from '../components/header/Header.astro';
+import Footer from '../components/footer/Footer.astro';
+import Partial from '../components/Partial.astro';
+import DesignSystem from '../components/design-system/DesignSystem.astro';
+import { pageBody } from '../lib/partials';
+import { pageStyles } from '../lib/styles';
 
 interface Props {
   page: CollectionEntry<'pages'>['data'];
+  /** The page's JSON file; its markup, styles and scripts sit next to it. */
+  file: string;
 }
-const { page } = Astro.props;
-const body = pageBody(page.slug);
-// Embedded components (home hero demo, service loop) render in place of the markup they replace.
-const parts = splitEmbeds(page.slug, body);
-const hints = embedHints(page.slug, page.hints);
+const { page, file } = Astro.props;
 // Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
 const preview = process.env.PREVIEW === '1';
-const seo = preview
+// Every build is "noindex, nofollow" until the site goes live: build with INDEXABLE=1 to
+// keep the original Rank Math robots tags (index, follow) for the production cut-over.
+const noindex = preview || process.env.INDEXABLE !== '1';
+const seo = noindex
   ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
   : page.seo;
+const styles = pageStyles(page.styles);
+// Prefetches of images further down the page or in tabs wait until the page has loaded
+// (src/scripts/idle-prefetch.ts), so they never compete with the first render.
+const idlePrefetch = page.hints.filter((h) => /rel="prefetch"/.test(h));
+const hints = page.hints.filter((h) => !/rel="prefetch"/.test(h));
 ---
 <!doctype html>
 <html lang={seo.lang} dir={seo.dir} prefix="og: https://ogp.me/ns#">
@@ -32,28 +38,24 @@ const seo = preview
 		<Analytics />
 		<SeoHead seo={seo} schema={page.schema} />
 		<Fragment set:html={hints.join('\n')} />
-		{page.styles.map((href) => <link rel="stylesheet" href={href} media="all" />)}
-		{page.animations.map((href) => <link rel="stylesheet" href={href} media="all" />)}
+		{idlePrefetch.length > 0 && <template data-idle-prefetch set:html={idlePrefetch.join('\n')} />}
+		{styles.map(({ href }) => <link rel="stylesheet" href={href} media="all" />)}
 		<Favicons />
 		<Fragment set:html={page.headScripts.join('\n')} />
 		<DesignSystem />
 	</head>
 	<body class={page.bodyClass}>
-		{!preview && (
+		{!preview && !import.meta.env.DEV && (
 			<>
 				<!-- Google Tag Manager (noscript) -->
 				<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5THKF8Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- End Google Tag Manager (noscript) -->
 			</>
 		)}
-		{page.header && <ElementorTemplate name={page.header} current={page.current} />}
-		{parts.map((part) =>
-			'html' in part ? <Fragment set:html={part.html} />
-			: part.embed === 'hero-demo' ? <HeroDemo />
-			: <ServiceLoop variant={part.embed === 'loop-full' ? 'full' : part.embed === 'loop-compact' ? 'compact' : 'chips'} />
-		)}
-		{page.footer && <ElementorTemplate name={page.footer} current={page.current} />}
-		{page.popups.map((name) => <ElementorTemplate name={name} />)}
+		{page.header && <Header current={page.current} />}
+		<Fragment set:html={pageBody(file)} />
+		{page.footer && <Footer current={page.current} />}
+		{page.popups.map((name) => <Partial name={name} />)}
 		<script>
 			import '../scripts/site';
 		</script>

@@ -1,28 +1,65 @@
 # Architecture decisions and open dependencies
 
 ## Architecture
-- **Content model.** Each sitemap page is one entry of the `pages` content collection
-  (`src/content/pages/<slug>.json` + `<slug>.html`), rendered by one catch-all route
-  `src/pages/[...slug].astro` through `src/layouts/PageLayout.astro`. Page JSON holds SEO
-  (title, meta, canonical, hreflang, JSON-LD), the ordered stylesheet list, and which shared
-  templates the page uses.
-- **Shared templates.** Header (Elementor template 42115), footer (38995), popups (mega menus,
-  mobile menu, language switcher…) and reusable sections (testimonials, logos, CTAs) are
-  stored once in `src/templates/<type>-<id>.html` and referenced by name; pages contain
-  `<!--@template:name-->` placeholders. Variants (`.v2`…) exist only where the source differs
-  (translations, different responsive `sizes`). Active menu-item classes are stripped from the
-  shared header/footer and re-applied per page (`markCurrent`).
-- **Markup fidelity.** The rendered Elementor HTML is kept verbatim (class names, data
-  attributes) so the original CSS applies unchanged. WP Rocket artefacts are undone by the
-  importer: delayed scripts, lazy-image placeholders (→ native `loading="lazy"`), lazy
-  background CSS variables (→ real `url()`s), location-hash attributes.
-- **CSS.** Original stylesheets in the original cascade order, served locally:
-  `/css/elementor`, `/css/elementor-pro`, `/css/theme`, `/css/fonts`, `/css/inline`.
-  `dialog.min.css` (injected by Elementor JS when a popup opens) is linked up front.
-  Jetpack, emoji, WP Rocket and lazy-load styles are dropped.
-- **Media.** Images keep their `/wp-content/uploads/...` paths so image URLs (and image
-  search indexing) are unchanged. Plugin fonts/icons move to `/fonts/<owner>/`.
-- **JavaScript (no plugins).** `src/scripts/site.ts` is the only bundle:
+- **Content model.** Each sitemap page has a folder, grouped by site section as in the
+  navigation: `src/content/pages/<section>/<page>/` (e.g. `features/ai-agent`,
+  `company/pricing`; map in `scripts/migration/page-sections.mjs`) holding `<page>.json`
+  (SEO: title, meta, canonical, hreflang, JSON-LD; the ordered stylesheet list; partials used
+  — the `pages` content collection), `<page>.html` (markup), `<page>.css` (page styles) and
+  `<page>.js` (its inline scripts, put back in place at build time so they still run
+  inline). One catch-all route, `src/pages/[...slug].astro`, renders every page through
+  `src/layouts/PageLayout.astro`; the URL comes from the JSON `path`, not the folder.
+- **Components and partials.** Header and footer are components (`src/components/header`,
+  `src/components/footer`: `.astro` + markup `.html` + `.css`); the current page's menu item
+  gets its active classes at build time (`markCurrent`). Popups (mega menus, mobile menu,
+  language switcher, videos) and reusable sections (testimonials, logos, CTAs) live once in
+  `src/content/partials/{popups,sections}/<name>.html`, named by purpose; pages place
+  sections with `<!--@partial:sections/name-->`.
+- **Repeated inline CSS.** `<style>` blocks repeated across pages (sliders, buttons, the
+  feature bullet list, gradient headlines…) are `src/styles/shared/<name>.css`, placed with
+  `<!--@stylesheet:styles/shared/name-->`, which renders a `<link>` at that spot: same
+  position in the cascade, cached instead of repeated in every page. Repeated `style=""`
+  values are classes in `src/styles/global/utilities.css` (`text-navy`, `indent-40`,
+  `table-cell-bordered`…), written as `:where(.name){…!important}` and loaded first, which
+  matches an inline style's precedence exactly. SVG artwork internals, per-element custom
+  properties and script-animated properties stay inline. Variants (`-v2`…) exist only where the
+  source differs (translations, different responsive `sizes`). The markup stays in `.html`
+  files rendered with `set:html` because it contains inline scripts and styles whose braces
+  aren't valid Astro template syntax.
+- **Markup fidelity.** The rendered page-builder (Elementor) HTML is kept verbatim: its
+  `elementor-*` class names and data attributes are what the stylesheets and the client
+  runtime target, so they are not renamed; file, folder, component and code names are.
+  WP Rocket artefacts are undone by the importer: delayed scripts, lazy-image placeholders
+  (→ native `loading="lazy"`), lazy background CSS variables (→ real `url()`s).
+- **CSS.** The original stylesheets, under descriptive names in `src/styles` (`base/`,
+  `global/design-tokens.css`, `fonts/`, `icons/`, `framework/`, `pages/<slug>.css`,
+  `partials/…`) and next to the header/footer components. Each page lists its stylesheets
+  as style ids in cascade order; `src/lib/styles.ts` concatenates them in exactly that
+  order into two files, `/css/<content-hash>.css` (`src/pages/css/[bundle].css.ts`): a
+  shared chunk (the leading run of files that at least 10 pages start with: reset,
+  framework core, design tokens, fonts…; 7 distinct chunks, cached across pages) and the
+  page's remainder. Each page has 2 render-blocking stylesheets instead of ~40. The order
+  differs from page to page and the page-builder CSS depends on it, so files are split and
+  concatenated, never reordered or merged; a check confirmed that every page's two bundles,
+  in link order, equal its original stylesheets in order.
+  `dialog.css` (injected by Elementor JS when a popup opens) is included up front. Jetpack,
+  emoji, WP Rocket and lazy-load styles are dropped.
+- **Media.** Every image is served from `/images/…`: uploads in `/images/<year>/<month>/`
+  (previously `/wp-content/uploads/…`), favicons and app icons in `/images/favicons/`.
+  Byte-identical duplicates were merged (`scripts/assets/dedupe-images.mjs`). PNGs were converted to near-lossless WebP
+  (`scripts/assets/optimize-images.mjs`: no visible pixel change, 55% smaller) where that
+  saves at least 10%. Absolute `https://www.desk365.io/wp-content/uploads/…` URLs in SEO
+  metadata (Open Graph, JSON-LD, sitemap image entries) are unchanged; they are served by
+  WordPress, which keeps `/wp-content/*` for the blog (see docs/DEPLOYMENT.md).
+- **Fonts.** Self-hosted (`/fonts/google`, `/fonts/icons`); WOFF2 with WOFF fallback. The
+  Google Fonts `@import`s and links in page content are replaced by self-hosted copies of
+  exactly what Google serves for them (Roboto v51, `src/styles/fonts/google-roboto-*.css`)
+  at the same cascade positions, so typography is unchanged without third-party requests.
+- **Image prefetches.** Pages that warm up images further down or in tabs (home's feature
+  tabs, Teams integration…) declare them in `<template data-idle-prefetch>`; they are added
+  once the page has loaded and the browser is idle (`src/scripts/idle-prefetch.ts`), so they
+  never compete with the first render.
+- **JavaScript (no plugins).** `src/scripts/site.ts` is the only bundle (a deferred module, ~23 KB; the carousel code loads separately, only on pages with carousels):
   - `popups.ts` – Elementor Pro popups (same dialog wrapper markup, action links
     `#elementor-action:action=popup:open…`, ESC/background close, prevent-scroll).
   - `widgets/*` – sticky, video (YouTube on overlay click), counter, accordion/toggle,
@@ -31,7 +68,8 @@
     mobile menu, anchor scrolling, UTM capture, language grid, conversions, etc.
   - `ad-tracking.ts` – port of the theme's ad-tracking.js.
   - Page-specific inline scripts written by the site (e.g. rotating hero text) stay inline.
-- **Third-party tags kept:** Google Ads gtag + consent defaults, GTM, CookieYes CDN script,
+- **Third-party tags kept:** (production builds only: they are left out of the dev server and
+  preview builds, so local work doesn't send visits to analytics) Google Ads gtag + consent defaults, GTM, CookieYes CDN script,
   Zoho/Tally embeds. Jetpack stats (WordPress.com) dropped.
 - **URLs.** `trailingSlash: 'always'`, `build.format: 'directory'` → `/pricing/index.html`,
   identical to WordPress URLs. Links to in-scope pages are root-relative; links to pages
@@ -70,6 +108,11 @@
 - `scripts/verify/seo-check.mjs`: offline parity of title/meta/canonical/hreflang/JSON-LD/headings/
   alt text/links, and internal-link resolution.
 - `scripts/verify/layout-diff.mjs`: finds the first element whose box differs (debugging aid).
+- `scripts/verify/regression-compare.mjs`: the same capture method between two local builds
+  (no live traffic), every sitemap page plus the 404 page at 1920/1440/1024/768/390/320 px.
+  Used to prove a refactor changes nothing visible: a page/width that differs is
+  re-captured, and only a difference that reproduces counts (the sticky header's
+  scroll-shrink state occasionally lands differently between runs).
 
 ## Open dependencies / known gaps
 | # | Item | Impact | Proposed resolution |
@@ -81,6 +124,7 @@
 | 5 | Search forms (if any) used WordPress search `/?s=` | Site search | Point to the blog/WordPress host or a static search |
 | 6 | Three referenced images return 404 on the live site too (`Group-192.png`, `enhanced-2.png`, `sla-pause-2.png`) | Same broken images as today | Replace the references or upload the images |
 | 7 | Elementor form success/error messages use Elementor's defaults; custom messages configured in WordPress were not visible from the frontend | Partner form feedback text | Confirm the wording in the Elementor form settings |
+| 8 | `npm audit`: `domutils` ≤ 4.0.2 denial-of-service advisories (deeply nested HTML), via `cheerio` (verification/migration scripts) and Astro's `svgo` (SVG optimisation, not used by this site). No compatible fix yet: every `cheerio` release needs `domutils` 3, and overriding to 4 breaks its selector engine | Build-time only; the parsers read this project's own files, never visitor input | Update `cheerio` / `astro` when releases support `domutils` ≥ 4.1.2, then re-run `npm audit` |
 
 ## Environment notes
 - Node 22.24.0 (Homebrew `node@22`, rebuilt from source on 2026-12-21 because the bottle

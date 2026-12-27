@@ -1,6 +1,7 @@
 // Maps desk365.io (and c0.wp.com) asset URLs to the paths they are served from in
 // the Astro site, and records every asset that must be mirrored into public/.
-// Media keeps its /wp-content/uploads path (image URLs stay stable for SEO);
+// Used by the migration scripts; maps to the importer's legacy layout (restructure.mjs then
+// moves media to /images and CSS to src/styles). Media keeps its /wp-content/uploads path here;
 // plugin/theme/core assets move to neutral /css, /fonts and /assets folders.
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -19,9 +20,7 @@ function claim(local, remote) {
   return local;
 }
 
-// Map a remote asset URL to the path it is served from in the Astro site.
-// Media keeps its /wp-content/uploads path (image URLs stay stable for SEO);
-// plugin/theme/core assets move to neutral /css, /fonts and /assets folders.
+// Map a remote asset URL to its path in the importer's legacy layout (see the file header).
 export function localAsset(remote, baseUrl = ORIGIN) {
   let u;
   try {

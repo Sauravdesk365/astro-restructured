@@ -1,0 +1,27 @@
+  #desk365Changelog .d365-changelog-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 34px;
+    box-sizing: border-box;
+    padding: 0 8px;
+
+    color: #282C81;
+    background: #EBEDF8;
+
+    border: 1px solid #C4C7D8;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 400;
+    white-space: nowrap;
+
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease;
+  }
+

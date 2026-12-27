@@ -21,27 +21,51 @@ The full brief is in `docs/PROMPT.md`. Work autonomously until every page is Com
 - The live site is read-only reference. Never change it.
 - **Before any request to www.desk365.io, follow `.claude/skills/desk365-live-access`.**
 - **desk365.io WAF:** more than 25 404s or 403s per minute bans the IP. Only request URLs
-  that exist, throttle, and stop at the first 403/429 (see `scripts/import/fetch-assets.mjs`).
+  that exist, throttle, and stop at the first 403/429 (see `scripts/migration/fetch-assets.mjs`).
   Chrome is logged into WordPress, so the live site shows the admin bar there; automated
   comparisons use a separate anonymous headless browser.
+- Builds are `noindex, nofollow` by default; `npm run build:production` (INDEXABLE=1) restores
+  the live robots tags. Only the production cut-over uses it.
 - Verification needs `npm run build` then `npx astro preview --port 4322` (scripts default
   to http://localhost:4322). Don't rebuild while a visual run is in progress.
 
-## Pipeline
+## Layout
 ```
-_reference/urls.txt                   sitemap URLs
-_reference/html/*.html                raw snapshots (gitignored)   ← fetched once, throttled
-scripts/import/import-pages.mjs       snapshots → src/content/pages + src/templates + public/css/inline
-scripts/import/fetch-assets.mjs       mirrors CSS/fonts/media listed in _reference/assets.json → public/
-scripts/tracking/tracker.mjs          progress.json → PROGRESS.md
+src/content/pages/<section>/<page>/    <page>.json (SEO + config; `styles` = stylesheet ids in
+                                       cascade order), <page>.html, <page>.css, <page>.js
+src/content/partials/{popups,sections} shared markup, placed with <!--@partial:sections/name-->
+src/components/{header,footer}/        Header/Footer components: .astro + markup .html + .css
+src/styles/                            all other CSS (base, global, fonts, icons, framework, pages, partials)
+src/lib/styles.ts                      concatenates a page's stylesheets, in order, into 2 files under /css/
+src/styles/shared/, global/utilities.css  repeated inline CSS, as shared files and classes
+public/images/                         every image (WebP where smaller), public/fonts/ fonts
+```
+- **Follow `.claude/skills/desk365-site-conventions` for every page or design change**
+  (folder structure, human-readable naming, CSS, images, verification).
+- Never reorder a page's `styles` list or merge/minify CSS: the page-builder CSS depends on
+  load order, which differs per page.
+- After changing images: `npm run assets:optimize-images`, then `npm run build && npm run assets:unused`.
+- Visual regression without live traffic: `npm run verify:regression -- capture <url> <name>`
+  for two builds, then `... compare <a> <b>`.
+
+## Migration pipeline (one-off, done)
+```
+_reference/urls.txt, _reference/html/*.html    sitemap URLs and raw snapshots (gitignored)
+scripts/migration/import-pages.mjs             snapshots → legacy layout (src/content/pages, src/templates, public/css)
+scripts/migration/fetch-assets.mjs             mirrors CSS/fonts/media → public/ (throttled, WAF-safe)
+scripts/migration/restructure.mjs              legacy layout → project layout
+scripts/migration/organize-pages.mjs           pages → section/page folders (page-sections.mjs)
+```
+Content has been edited by hand since: don't re-run the importer over this tree.
+
+## Verification
+```
 scripts/verify/visual-compare.mjs     screenshot diff live vs local (anonymous, analytics blocked)
+scripts/verify/regression-compare.mjs screenshot diff between two local builds
 scripts/verify/functional-check.mjs   interactive checks on the local build
 scripts/verify/seo-check.mjs          offline SEO/content parity vs snapshots
 scripts/tracking/triage.mjs [--apply] reports → per-device verdicts → progress.json
 ```
-Re-running the importer is safe and idempotent; hand edits belong in `src/scripts`,
-`src/components`, `src/layouts`, never in generated `src/content/pages` / `src/templates`
-(fix the importer instead).
 
 ## Commands
 - `npm run dev` (Astro dev server on :4321), `npm run build`, `npm run preview`

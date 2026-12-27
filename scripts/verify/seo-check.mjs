@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
 import { addTrailingSlash } from '../lib/assets.mjs';
+import { missingOnLive } from '../lib/paths.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '../..');
 const DIST = path.join(ROOT, 'dist');
@@ -60,7 +61,7 @@ const links = ($) => content($).find('a[href]').map((_, el) => normHref($(el).at
 // Paths served outside this project (blog on WordPress, see docs/DECISIONS.md #4) and
 // assets that are also missing on the live site.
 const OUT_OF_SCOPE = /^\/blog(\/|$)/;
-const missingOnLive = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, '_reference/missing-assets.json'), 'utf8'))));
+const knownMissing = missingOnLive();
 
 function diffList(a, b) {
   const count = (arr) => arr.reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map());
@@ -73,7 +74,7 @@ function diffList(a, b) {
 
 function resolves(href) {
   const p = decodeURIComponent(href.trim().split('#')[0].split('?')[0]);
-  if (OUT_OF_SCOPE.test(p) || missingOnLive.has(p)) return true;
+  if (OUT_OF_SCOPE.test(p) || knownMissing.has(p)) return true;
   if (!p.startsWith('/') || p.startsWith('//')) return true;
   const file = path.join(DIST, p);
   return fs.existsSync(p.endsWith('/') ? path.join(file, 'index.html') : file) || fs.existsSync(path.join(file, 'index.html'));
@@ -98,6 +99,9 @@ for (const url of urls) {
   if (norm(a('title').text()) !== norm(b('title').text())) problems.title = [a('title').text(), b('title').text()];
   const ma = metas(a);
   const mb = metas(b);
+  // Pre-launch builds are deliberately "noindex, nofollow" (see PageLayout.astro); robots
+  // parity with the live site is checked on an INDEXABLE=1 build.
+  if (mb.robots?.join() === 'noindex, nofollow') delete ma.robots, delete mb.robots;
   for (const k of new Set([...Object.keys(ma), ...Object.keys(mb)])) {
     if (JSON.stringify(ma[k]) !== JSON.stringify(mb[k])) (problems.meta ??= {})[k] = [ma[k], mb[k]];
   }
