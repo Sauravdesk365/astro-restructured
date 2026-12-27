@@ -163,3 +163,6 @@ the phone menu. The homepage checks assert each size at 1920, 1280 and 390 and e
 **Service loop diagram** (user request): same size as on the current website (360px ring, was 500px) with its 16px labels and 17px
 text; medium weight and the page's heading and text colours instead of bold and grey; the AI gradient in the centre; the inactive
 side at 75% (was 60%). Phone: ring unchanged, card titles 18 and text 16. The animation is unchanged.
+
+**Comparison table** (user request): narrower, with the same width as the product demo and the current website's table (1120px at
+1920, was 1520; about 1040px at 1440, was 1153), so the columns are closer together and both blocks share their left and right edges.

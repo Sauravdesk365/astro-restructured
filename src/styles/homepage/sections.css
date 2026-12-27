@@ -44,8 +44,10 @@
 .hero__actions { display: flex; align-items: center; justify-content: center; gap: 32px; margin-top: calc(6px + 10 * var(--fluid-unit)); }
 .hero__note { font-size: 14px; line-height: 21px; }
 
-/* 1120px at 1920, about 1040px at 1440; the small labels in the screens are set larger so they stay readable */
-.product-demo { max-width: calc(866px + 254 * var(--fluid-unit)); margin: calc(20px + 76 * var(--fluid-unit)) auto 0; }
+/* the demo and the comparison table share one width: 1120px at 1920, about 1040px at 1440 */
+.hero, .comparison { --block-width: calc(866px + 254 * var(--fluid-unit)); }
+/* the small labels in the screens are set larger so they stay readable at this width */
+.product-demo { max-width: var(--block-width); margin: calc(20px + 76 * var(--fluid-unit)) auto 0; }
 .product-demo__stage--desktop { overflow: hidden; border-radius: calc(8px + 6 * var(--fluid-unit)); background: #f0f1f5; box-shadow: 0 0 0 1px #d9dcea, var(--shadow-sau); }
 .product-demo__stage--mobile { display: none; overflow: hidden; border-radius: 22px; background: var(--color-surface-soft); }
 .product-demo__screen { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 0.3s ease-out, visibility 0s 0.3s; }
@@ -263,7 +265,7 @@
 
 /* ---------- Comparison ---------- */
 .comparison { padding-block: calc(40px + 40 * var(--fluid-unit)) calc(40px + 120 * var(--fluid-unit)); }
-.comparison__box { margin-top: calc(22px + 58 * var(--fluid-unit)); }
+.comparison__box { max-width: var(--block-width); margin: calc(22px + 58 * var(--fluid-unit)) auto 0; }
 .comparison__wrap { position: relative; }
 .comparison__table { position: relative; width: 100%; table-layout: fixed; border-collapse: collapse; }
 .comparison__table :is(td, th) { padding: 8px; text-align: center; vertical-align: middle; }

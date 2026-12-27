@@ -88,6 +88,8 @@ parts.push(async () => { // ---- Figma type sizes, AI gradient, footer underline
     const p = await open(w, 900);
     for (const [s, v] of Object.entries(want)) if (v[i]) ok(`${s} is ${v[i]}px at ${w}`, Math.abs(await size(p, s) - v[i]) < 0.1, await size(p, s));
     if (w >= 900) {
+      const edges = await p.evaluate(() => ['[data-demo-stage="desktop"]', '.comparison__table'].map((s) => { const r = document.querySelector(s).getBoundingClientRect(); return [Math.round(r.left), Math.round(r.right)].join('-'); }));
+      ok(`comparison table lines up with the demo at ${w}`, edges[0] === edges[1], edges);
       const demo = await p.evaluate(() => { const st = document.querySelector('[data-demo-stage="desktop"]'), sizes = []; const walk = document.createTreeWalker(st, NodeFilter.SHOW_TEXT); let n; while ((n = walk.nextNode())) { const e = n.parentElement; let box = e; while (box.offsetWidth < 200 && box !== st) box = box.parentElement; if (n.textContent.trim() && e.offsetWidth) sizes.push([parseFloat(getComputedStyle(e).fontSize) * box.getBoundingClientRect().width / box.offsetWidth, n.textContent.trim().slice(0, 20)]); } sizes.sort((a, b) => a[0] - b[0]); return { width: st.offsetWidth, small: sizes.filter((s) => s[1] !== '1')[0] }; });
       ok(`demo is ${w === 1920 ? 1120 : 1014}px wide at ${w}`, Math.abs(demo.width - (w === 1920 ? 1120 : 1014)) <= 1, demo.width); ok(`demo text stays readable at ${w}`, demo.small[0] >= (w === 1920 ? 11.9 : 10.7), demo.small);
     }

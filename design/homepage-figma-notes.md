@@ -54,6 +54,7 @@ Weights stay as designed. No counterpart on the current site, so chosen to match
 "AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
 Menu icons: 36px tiles (32px in the phone menu), components "Home / Menu icon / …", from "Lighter BG Icons Sets" (10693:251),
 files in `public/images/homepage/menu/`, set per item in `src/data/homepage-navigation.ts`.
+Comparison table: 1120px wide at 1920, the same as the product demo (label column 325, three columns of 265).
 Effects: Card = 0 16 48 -8 #3F51B51A + 0 2 6 0 #3F51B50F; Live card = 0 2 8 #d6d7f2.
 Desktop side padding 200 (content 1520).
 
