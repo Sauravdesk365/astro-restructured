@@ -43,7 +43,8 @@
   /* effects */
   --shadow-card: 0 16px 48px -8px rgb(63 81 181 / 0.1), 0 2px 6px rgb(63 81 181 / 0.06);
   --shadow-live: 0 2px 8px var(--color-card-shadow);
-  --shadow-sau: 0 0 4px 1px rgb(0 0 0 / 0.25);
+  /* every box: the current website's hairline and soft lavender shadow */
+  --shadow-box: 0 0 0 1px var(--color-border), var(--shadow-live);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* fluid values interpolate from a 390px viewport (mobile frame) to 1920px (desktop frame) */

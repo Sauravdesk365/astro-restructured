@@ -1,5 +1,5 @@
 // Everything on the page that advances by itself: banner, headline words, logo pages, service loop,
-// AI slides, quotes and the Microsoft hub. All of it runs only while on screen, stops for reduced
+// AI slides, reviews and the Microsoft hub. All of it runs only while on screen, stops for reduced
 // motion, and holds while the visitor hovers or has keyboard focus inside.
 import { $, $$, OUT, INOUT, reduced, Timer, whileVisible } from './animation-engine';
 
@@ -120,18 +120,42 @@ function ai() {
   const root = $('[data-ai-carousel]');
   if (!root) return;
   const slides = $$('[data-ai-slide]', root), mobile = $$('[data-ai-mobile-slide]', root), caps = $$('[data-ai-caption]', root);
-  const go = cycle({ root, dots: $$('[data-dot]', root), count: slides.length, hold: 5800, show: (i) => {
+  cycle({ root, dots: $$('[data-dot]', root), count: slides.length, hold: 5800, show: (i) => {
     slides.forEach((s, k) => { const d = (k - i + slides.length) % slides.length; s.dataset.pos = d === slides.length - 1 ? '-1' : String(d); });
     pick(mobile, i); pick(caps, i);
   } });
-  slides.forEach((s, k) => s.addEventListener('click', () => go(k)));
 }
 
-function quotes() {
-  const root = $('[data-quotes]');
+/** Customer reviews: pages of two (one on phones) that advance by themselves and can be swiped. */
+function reviews() {
+  const root = $('[data-reviews]');
   if (!root) return;
-  const items = $$('[data-quote]', root);
-  cycle({ root, dots: $$('[data-dot]', root), count: items.length, hold: matchMedia('(max-width: 899px)').matches ? 5000 : 6000, show: (i) => pick(items, i) });
+  const view = $('[data-reviews-view]', root)!, cards = $$('[data-review]', root), bar = $('[data-reviews-progress]', root)!;
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft, per = () => Math.max(1, Math.round(view.clientWidth / step()));
+  const at = () => Math.round(view.scrollLeft / step());
+  const paint = () => { bar.style.transform = `scaleX(${Math.min(1, (at() + per()) / cards.length)})`; };
+  const timer = new Timer();
+  let visible = false, held = false, touched = false;
+  const sync = () => (visible && !held && !touched && !reduced.matches ? timer.resume() : timer.pause());
+  const arm = () => { timer.start(7000, () => go(1)); sync(); };
+  const go = (dir: number) => {
+    const last = cards.length - per(), i = at();
+    const to = dir > 0 ? (i >= last ? 0 : Math.min(last, i + per())) : (i <= 0 ? last : Math.max(0, i - per()));
+    view.scrollTo({ left: to * step(), behavior: reduced.matches ? 'auto' : 'smooth' });
+    arm();
+  };
+  $('[data-reviews-prev]', root)!.addEventListener('click', () => go(-1));
+  $('[data-reviews-next]', root)!.addEventListener('click', () => go(1));
+  view.addEventListener('scroll', paint, { passive: true });
+  root.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { held = true; sync(); } });
+  root.addEventListener('pointerleave', () => { held = false; sync(); });
+  root.addEventListener('focusin', (e) => { if ((e.target as Element).matches(':focus-visible')) { held = true; sync(); } });
+  root.addEventListener('focusout', () => { held = false; sync(); });
+  view.addEventListener('touchstart', () => { touched = true; sync(); }, { passive: true }); // someone reading at their own pace
+  reduced.addEventListener('change', sync);
+  new ResizeObserver(paint).observe(view);
+  arm(); timer.pause();
+  whileVisible(root, (v) => { visible = v; sync(); });
 }
 
 function hub() {
@@ -153,4 +177,4 @@ function hub() {
   apps.forEach((a, k) => a.addEventListener('click', () => go(k)));
 }
 
-export function initRotators() { banner(); headline(); logos(); loop(); ai(); quotes(); hub(); }
+export function initRotators() { banner(); headline(); logos(); loop(); ai(); reviews(); hub(); }

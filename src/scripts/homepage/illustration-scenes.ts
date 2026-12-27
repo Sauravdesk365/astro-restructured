@@ -93,18 +93,18 @@ function touchpoints() {
   }), 0);
 }
 
+/** The apps are grey until the plug is in, then take on their colours one after another along the cable. */
 function plug() {
+  const TOTAL = 10600, OFF = 9600, order = ['Copilot', 'Jira', 'Power Automate', 'Teams', 'Power BI', 'Asana', 'Entra ID', 'Intune'];
   for (const root of $$('[data-plug]')) {
     const k = root.dataset.plug === 'm' ? 0.45 : 1, px = (n: number) => `${(n * k).toFixed(2)}px`;
-    const cable = (n: string, x: number, y: number): Track => [`[data-layer="${n}"]`, [[1000, { transform: `translate(${px(x)}, ${px(y)})`, easing: 'cubic-bezier(0.5, 0, 0.2, 1.25)' }], [1700, { transform: 'none' }], [8100, { transform: 'none', easing: INOUT }], [8900, { transform: `translate(${px(x)}, ${px(y)})` }]]];
-    const app = (names: string[], t: number): Track[] => names.map((n, j): Track => {
-      const f = (j % 2 ? 1 : -1) * 5;
-      return [`[data-layer="App / ${n}"]`, [[t, { opacity: 0.28, transform: `translateY(${px(14)})`, easing: OUT }], [t + 550, { opacity: 1, transform: 'none' }], [3900, { opacity: 1, transform: 'none', easing: 'ease-in-out' }], [5500, { opacity: 1, transform: `translateY(${px(f)})`, easing: 'ease-in-out' }], [7300, { opacity: 1, transform: `translateY(${px(-f)})`, easing: 'ease-in-out' }], [8100, { opacity: 1, transform: 'none', easing: INOUT }], [8900, { opacity: 0.28, transform: `translateY(${px(14)})` }]]];
+    const cable = (n: string, x: number, y: number): Track => [`[data-layer="${n}"]`, [[1000, { transform: `translate(${px(x)}, ${px(y)})`, easing: 'cubic-bezier(0.5, 0, 0.2, 1.25)' }], [1700, { transform: 'none' }], [OFF, { transform: 'none', easing: INOUT }], [OFF + 800, { transform: `translate(${px(x)}, ${px(y)})` }]]];
+    const grey = { opacity: 0.6, filter: 'grayscale(1)' }, lit = { opacity: 1, filter: 'grayscale(0)' };
+    const apps = order.map((n, i): Track => {
+      const t = 1750 + i * 320, f = (i % 2 ? 1 : -1) * 5;
+      return [`[data-layer="App / ${n}"]`, [[t, { ...grey, transform: 'none', easing: 'ease-in-out' }], [t + 1100, { ...lit, transform: 'none' }], [5400, { ...lit, transform: 'none', easing: 'ease-in-out' }], [6800, { ...lit, transform: `translateY(${px(f)})`, easing: 'ease-in-out' }], [8300, { ...lit, transform: `translateY(${px(-f)})`, easing: 'ease-in-out' }], [OFF, { ...lit, transform: 'none', easing: INOUT }], [OFF + 800, { ...grey, transform: 'none' }]]];
     });
-    looping(root, 8900, [
-      cable('Black plug and cable', 30, -10), cable('Desk365 plug and cable', -14, 5),
-      ...app(['Teams', 'Jira', 'Copilot'], 1850), ...app(['Power BI', 'Entra ID', 'Power Automate'], 2450), ...app(['Intune', 'Asana'], 3050),
-    ], 3900);
+    looping(root, TOTAL, [cable('Black plug and cable', 30, -10), cable('Desk365 plug and cable', -14, 5), ...apps], 5400);
   }
 }
 

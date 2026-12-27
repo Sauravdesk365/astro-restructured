@@ -1,23 +1,52 @@
 ---
-// Testimonials (12435:5437 / 12560:26166).
-import ScaledArtboard from './ScaledArtboard.astro';
-import Waves from './illustrations/TestimonialWaves.astro';
-const I = '/images/homepage/icons';
-const quotes = [
-	['Truly an outstanding product with a knowledgeable, prompt and courteous staff.', 'Ryan Geiler', 'IT Director, Community Medical Center'],
-	['They really make you feel they are part of your team.', 'Jeroen H', 'Scientist, Sensortechnologies'],
-	['Desk365 has got all the right ingredients that a Helpdesk solution needs under its belt.', 'Jugal Piplani', 'Technical Solutions Manager, Gapcloud'],
+// Customer reviews: content and behaviour of the current website, in the homepage's type and colours.
+const I = '/images/homepage/icons', L = '/images/homepage/testimonials';
+interface Review { title: string; text: string; name: string; role: string; logo?: [file: string, alt: string, w: number, h: number]; industry?: string }
+const reviews: Review[] = [
+	{ title: 'Desk365 has got all the right ingredients that a Helpdesk solution needs under its belt.', text: 'Desk365 has got all the right ingredients that a Helpdesk solution needs under its belt. We use them to manage support for our inhouse & partner product portfolios, custom developments and change management requests. They are constantly innovating and bringing great features at a rapid pace. Apart from the great product itself, they have a fantastic customer support team that is always there to support you and get the features that you want to be implemented in the Helpdesk.', name: 'Jugal Piplani', role: 'Technical Solutions Manager, Gapcloud', logo: ['gapcloud', 'Gapcloud', 51, 38] },
+	{ title: 'Highly Recommend.', text: 'Desk365 has absolutely improved our ability to process internal/external requests. I needed a software solution that could be easily implemented for a reasonable price point and Desk365 delivered. I have been very impressed with the responsiveness of the Desk365 team and their assistance in configuring the software to fit our needs. Highly Recommend.', name: 'Jessica Harrison', role: 'Sr. Associate, Christopher Consultants, Ltd.', logo: ['christopher-consultants', 'Christopher Consultants', 111, 46] },
+	{ title: 'They really make you feel they are part of your team.', text: 'Desk365 does what you expect from a much more expensive ticket system. The best thing however is the customer support. All questions about the software are answered quickly and completely and suggestions for improvement are treated seriously. They really make you feel they are part of your team.', name: 'Jeroen H', role: 'Scientist, Sensortechnologies', industry: 'Biotechnology' },
+	{ title: 'A very good system all round.', text: 'After testing many other helpdesk solutions, we have been utilizing Desk365 for 10 months and have been hugely impressed with its ease of use, speed and simplicity. Everything we need to provide excellent customer support via email (our primary support channel) is available in one place, updates on new features are regular and concise and any requests for new features are reviewed and implemented quickly. A very good system all round.', name: 'Andy Roberts', role: 'Network & Communications Support Specialist, CSG', logo: ['csg', 'CSG', 66, 34] },
+	{ title: 'Truly an outstanding product with a knowledgeable, prompt and courteous staff.', text: 'We heavily utilize Teams and other Microsoft 365 products and with Desk365’s easy and tight integration with Office 365, it was a natural fit. Our adoption was seamless and we now have a much (much) higher use of the ticket system by end users—instead of the office visit ticket or phone call. With the ability for users to make a ticket in Teams, email or the portal at a click of a button—users naturally gravitate to actual ticket creation. Truly an outstanding product with a knowledgeable, prompt and courteous staff.', name: 'Ryan Geiler', role: 'IT Director, Community Medical Center', logo: ['community-medical-center', 'Community Medical Center', 120, 29] },
+	{ title: 'The Helpdesk system everyone should know about', text: 'Performance, Support, Easy-to-use. The Performance is incredible – one of the fastest Helpdesk systems I have ever worked with. The Support is just amazing. Any inquiries will be answered quickly and professionally. Easy-to-use: almost no one, from our ~100 employees, needed any training. It’s self-explanatory.', name: 'Mirko B', role: 'System & Network Administrator', industry: 'Oil and energy' },
+	{ title: 'Desk365 has plenty of features which we love to use.', text: 'Desk365 has plenty of features which we love to use. With other tools, we tried, there was always a learning curve. Not with Desk365, simple and fast. The email ticketing module is very intuitive to set up and use. The integration with Microsoft Teams was a big selling point to us. We can work on Tickets within MS Teams, even the customers Tenant can be integrated. Very fast way to communicate with the customers. The standard SLA and the option to set different, special SLAs to some customers make it easy to keep up with all the tickets.', name: 'Jan Schwärzel', role: 'CTO, ComSet AG', logo: ['comset-ag', 'ComSet AG', 82, 36] },
+	{ title: 'Teams integration is fantastic!', text: 'Teams integration is fantastic and has improved user interaction by at least 500%. Tech team is notified in Teams when tickets come in. Users see tech questions and comments in their teams. Automation features are great. Knowledgebase is more than adequate and search functions work well.', name: 'Lonny L', role: 'IT Manager', industry: 'Farming' },
 ];
 const badges = [['g2-easiest.svg', 'G2 Easiest To Do Business With, Spring 2026'], ['g2-support.svg', 'G2 Best Support, Mid-Market, Spring 2026'], ['g2-performer.svg', 'G2 High Performer, Spring 2026'], ['g2-love.webp', 'G2 Users Love Us']];
 ---
-<section class="testimonials" aria-label="What customers say">
-	<ScaledArtboard w={1920} h={480} class="testimonials__waves only-desktop" aria-hidden="true"><Waves /></ScaledArtboard>
-	<div class="testimonials__inner" data-quotes role="group" aria-roledescription="carousel" aria-label="Customer quotes">
-		<div class="crossfade" aria-live="polite">{quotes.map(([q, n, r], i) => <figure class:list={['crossfade__item testimonial', { 'is-on': i === 0 }]} data-quote><blockquote>“{q}”</blockquote><figcaption><strong>{n}</strong><span>{r}</span></figcaption></figure>)}</div>
-		<div class="carousel-dots">{quotes.map(([, n], i) => <button type="button" class:list={['carousel-dots__button', { 'is-active': i === 0 }]} data-dot aria-label={`Show quote from ${n}`} aria-current={i === 0 ? 'true' : undefined}><i></i></button>)}</div>
+<section class="testimonials homepage-container" aria-labelledby="reviews-title">
+	<div class="homepage-section-heading" data-reveal>
+		<h2 class="homepage-heading-2" id="reviews-title">Don’t just take our word for it, see why our customers choose us!</h2>
+		<p class="homepage-body-medium section-subtitle">Hear from real people who have experienced the difference.</p>
 	</div>
-	<div class="review-badges">
-		<p>Trusted by industry reviewers</p>
+	<div class="reviews" data-reviews role="group" aria-roledescription="carousel" aria-label="Customer reviews">
+		<div class="reviews__view" data-reviews-view tabindex="0" aria-label="Customer reviews, scrollable">
+			<ul class="reviews__track">
+				{reviews.map((r) => (
+					<li class="review" data-review>
+						<span class="review__quote" aria-hidden="true"><img src={`${I}/quote.svg`} alt="" width="31" height="24" loading="lazy" /></span>
+						<figure class="review__card">
+							<blockquote class="review__body"><h3 class="review__title">“{r.title}”</h3><p class="homepage-body-small">{r.text}</p></blockquote>
+							<figcaption class="review__footer">
+								<span><strong>{r.name}</strong><span class="review__role">{r.role}</span></span>
+								{r.logo ? <img src={`${L}/${r.logo[0]}.webp`} alt={r.logo[1]} width={r.logo[2]} height={r.logo[3]} loading="lazy" /> : <span class="review__industry"><span class="review__role">Industry</span><strong>{r.industry}</strong></span>}
+							</figcaption>
+						</figure>
+					</li>
+				))}
+			</ul>
+		</div>
+		<div class="reviews__progress" aria-hidden="true"><i data-reviews-progress></i></div>
+		<div class="reviews__buttons">
+			<button type="button" class="round-arrow round-arrow--previous" data-reviews-prev aria-label="Previous reviews"><i aria-hidden="true"></i></button>
+			<button type="button" class="round-arrow round-arrow--next" data-reviews-next aria-label="Next reviews"><i aria-hidden="true"></i></button>
+		</div>
+	</div>
+	<div class="review-badges" data-reveal>
+		<div class="review-badges__copy">
+			<h3 class="homepage-heading-3"><img src={`${I}/reviewers.svg`} alt="" width="32" height="32" loading="lazy" />Trusted by industry reviewers</h3>
+			<p class="homepage-body-small">Desk365 is highly rated on platforms like G2 and Capterra, earning recognition for its innovation, ease of use, and support capabilities.</p>
+		</div>
 		<a class="review-badges__row" href="https://www.g2.com/products/desk365/reviews" target="_blank" rel="noopener" aria-label="Read Desk365 reviews on G2 (opens in a new tab)">
 			<img class="review-badges__caption" src={`${I}/capterra.webp`} alt="Capterra rating 4.9" width="139" height="45" loading="lazy" />
 			{badges.map(([s, a]) => <img src={`${I}/${s}`} alt={a} width="74" height="85" loading="lazy" />)}
