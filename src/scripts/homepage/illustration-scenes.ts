@@ -101,8 +101,8 @@ function plug() {
     const cable = (n: string, x: number, y: number): Track => [`[data-layer="${n}"]`, [[1000, { transform: `translate(${px(x)}, ${px(y)})`, easing: 'cubic-bezier(0.5, 0, 0.2, 1.25)' }], [1700, { transform: 'none' }], [OFF, { transform: 'none', easing: INOUT }], [OFF + 800, { transform: `translate(${px(x)}, ${px(y)})` }]]];
     const grey = { opacity: 0.6, filter: 'grayscale(1)' }, lit = { opacity: 1, filter: 'grayscale(0)' };
     const apps = order.map((n, i): Track => {
-      const t = 1750 + i * 320, f = (i % 2 ? 1 : -1) * 5;
-      return [`[data-layer="App / ${n}"]`, [[t, { ...grey, transform: 'none', easing: 'ease-in-out' }], [t + 1100, { ...lit, transform: 'none' }], [5400, { ...lit, transform: 'none', easing: 'ease-in-out' }], [6800, { ...lit, transform: `translateY(${px(f)})`, easing: 'ease-in-out' }], [8300, { ...lit, transform: `translateY(${px(-f)})`, easing: 'ease-in-out' }], [OFF, { ...lit, transform: 'none', easing: INOUT }], [OFF + 800, { ...grey, transform: 'none' }]]];
+      const t = 1720 + i * 110, f = (i % 2 ? 1 : -1) * 5;
+      return [`[data-layer="App / ${n}"]`, [[t, { ...grey, transform: 'none', easing: 'ease-in-out' }], [t + 420, { ...lit, transform: 'none' }], [5400, { ...lit, transform: 'none', easing: 'ease-in-out' }], [6800, { ...lit, transform: `translateY(${px(f)})`, easing: 'ease-in-out' }], [8300, { ...lit, transform: `translateY(${px(-f)})`, easing: 'ease-in-out' }], [OFF, { ...lit, transform: 'none', easing: INOUT }], [OFF + 800, { ...grey, transform: 'none' }]]];
     });
     looping(root, TOTAL, [cable('Black plug and cable', 30, -10), cable('Desk365 plug and cable', -14, 5), ...apps], 5400);
   }

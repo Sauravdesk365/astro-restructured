@@ -383,9 +383,8 @@
 
 /* ---------- Security ---------- */
 .security { padding-block: calc(40px + 80 * var(--fluid-unit)) calc(40px + 56 * var(--fluid-unit)); background: var(--color-surface-tint); overflow: hidden; }
-.security__inner { padding-inline: calc(var(--gutter) - 32 * var(--fluid-unit)); display: grid; grid-template-columns: 684fr 836fr; gap: calc(24px + 40 * var(--fluid-unit)); align-items: center; }
-/* 680 of the 836px column: the rings are smaller, the seals and labels keep their size */
-@media (min-width: 900px) { .security__artwork { width: 81.34%; justify-self: center; } }
+.security__inner { padding-inline: var(--gutter); display: grid; grid-template-columns: 760fr 680fr; gap: calc(40px + 40 * var(--fluid-unit)); align-items: center; }
+/* same left and right edge as the other sections; the diagram is 680px wide at 1920 */
 .security__copy { display: flex; flex-direction: column; gap: calc(10px + 14 * var(--fluid-unit)); }
 @media (max-width: 899px) { .security__inner { display: flex; flex-direction: column; text-align: center; gap: 22px; } .security__copy { max-width: 560px; } .security__artwork { width: 100%; max-width: 420px; } .security__note { max-width: 420px; } }
 

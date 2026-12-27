@@ -114,3 +114,5 @@ buttons 16, the comparison table 16, notes under buttons 14, demo and artwork la
 - Footer background #26316d, the banner's blue, without gradient (desktop and phone). Language menu 15px, wide names on one line.
 - Demo, step 1: after the answer the AI Agent asks "Do you still want to create a ticket?", the customer types "Yes, create a ticket." and step 2 shows
   that ticket. The messages scroll inside the chat. The scene is 13s long (9.9s on phones). The chat is titled "Chat with AI Agent" everywhere.
+- Security: text and diagram sit on the same left and right edge as the other sections, 80px apart at 1920.
+- Integrations: all eight apps are coloured 1.2s after the plug is in.
