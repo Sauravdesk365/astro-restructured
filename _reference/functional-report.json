@@ -1,10 +1,6 @@
 {
  "home": {
-  "checks": {
-   "megaMenu": true,
-   "megaMenuCloses": true,
-   "mobileMenu": true
-  },
+  "checks": {},
   "errors": [],
   "preexisting": [],
   "pass": true

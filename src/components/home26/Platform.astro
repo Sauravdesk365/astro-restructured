@@ -1,0 +1,22 @@
+---
+// Workflow platform (12442:6696 / 12559:25161): animated service loop and capability pills.
+import Fit from './Fit.astro';
+import Loop from './art/Loop.astro';
+import MLoop from './art/MLoop.astro';
+const I = '/assets/home26/icons';
+const caps = [['ITSM', 'itsm', '/it-help-desk/'], ['Microsoft Teams Integration', 'teams', '/microsoft-teams-integration/'], ['Knowledge Base', 'kb', '/knowledge-base/'], ['Contact Management', 'contacts', '/contact-management/'], ['Security', 'security', '/security/'], ['Asset Management', 'assets', '/asset-management/'], ['Compliance', 'compliance', '/helpdesk-security/']];
+---
+<section class="platform h26-wrap" aria-labelledby="platform-title">
+	<div class="h26-head" data-reveal>
+		<h2 class="h26-h2" id="platform-title">Complete workflow platform that <br class="only-d" />all teams of your business can use</h2>
+		<p class="h26-body-m sec-sub">Desk365 brings everything Support, IT, HR, Finance, Ops and other teams need into one reliable platform so you can move faster without juggling tools.</p>
+	</div>
+	<div class="loop" data-loop data-state="0" role="img" aria-label="The Desk365 service loop: customer support, employee support, workflows and ticketing are unified with AI. Internal service: service your employees and automate business workflows across teams. External service: support customers and external stakeholders.">
+		<Fit w={1400} h={690} class="only-d" aria-hidden="true"><Loop /></Fit>
+		<Fit w={342} h={528} class="only-m" aria-hidden="true"><MLoop /></Fit>
+	</div>
+	<div class="capstrip">
+		<ul class="caps">{caps.map(([t, i, h]) => <li><a class="cap" href={h}><img src={`${I}/cap-${i}.svg`} alt="" width="32" height="32" loading="lazy" />{t}</a></li>)}</ul>
+		<ul class="caps caps--dup" aria-hidden="true">{caps.map(([t, i]) => <li><span class="cap"><img src={`${I}/cap-${i}.svg`} alt="" width="32" height="32" loading="lazy" />{t}</span></li>)}</ul>
+	</div>
+</section>

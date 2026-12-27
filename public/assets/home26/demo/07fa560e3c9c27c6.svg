@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="45.2176" height="27.1306" viewBox="0 0 45.2176 27.1306" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Toggle on">
+<rect width="45.2176" height="27.1306" rx="13.5653" fill="#3F51B5"/>
+<circle id="Knob" cx="31.6524" cy="13.5653" r="11.1353" fill="white"/>
+<g id="Check">
+<path id="Vector" d="M27.1164 13.8893L30.1944 16.9673L36.1884 10.6493" stroke-width="2.106" stroke-linecap="round" stroke-linejoin="round" stroke="#3F51B5"/>
+</g>
+</g>
+</svg>

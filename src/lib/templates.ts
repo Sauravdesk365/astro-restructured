@@ -1,5 +1,6 @@
 // Shared Elementor-built markup (header, footer, popups, reusable sections),
 // stored once in src/templates and referenced by name from page content.
+import { refineMarkup } from './design';
 const files = import.meta.glob<string>('/src/templates/*.html', { query: '?raw', import: 'default', eager: true });
 const pageBodies = import.meta.glob<string>('/src/content/pages/*.html', { query: '?raw', import: 'default', eager: true });
 
@@ -17,7 +18,7 @@ export function expandTemplates(html: string): string {
 export function pageBody(slug: string): string {
   const html = pageBodies[`/src/content/pages/${slug}.html`];
   if (html === undefined) throw new Error(`Missing page body: ${slug}`);
-  return expandTemplates(html);
+  return refineMarkup(expandTemplates(html));
 }
 
 export interface CurrentItem {

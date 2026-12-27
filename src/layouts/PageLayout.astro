@@ -4,12 +4,20 @@ import Analytics from '../components/Analytics.astro';
 import SeoHead from '../components/SeoHead.astro';
 import Favicons from '../components/Favicons.astro';
 import ElementorTemplate from '../components/ElementorTemplate.astro';
+import DesignSystem from '../components/DesignSystem.astro';
+import HeroDemo from '../components/HeroDemo.astro';
+import ServiceLoop from '../components/ServiceLoop.astro';
+import { embedHints, splitEmbeds } from '../lib/design';
 import { pageBody } from '../lib/templates';
 
 interface Props {
   page: CollectionEntry<'pages'>['data'];
 }
 const { page } = Astro.props;
+const body = pageBody(page.slug);
+// Embedded components (home hero demo, service loop) render in place of the markup they replace.
+const parts = splitEmbeds(page.slug, body);
+const hints = embedHints(page.slug, page.hints);
 // Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
 const preview = process.env.PREVIEW === '1';
 const seo = preview
@@ -23,11 +31,12 @@ const seo = preview
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<Analytics />
 		<SeoHead seo={seo} schema={page.schema} />
-		<Fragment set:html={page.hints.join('\n')} />
+		<Fragment set:html={hints.join('\n')} />
 		{page.styles.map((href) => <link rel="stylesheet" href={href} media="all" />)}
 		{page.animations.map((href) => <link rel="stylesheet" href={href} media="all" />)}
 		<Favicons />
 		<Fragment set:html={page.headScripts.join('\n')} />
+		<DesignSystem />
 	</head>
 	<body class={page.bodyClass}>
 		{!preview && (
@@ -38,7 +47,11 @@ const seo = preview
 			</>
 		)}
 		{page.header && <ElementorTemplate name={page.header} current={page.current} />}
-		<Fragment set:html={pageBody(page.slug)} />
+		{parts.map((part) =>
+			'html' in part ? <Fragment set:html={part.html} />
+			: part.embed === 'hero-demo' ? <HeroDemo />
+			: <ServiceLoop variant={part.embed === 'loop-full' ? 'full' : part.embed === 'loop-compact' ? 'compact' : 'chips'} />
+		)}
 		{page.footer && <ElementorTemplate name={page.footer} current={page.current} />}
 		{page.popups.map((name) => <ElementorTemplate name={name} />)}
 		<script>

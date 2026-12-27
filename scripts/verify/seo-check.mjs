@@ -14,6 +14,9 @@ const DIST = path.join(ROOT, 'dist');
 const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 const only = process.argv.slice(2);
+// Intentional differences from the design layer (e.g. the home hero image replaced by HeroDemo),
+// each with a reason; only the listed values are excused.
+const accepted = fs.existsSync(path.join(ROOT, 'design/seo-accepted.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'design/seo-accepted.json'), 'utf8')) : {};
 
 const norm = (t) => (t || '').replace(/\s+/g, ' ').trim();
 // Links compare on path: absolute desk365.io URLs and root-relative ones are equivalent.
@@ -78,6 +81,7 @@ function resolves(href) {
 
 const report = {};
 let failed = 0;
+let pinned; // PIN=<slug> records that page's current headings/alts/links as its approved set
 for (const url of urls) {
   const p = new URL(url).pathname;
   const slug = slugOf(p);
@@ -104,10 +108,15 @@ for (const url of urls) {
   if (h) problems.hreflang = h;
   const s = diffList(schema(a), schema(b));
   if (s) problems.schema = s;
-  if (JSON.stringify(headings(a)) !== JSON.stringify(headings(b))) problems.headings = diffList(headings(a), headings(b)) ?? 'order differs';
-  const al = diffList(alts(a), alts(b));
+  // A redesigned page ("replaced") is held to its own approved headings, alts and links instead of
+  // the snapshot's. Title, meta, canonical, hreflang and schema always compare with the snapshot.
+  const replaced = accepted[slug]?.replaced;
+  if (process.env.PIN === slug) pinned = { headings: headings(b), alt: alts(b), links: links(b) };
+  const wantHeadings = replaced?.headings ?? headings(a);
+  if (JSON.stringify(wantHeadings) !== JSON.stringify(headings(b))) problems.headings = diffList(wantHeadings, headings(b)) ?? 'order differs';
+  const al = diffList(replaced?.alt ?? alts(a).filter((x) => !(accepted[slug]?.alt ?? []).map(norm).includes(x)), alts(b));
   if (al) problems.alt = al;
-  const ln = diffList(links(a), links(b));
+  const ln = diffList(replaced?.links ?? links(a), links(b));
   if (ln) problems.links = ln;
   const broken = [...new Set(b('a[href], link[href], img[src], script[src]').map((_, el) => b(el).attr('href') || b(el).attr('src')).get())].filter((x) => !resolves(x));
   if (broken.length) problems.brokenInternal = broken.slice(0, 15);
@@ -117,6 +126,10 @@ for (const url of urls) {
   report[slug] = { pass, problems, outOfScopeLinks: external };
 }
 fs.writeFileSync(path.join(ROOT, '_reference/seo-report.json'), JSON.stringify(report, null, 1));
+if (pinned) {
+  accepted[process.env.PIN] = { ...accepted[process.env.PIN], replaced: pinned };
+  fs.writeFileSync(path.join(ROOT, 'design/seo-accepted.json'), JSON.stringify(accepted, null, 1) + '\n');
+}
 const total = Object.keys(report).length;
 console.log(`SEO/content parity: ${total - failed}/${total} pages pass`);
 for (const [slug, r] of Object.entries(report)) if (!r.pass) console.log(`  ${slug}: ${Object.keys(r.problems).join(', ')}`);

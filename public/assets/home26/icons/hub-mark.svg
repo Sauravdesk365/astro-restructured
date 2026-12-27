@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="79.7241" height="79.7241" viewBox="0 0 79.7241 79.7241" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Desk365" filter="url(#filter0_d_0_4016)">
+<rect x="5.86207" y="5.86207" width="68" height="68" rx="17.5862" fill="#3F51B5" shape-rendering="crispEdges"/>
+<path id="Logo mark" d="M40.8494 21.1034C50.6631 21.1034 58.6207 29.5031 58.6207 39.8621C58.6207 50.221 50.6631 58.6207 40.8494 58.6207H27.0272C23.7593 58.6207 21.1034 55.8173 21.1034 52.3678V46.1149H36.7536V54.4521H40.8494C48.4811 54.4521 54.6715 47.9179 54.6715 39.8621C54.6715 31.8063 48.4811 25.272 40.8494 25.272H36.7536V33.6092H21.1034V27.3563C21.1034 23.9068 23.7593 21.1034 27.0272 21.1034H40.8494Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_4016" x="0" y="0" width="79.7241" height="79.7241" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1.17241" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_4016"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.34483"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4016"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4016" result="shape"/>
+</filter>
+</defs>
+</svg>

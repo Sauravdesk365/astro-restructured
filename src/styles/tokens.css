@@ -1,0 +1,55 @@
+/* Desk365 design tokens — the single source for the design layer (src/styles/*).
+   Colours are the existing brand palette (Elementor kit 55 + the site's most used values);
+   nothing here introduces a new brand colour. */
+:root {
+  /* Brand */
+  --d-brand: #3f51b5;          /* primary blue — highlights, links, focus, interactive state */
+  --d-brand-600: #3445a3;
+  --d-brand-700: #282c81;      /* navy — headings, footer */
+  --d-brand-800: #26316d;
+  --d-brand-50: #f2f3f9;
+  --d-brand-100: #ebedf8;
+  --d-brand-200: #dfe2f9;
+  --d-brand-300: #ccd0e6;
+  --d-brand-400: #8d95c7;
+  --d-cta: #82b212;            /* existing conversion green — primary trial CTAs */
+  --d-cta-700: #567315;
+  --d-accent: #8e55b3;         /* AI purple, used sparingly */
+
+  /* Neutrals */
+  --d-ink: #292d34;
+  --d-text: #444963;
+  --d-muted: #6b7088;
+  --d-surface: #ffffff;
+  --d-surface-2: #f9faff;
+  --d-border: #e3e6f3;
+  --d-border-strong: #ccd0e6;
+  --d-border-brand: #b2b9e1;
+
+  /* Shape */
+  --d-radius-sm: 6px;
+  --d-radius-md: 8px;
+  --d-radius-lg: 14px;
+  --d-radius-xl: 20px;
+  --d-radius-pill: 999px;
+
+  /* Elevation — navy-tinted, soft */
+  --d-shadow-xs: 0 1px 2px rgb(40 44 129 / 0.04);
+  --d-shadow-sm: 0 1px 2px rgb(40 44 129 / 0.05), 0 4px 12px -4px rgb(40 44 129 / 0.08);
+  --d-shadow-md: 0 2px 4px rgb(40 44 129 / 0.04), 0 12px 28px -8px rgb(40 44 129 / 0.16);
+  --d-shadow-lg: 0 4px 8px rgb(40 44 129 / 0.04), 0 24px 48px -12px rgb(40 44 129 / 0.22);
+  --d-shadow-cta-rest: 0 1px 2px rgb(16 24 40 / 0.08), inset 0 1px 0 rgb(255 255 255 / 0.14);
+  --d-shadow-cta: 0 1px 2px rgb(16 24 40 / 0.08), 0 8px 20px -8px rgb(40 44 129 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.14);
+  --d-ring: 0 0 0 3px rgb(63 81 181 / 0.22);
+
+  /* Motion */
+  --d-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --d-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --d-dur-1: 0.12s;
+  --d-dur-2: 0.22s;
+  --d-dur-3: 0.5s;
+  --d-reveal-distance: 18px;
+
+  /* Layers */
+  --d-z-header: 1171;          /* matches the Elementor sticky header */
+}

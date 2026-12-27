@@ -1,5 +1,11 @@
 # Desk365 website → Astro migration
 
+> **This folder is the design-enhancement copy** (`desk365-astro-enhanced`, branch
+> `design-enhancement`; git pushes are disabled). The original project is `../desk365-astro`.
+> Design layer docs: `design/README.md`; tracker: `design/design-progress.json` → `DESIGN-PROGRESS.md`.
+> Design classes come from `scripts/design/classify-components.mjs`, which must run against the
+> frozen original build in `_baseline/dist` (served on :4400).
+
 Static Astro replica of every page in https://www.desk365.io/page-sitemap.xml (141 pages).
 The full brief is in `docs/PROMPT.md`. Work autonomously until every page is Completed in the tracker.
 

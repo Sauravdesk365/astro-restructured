@@ -11,3 +11,5 @@ dist-old/
 .env
 .env.*
 !.env.example
+_baseline/
+_audit/

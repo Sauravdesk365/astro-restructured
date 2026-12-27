@@ -1,0 +1,19 @@
+---
+// Security (12589:30635 / 12560:26254).
+import Fit from './Fit.astro';
+import Compliance from './art/Compliance.astro'; import MSeals from './art/MSeals.astro';
+---
+<section class="sec" aria-labelledby="sec-title">
+	<div class="h26-wrap sec__in">
+		<div class="sec__copy" data-reveal>
+			<h2 class="h26-h2" id="sec-title">Security, Safety and Compliance</h2>
+			<p class="h26-body-m">Keeping your data secure is our top priority. We follow stringent policies and controls that meet leading industry standards, with data centers in both the US and EU.</p>
+			<p class="h26-body-s only-d">HIPAA-ready controls on the Premium Plan. BAA on qualifying annual contracts.</p>
+		</div>
+		<a class="sec__art" href="/security/" aria-label="SOC 2 Type 2, GDPR compliant and HIPAA ready: read about Desk365 security">
+			<Fit w={836} h={520} class="only-d" aria-hidden="true"><Compliance /></Fit>
+			<div class="only-m sec__seals" aria-hidden="true"><MSeals /></div>
+		</a>
+		<p class="h26-caption only-m sec__note">HIPAA-ready controls on the Premium Plan. BAA on qualifying annual contracts.</p>
+	</div>
+</section>

@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="AI icon">
+<path id="AI Icon_Filled_Color" d="M9.92844 18.2547L5.78613 19.9284L4.11241 15.7861L0 14.0409L1.74527 9.92845L0.0715477 5.78616L4.21385 4.11241L5.95915 0L10.0716 1.7453L14.2139 0.0715815L15.8876 4.21388L20 5.95914L18.2547 10.0715L19.9285 14.2138L15.7862 15.8876L14.0408 20L9.92844 18.254V18.2547ZM9.93817 17.134L11.4465 13.5802L15.0003 15.0886L13.5538 11.5091L17.1333 10.0625L13.5795 8.55416L15.0879 5.00036L11.5084 6.44688L10.0618 2.86736L8.55346 6.42116L4.99965 4.9128L6.44618 8.49231L2.86666 9.93887L6.42046 11.4472L4.91209 15.001L8.49161 13.5545L9.93817 17.134Z" fill="url(#paint0_linear_0_793)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_793" x1="4.16667" y1="3.75" x2="15.8333" y2="15.8333" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF48C9"/>
+<stop offset="1" stop-color="#9B23EA"/>
+</linearGradient>
+</defs>
+</svg>

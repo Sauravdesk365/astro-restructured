@@ -1,0 +1,90 @@
+---
+// Header (Figma 12430:3569 desktop, 12559:24881 mobile). Dropdown contents are the site's
+// existing mega-menu entries (src/data/home26-nav.ts). Desktop: hover/focus/click panels.
+// Mobile (< 1080px): hamburger opens a full-height drawer with accordions.
+import { nav, languages, links } from '../../data/home26-nav';
+const A = '/assets/home26/header';
+---
+<header class="h26-header" data-header>
+	<div class="h26-header__bar h26-wrap">
+		<a class="h26-header__logo" href="/" aria-label="Desk365 home">
+			<img src={`${A}/logo.svg`} alt="Desk365" width="225" height="51" />
+		</a>
+		<nav class="h26-nav" aria-label="Main">
+			<ul class="h26-nav__list">
+				{nav.map((m, i) => (
+					<li class="h26-nav__item" data-nav-item>
+						{m.href ? (
+							<a class="h26-nav__link" href={m.href}>{m.label}</a>
+						) : (
+							<>
+								<button type="button" class="h26-nav__link" aria-expanded="false" aria-controls={`h26-menu-${i}`} data-nav-toggle>
+									{m.label}<span class="h26-nav__chev" aria-hidden="true"></span>
+								</button>
+								<div class:list={['h26-menu', `h26-menu--${m.groups!.length > 1 ? 'cols' : (m.groups![0].items.length > 6 ? 'grid' : 'list')}`]} id={`h26-menu-${i}`} data-nav-panel>
+									{m.groups!.map((g) => (
+										<div class="h26-menu__group">
+											{g.title && <p class="h26-menu__title">{g.title}</p>}
+											<ul class="h26-menu__items">
+												{g.items.map((it) => (
+													<li><a class="h26-menu__link" href={it.href}><span class="h26-menu__label">{it.label}</span>{it.desc && <span class="h26-menu__desc">{it.desc}</span>}</a></li>
+												))}
+											</ul>
+											{g.more && <a class="h26-btn h26-btn--link h26-btn--s h26-menu__more" href={g.more.href}>{g.more.label}<span class="h26-arrow" aria-hidden="true"></span></a>}
+										</div>
+									))}
+								</div>
+							</>
+						)}
+					</li>
+				))}
+			</ul>
+		</nav>
+		<div class="h26-header__actions">
+			<a class="h26-icon-btn" href={links.login} aria-label="Log in to Desk365"><img src={`${A}/person.svg`} alt="" width="24" height="24" /></a>
+			<div class="h26-lang" data-nav-item>
+				<button type="button" class="h26-icon-btn" aria-label="Language" aria-expanded="false" aria-controls="h26-lang" data-nav-toggle><img src={`${A}/language.svg`} alt="" width="24" height="24" /></button>
+				<div class="h26-menu h26-menu--lang" id="h26-lang" data-nav-panel>
+					<ul class="h26-menu__items">
+						{languages.map(([name, href], i) => <li><a class="h26-menu__lang" href={href} lang={['en','de','es','pt','es','pt-BR','fr','it','nl','pl','sv','ja','ko','zh'][i]} aria-current={i === 0 ? 'page' : undefined}>{name}</a></li>)}
+					</ul>
+				</div>
+			</div>
+			<a class="h26-btn h26-btn--s h26-btn--secondary" href={links.demo}>Book a demo</a>
+			<a class="h26-btn h26-btn--s" href={links.trial}>Free trial</a>
+		</div>
+		<button type="button" class="h26-burger" aria-label="Open menu" aria-expanded="false" aria-controls="h26-drawer" data-drawer-toggle>
+			<span></span><span></span><span></span>
+		</button>
+	</div>
+
+	<div class="h26-drawer" id="h26-drawer" data-drawer hidden>
+		<nav class="h26-drawer__nav" aria-label="Main (mobile)">
+			{nav.map((m) => m.href ? (
+				<a class="h26-drawer__link" href={m.href}>{m.label}</a>
+			) : (
+				<details class="h26-drawer__group">
+					<summary class="h26-drawer__link">{m.label}<span class="h26-nav__chev" aria-hidden="true"></span></summary>
+					{m.groups!.map((g) => (
+						<div class="h26-drawer__sub">
+							{g.title && <p class="h26-menu__title">{g.title}</p>}
+							{g.items.map((it) => <a class="h26-drawer__item" href={it.href}>{it.label}</a>)}
+							{g.more && <a class="h26-drawer__item h26-drawer__item--more" href={g.more.href}>{g.more.label}</a>}
+						</div>
+					))}
+				</details>
+			))}
+			<details class="h26-drawer__group">
+				<summary class="h26-drawer__link">Language<span class="h26-nav__chev" aria-hidden="true"></span></summary>
+				<div class="h26-drawer__sub h26-drawer__sub--langs">
+					{languages.map(([name, href]) => <a class="h26-drawer__item" href={href}>{name}</a>)}
+				</div>
+			</details>
+			<a class="h26-drawer__link" href={links.login}>Log in</a>
+		</nav>
+		<div class="h26-drawer__cta">
+			<a class="h26-btn" href={links.trial}>Start your free trial</a>
+			<a class="h26-btn h26-btn--secondary" href={links.demo}>Book a demo</a>
+		</div>
+	</div>
+</header>

@@ -1,0 +1,30 @@
+---
+// Comparison (12435:5237 / 12560:25909). One table: three columns on desktop, Freshdesk/Zendesk switch on mobile.
+import { links } from '../../data/home26-nav';
+const Y = true, N = false;
+const rows: [string, true | string, boolean | string, boolean | string][] = [
+	['Omni-channel ticketing', Y, Y, Y], ['Microsoft Teams native integration', Y, 'Add-on', '3rd party only'], ['AI Agent (no-code)', Y, 'Higher plans only', 'Add-on, costly'], ['AI Copilot for agents', Y, 'Add-on', 'Add-on'],
+	['IT Asset Management', Y, 'Separate product (Freshservice)', N], ['Change Management', Y, 'Separate product (Freshservice)', N], ['Knowledge base', Y, Y, Y], ['SLA Management', Y, 'Pro plans and above', 'Pro plans and above'],
+	['Setup time', 'Minutes', 'Hours to days', 'Days to weeks'], ['Dedicated support', 'Real humans, fast', 'Varies by plan', 'Varies by plan'], ['Most popular plan', '$22/agent/month', '$55/agent/month', '$115/agent/month'],
+];
+---
+<section class="cmp h26-wrap" aria-labelledby="cmp-title">
+	<div class="h26-head" data-reveal>
+		<h2 class="h26-h2" id="cmp-title">The cleaner alternative to Freshdesk &amp; Zendesk</h2>
+		<p class="h26-body-m sec-sub sec-sub--n">Get more features for less, and move from your existing tool to Desk365 with smooth data migration.</p>
+	</div>
+	<div class="cmp__box" data-cmp data-vs="0">
+		<div class="seg only-m" role="group" aria-label="Compare Desk365 with">{['vs Freshdesk', 'vs Zendesk'].map((t, i) => <button type="button" class:list={['seg__b', { 'is-active': i === 0 }]} data-cmp-btn aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div>
+		<div class="cmp__wrap" data-reveal>
+			<table class="cmp__t">
+				<thead><tr><td></td><th scope="col">Desk365</th><th scope="col" class="c-f">Freshdesk</th><th scope="col" class="c-z">Zendesk</th></tr></thead>
+				<tbody>
+					{rows.map(([l, ...cells]) => (
+						<tr><th scope="row">{l}</th>{cells.map((c, i) => <td class:list={[{ 'c-f': i === 1, 'c-z': i === 2 }]}>{typeof c === 'string' ? c.split(/(?<=\/)/).map((p, j) => <>{j > 0 && <wbr />}{p}</>) : <span class:list={['mark', { 'mark--no': !c }]}><i aria-hidden="true"></i><span class="sr-only">{c ? 'Included' : 'Not available'}</span></span>}</td>)}</tr>
+					))}
+				</tbody>
+			</table>
+			<div class="cmp__cta"><a class="h26-btn" href={links.trial}>Start your free trial</a><p>No credit card required</p></div>
+		</div>
+	</div>
+</section>

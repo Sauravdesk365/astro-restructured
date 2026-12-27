@@ -1,0 +1,263 @@
+/* Desk365 design layer — global refinements on top of the original Elementor styles.
+   Loaded after every Elementor/theme stylesheet (see src/components/DesignSystem.astro).
+   Elementor writes per-element rules with 4–5 class specificity; where this layer must win
+   it uses !important, scoped to the property being refined. Component-specific rules for
+   cards and buttons are generated into src/styles/generated/. */
+
+/* ---------- Base ---------- */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: rgb(63 81 181 / 0.12);
+}
+::selection {
+  background: var(--d-brand-200);
+  color: var(--d-brand-700);
+}
+/* Visible, consistent keyboard focus everywhere (Elementor removes outlines on buttons). */
+:where(a, button, [role='button'], input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--d-brand) !important;
+  outline-offset: 3px !important;
+}
+:where(input, select, textarea):focus-visible {
+  outline-offset: 0 !important;
+}
+
+/* ---------- Typography ---------- */
+:where(h1, h2, h3) {
+  text-wrap: balance;
+}
+:where(.elementor-widget-text-editor, .elementor-widget-html, .elementor-icon-box-description) p {
+  text-wrap: pretty;
+}
+:where(h1, h2):not([style*='letter-spacing']) {
+  letter-spacing: -0.018em;
+}
+:where(h3, h4) {
+  letter-spacing: -0.006em;
+}
+/* Mobile: near-desktop hero sizes made titles 4–5 lines tall. Only H1s measured above the cap
+   on the baseline are tagged d-h1-fit (classify-components.mjs), so this never enlarges a title. */
+@media (max-width: 767px) {
+  .d-h1-fit h1 {
+    font-size: min(34px, 8.8vw) !important;
+    line-height: 1.18 !important;
+  }
+  [data-elementor-type='wp-page'] h2 {
+    line-height: 1.25 !important;
+  }
+}
+
+/* Tablet: hero rows that wrapped at half width (or overflowed) stack full width instead
+   (rows tagged d-stack-tablet by classify-components.mjs). */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .d-stack-tablet > .elementor-container {
+    flex-wrap: wrap;
+  }
+  .d-stack-tablet > .elementor-container > .elementor-column {
+    width: 100% !important;
+  }
+}
+
+/* ---------- Links & text-style buttons ---------- */
+.elementor-button .elementor-button-icon,
+.elementor-button .elementor-button-icon svg {
+  transition: transform var(--d-dur-2) var(--d-ease-out);
+}
+@media (hover: hover) {
+  [data-elementor-type='wp-page'] .elementor-button:hover .elementor-button-icon:not([style*='transform']) {
+    transform: translateX(3px);
+  }
+}
+/* Sentence-case labels are produced at build time (src/lib/design.ts); stop CSS re-capitalising them. */
+.elementor-button {
+  text-transform: none !important;
+}
+
+/* ---------- Header ---------- */
+.main-header,
+.main-header-tab {
+  transition: background-color var(--d-dur-3) var(--d-ease), box-shadow var(--d-dur-3) var(--d-ease), backdrop-filter var(--d-dur-3) var(--d-ease) !important;
+}
+:is(.main-header, .main-header-tab).elementor-sticky--active.scrolled {
+  background-color: rgb(255 255 255 / 0.86) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
+  box-shadow: 0 1px 0 var(--d-border), 0 8px 24px -16px rgb(40 44 129 / 0.25);
+}
+/* Nav triggers: soft pill on hover/open instead of the abrupt inline square. */
+.main-header :is(.displaypopup, .showpopup, .displayteams, .customTriggerPopup, .ho) .elementor-button {
+  border-radius: var(--d-radius-md) !important;
+  transition: background-color var(--d-dur-2) var(--d-ease), color var(--d-dur-2) var(--d-ease) !important;
+}
+.main-header :is(.displaypopup, .showpopup, .displayteams, .customTriggerPopup, .ho) .elementor-button:hover {
+  background-color: var(--d-brand-50);
+}
+.main-header .elementor-button-icon {
+  transition: transform var(--d-dur-2) var(--d-ease-out);
+}
+
+/* ---------- Mega menus (hover popups opened from the header) ---------- */
+:is(#elementor-popup-modal-42123, #elementor-popup-modal-43016, #elementor-popup-modal-42132, #elementor-popup-modal-43020,
+  #elementor-popup-modal-42136, #elementor-popup-modal-46792, #elementor-popup-modal-66787) .dialog-widget-content {
+  border: 1px solid var(--d-border) !important;
+  border-radius: var(--d-radius-xl) !important;
+  box-shadow: var(--d-shadow-lg) !important;
+  overflow: hidden;
+  animation: d-menu-in 0.24s var(--d-ease-out) both !important;
+}
+@keyframes d-menu-in {
+  from { opacity: 0; transform: translateY(-6px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+/* Menu entries: tinted row on hover. */
+:is(#elementor-popup-modal-42123, #elementor-popup-modal-43016, #elementor-popup-modal-42132, #elementor-popup-modal-43020,
+  #elementor-popup-modal-42136, #elementor-popup-modal-46792) :is(.elementor-icon-box-wrapper, .elementor-icon-list-item > a) {
+  border-radius: var(--d-radius-md);
+  transition: background-color var(--d-dur-1) var(--d-ease), transform var(--d-dur-2) var(--d-ease-out);
+}
+/* Mobile/tablet menu slides in. */
+.mo-pop .dialog-widget-content,
+[id^='elementor-popup-modal-'].mo-pop .dialog-widget-content {
+  animation: d-sheet-in 0.3s var(--d-ease-out) both;
+}
+@keyframes d-sheet-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Hero backdrop ---------- */
+/* A quiet dot grid and brand glow behind the first section of every page. */
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child {
+  position: relative;
+}
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child::before,
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child::before {
+  inset: 0 0 -40px;
+  background-image: radial-gradient(circle at 1px 1px, rgb(63 81 181 / 0.14) 1px, transparent 1.4px);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 0%, #000 0%, transparent 72%);
+  mask-image: radial-gradient(ellipse 70% 80% at 50% 0%, #000 0%, transparent 72%);
+  opacity: 0.55;
+}
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child::after {
+  inset: -120px 0 0;
+  background:
+    radial-gradient(520px 280px at 82% 18%, rgb(63 81 181 / 0.09), transparent 70%),
+    radial-gradient(420px 240px at 12% 8%, rgb(142 85 179 / 0.06), transparent 70%);
+}
+[data-elementor-type='wp-page'] > .elementor-top-section:first-child > .elementor-container {
+  z-index: 1;
+}
+
+/* ---------- Media ---------- */
+/* Lazy images wrapped in a link (video thumbnails) sat in a 0-width inline-block until they
+   loaded, then pushed the page down (CLS). A block link lets width/height reserve the space. */
+.elementor-widget-image a:has(> img[loading='lazy'][width][height]) {
+  display: block;
+}
+
+/* ---------- Forms ---------- */
+:is(.elementor-field-textual, .elementor-form input[type='text'], .elementor-form input[type='email'], .elementor-form input[type='tel'],
+  .elementor-form textarea, .elementor-form select) {
+  border-radius: var(--d-radius-md) !important;
+  transition: border-color var(--d-dur-2) var(--d-ease), box-shadow var(--d-dur-2) var(--d-ease) !important;
+}
+:is(.elementor-field-textual, .elementor-form input, .elementor-form textarea, .elementor-form select):focus {
+  border-color: var(--d-brand) !important;
+  box-shadow: var(--d-ring) !important;
+  outline: none !important;
+}
+
+/* ---------- Tables ---------- */
+@media (hover: hover) {
+  [data-elementor-type='wp-page'] table tbody tr:hover > :is(td, th) {
+    box-shadow: inset 0 0 0 9999px rgb(63 81 181 / 0.035);
+  }
+}
+[data-elementor-type='wp-page'] table :is(td, th) {
+  transition: box-shadow var(--d-dur-1) var(--d-ease);
+}
+
+/* ---------- Accordions, toggles, tabs ---------- */
+.elementor-tab-title,
+.elementor-tab-title a {
+  transition: color var(--d-dur-2) var(--d-ease), background-color var(--d-dur-2) var(--d-ease) !important;
+}
+.elementor-tab-title .elementor-accordion-icon,
+.elementor-tab-title .elementor-toggle-icon {
+  transition: transform var(--d-dur-2) var(--d-ease-out);
+}
+@media (hover: hover) {
+  .elementor-tab-title:not(.elementor-active):hover {
+    color: var(--d-brand);
+  }
+}
+
+/* ---------- Carousels ---------- */
+.swiper-pagination-bullet {
+  transition: width var(--d-dur-3) var(--d-ease-out), background-color var(--d-dur-2) var(--d-ease), opacity var(--d-dur-2) var(--d-ease) !important;
+}
+.elementor-swiper-button,
+.swiper-button-next,
+.swiper-button-prev {
+  transition: transform var(--d-dur-2) var(--d-ease-out), opacity var(--d-dur-2) var(--d-ease);
+}
+@media (hover: hover) {
+  .elementor-swiper-button:hover,
+  .swiper-button-next:hover,
+  .swiper-button-prev:hover {
+    transform: scale(1.08);
+  }
+}
+
+/* ---------- Footer ---------- */
+[data-elementor-type='footer'] a {
+  transition: color var(--d-dur-2) var(--d-ease), opacity var(--d-dur-2) var(--d-ease);
+}
+@media (hover: hover) {
+  [data-elementor-type='footer'] :is(.elementor-icon-list-item, .elementor-widget-text-editor) a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+}
+@media (max-width: 767px) {
+  /* Footer link lists: larger tap targets. */
+  [data-elementor-type='footer'] .elementor-icon-list-item > a {
+    padding-block: 3px;
+  }
+}
+
+/* ---------- Scroll reveal (motion.ts) ---------- */
+/* Only active when JS ran and the user allows motion (html.d-motion is set in <head>). */
+.d-motion [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, var(--d-reveal-distance), 0);
+  transition:
+    opacity 0.7s var(--d-ease-out) var(--d-delay, 0s),
+    transform 0.8s var(--d-ease-out) var(--d-delay, 0s);
+}
+.d-motion [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

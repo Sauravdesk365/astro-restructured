@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100.534" height="101.964" viewBox="0 0 100.534 101.964" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_160" maskUnits="userSpaceOnUse" x="-0.0708084" y="-0.036293" width="101" height="102" fill="black">
+<rect fill="white" x="-0.0708084" y="-0.036293" width="101" height="102"/>
+<path d="M1.06194 100.76C21.7279 102.085 42.2923 96.9291 59.8887 86.0111C77.485 75.093 91.2364 58.9567 99.2258 39.8516L7.42919 1.46371L1.06194 100.76Z"/>
+</mask>
+<path id="Ellipse 12" d="M1.06195 100.76C21.7279 102.085 42.2923 96.9291 59.8887 86.0111C77.485 75.093 91.2364 58.9567 99.2258 39.8516L7.42919 1.46371L1.06195 100.76Z" stroke-width="2" stroke="#3F51B5" mask="url(#stroke0_0_160)"/>
+</svg>

@@ -1,0 +1,136 @@
+/* Design components. The classes are added at build time (src/lib/design.ts) to the elements
+   that scripts/design/classify-components.mjs identified as cards and buttons.
+   !important: Elementor's per-element rules are more specific than one class. */
+
+/* ---------- Cards ---------- */
+.d-card,
+.d-card-wrap > .elementor-widget-wrap {
+  border-color: var(--d-border) !important;
+  box-shadow: var(--d-shadow-xs);
+  transition:
+    border-color var(--d-dur-2) var(--d-ease),
+    box-shadow var(--d-dur-2) var(--d-ease),
+    transform var(--d-dur-2) var(--d-ease-out) !important;
+}
+.d-card:not(.d-keep-radius),
+.d-card-wrap:not(.d-keep-radius) > .elementor-widget-wrap {
+  border-radius: var(--d-radius-lg) !important;
+}
+/* Inner wrappers often repeat the card's white background; square corners would cover the
+   rounded border. */
+.d-card > :is(.elementor-widget-wrap, .elementor-container) {
+  border-radius: inherit !important;
+}
+@media (hover: hover) {
+  .d-card:hover,
+  .d-card-wrap:hover > .elementor-widget-wrap {
+    border-color: var(--d-border-strong) !important;
+  }
+  /* Only cards that lead somewhere lift — the motion signals that they are clickable. */
+  .d-card.d-card--link:hover,
+  .d-card-wrap.d-card--link:hover > .elementor-widget-wrap {
+    border-color: var(--d-border-brand) !important;
+    box-shadow: var(--d-shadow-md);
+    transform: translateY(-3px);
+  }
+  .d-card--link:hover .elementor-button-icon {
+    transform: translate(2px, -2px);
+  }
+}
+
+/* ---------- Buttons ---------- */
+:is(.d-btn--filled, .d-btn--outline) .elementor-button,
+a:is(.d-btn--filled, .d-btn--outline) {
+  position: relative;
+  isolation: isolate;
+  text-transform: none !important;
+  transition:
+    transform var(--d-dur-2) var(--d-ease-out),
+    box-shadow var(--d-dur-2) var(--d-ease),
+    background-color var(--d-dur-2) var(--d-ease),
+    border-color var(--d-dur-2) var(--d-ease),
+    color var(--d-dur-2) var(--d-ease) !important;
+}
+:is(.d-btn--filled, .d-btn--outline):not(.d-keep-radius) .elementor-button,
+a:is(.d-btn--filled, .d-btn--outline):not(.d-keep-radius) {
+  border-radius: var(--d-radius-md) !important;
+}
+.d-btn--filled .elementor-button,
+a.d-btn--filled {
+  overflow: hidden;
+  box-shadow: var(--d-shadow-cta-rest);
+}
+/* A light sheen sweeps across filled buttons on hover. */
+.d-btn--filled .elementor-button::after,
+a.d-btn--filled::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.26) 50%, transparent 65%);
+  transform: translateX(-110%);
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .d-btn--filled .elementor-button:hover,
+  a.d-btn--filled:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--d-shadow-cta);
+  }
+  .d-btn--filled .elementor-button:hover::after,
+  a.d-btn--filled:hover::after {
+    transform: translateX(110%);
+    transition: transform 0.7s var(--d-ease);
+  }
+  .d-btn--outline .elementor-button:hover,
+  a.d-btn--outline:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--d-shadow-sm);
+  }
+}
+:is(.d-btn--filled, .d-btn--outline) .elementor-button:active,
+a:is(.d-btn--filled, .d-btn--outline):active {
+  transform: translateY(0) scale(0.98);
+  transition-duration: 0.08s !important;
+}
+
+/* Outline buttons drawn by the widget wrapper (bordered widget, white link inside). */
+.d-btn--outline-wrap {
+  transition: transform var(--d-dur-2) var(--d-ease-out), box-shadow var(--d-dur-2) var(--d-ease) !important;
+}
+.d-btn--outline-wrap:not(.d-keep-radius),
+.d-btn--outline-wrap:not(.d-keep-radius) .elementor-button {
+  border-radius: var(--d-radius-md) !important;
+}
+.d-btn--outline-wrap .elementor-button {
+  text-transform: none !important;
+}
+@media (hover: hover) {
+  .d-btn--outline-wrap:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--d-shadow-sm);
+  }
+}
+.d-btn--outline-wrap:active {
+  transform: scale(0.98);
+}
+
+/* Phones: button pairs the original layout stacked keep stacking with the shorter labels. */
+@media (max-width: 767px) {
+  .d-stack-btns > .elementor-widget-wrap {
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+  .d-stack-btns--center > .elementor-widget-wrap {
+    align-items: center;
+  }
+  .d-stack-btns--start > .elementor-widget-wrap {
+    align-items: flex-start;
+  }
+  /* Only the buttons change alignment; everything else in the column (logo carousels,
+     text) stays full width, or a carousel would size to its whole track and overflow. */
+  .d-stack-btns > .elementor-widget-wrap > :not(.elementor-widget-button) {
+    align-self: stretch;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,12 @@
+---
+// Why choose Desk365 (12443:6644 / 12560:26221).
+import { links } from '../../data/home26-nav';
+const r = [['Set up in minutes', 'Migrate, onboard, and get started with your new helpdesk almost instantly.', 'setup'], ['Easy to use', 'Intuitive software your teams can pick up in no time, for your agents and your customers.', 'easy'], ['Support that goes the extra mile', 'Desk365 is committed to real human support and providing true resolution.', 'support'], ['Highest ROI and product value', 'Reduce costs and increase agent productivity from day 1 so your business sustains growth.', 'roi']];
+---
+<section class="why" aria-labelledby="why-title">
+	<div class="h26-wrap">
+		<div class="h26-head" data-reveal><h2 class="h26-h2" id="why-title">Why choose Desk365?</h2><p class="h26-body-m sec-sub sec-sub--n">Customers who choose Desk365 feel the difference. Built for and by customers, every feature, every detail is crafted so our users’ lives are simplified.</p></div>
+	</div>
+	<ul class="why__grid" tabindex="0" aria-label="Reasons to choose Desk365">{r.map(([t, d, i], k) => <li data-reveal style={`--rd:${k * 0.08}s`}><img src={`/assets/home26/icons/why-${i}.svg`} alt="" width="48" height="48" loading="lazy" /><h3 class="h26-h4">{t}</h3><p class="h26-body-s">{d}</p></li>)}</ul>
+	<div class="center center--col"><a class="h26-btn" href={links.trial}>Start your free trial</a><p class="h26-small">No credit card required.</p></div>
+</section>

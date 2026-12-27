@@ -1,0 +1,44 @@
+---
+// Microsoft (12433:5124 / 12559:25431).
+import Fit from './Fit.astro';
+import Touchpoints from './art/Touchpoints.astro';
+const I = '/assets/home26/icons';
+const apps = [
+	['Help desk inside Microsoft Teams', 'Raise tickets, get instant answers from the AI Agent, and let human agents step in to resolve issues.', 'ms-teams'],
+	['Microsoft Intune Sync', 'Import existing assets from Microsoft Intune and keep them synced with Desk365 Asset Management.', 'ms-intune'],
+	['Microsoft Entra ID Sync', 'Automatically syncs your user directory. No manual imports, always up to date.', 'ms-entra'],
+	['Microsoft Entra SSO', 'Single sign-on for agents and end-users. Seamless M365 authentication, one less password.', 'ms-sso'],
+	['Power Automate Connector', 'Connect Desk365 to hundreds of Microsoft and third-party apps via native Power Automate.', 'ms-automate'],
+	['Microsoft 365 Copilot Plugin', 'Interact with Desk365 from Word, Excel, PowerPoint, Outlook, and Teams via M365 Copilot.', 'ms-copilot'],
+];
+// connector geometry of the mobile hub (342 × 164)
+const lines = ['M29 116V32a8 8 0 0 1 8-8H137', 'M86 116V52a8 8 0 0 1 8-8H137', 'M143 116V68', 'M200 116V68', 'M257 116V52a8 8 0 0 0-8-8H205', 'M314 116V32a8 8 0 0 0-8-8H205'];
+---
+<section class="ms" aria-labelledby="ms-title">
+	<div class="panel ms__panel">
+		<div class="ms__intro">
+			<div class="ms__copy" data-reveal>
+				<h2 class="h26-h2" id="ms-title">We’re committed to your Microsoft investment</h2>
+				<p class="h26-body-m">Desk365 doesn’t just plug into Teams. It’s built to live inside the Microsoft ecosystem. From SSO to Entra ID Sync, you can do it all out of the box.</p>
+				<a class="h26-btn h26-btn--link only-d" href="/microsoft-teams-integration/">Explore Microsoft integrations<span class="h26-arrow" aria-hidden="true"></span></a>
+			</div>
+			<Fit w={692} h={352} class="ms__visual only-d" data-touch role="img" aria-label="Microsoft Copilot, Microsoft Teams, Entra ID Sync, Power Automate and Intune Sync all feed into a single Desk365 workflow."><Touchpoints /></Fit>
+		</div>
+		<ul class="ms__grid only-d">
+			{apps.map(([t, d, i], k) => <li data-reveal style={`--rd:${(k % 3) * 0.08}s`}><img src={`${I}/${i}.webp`} alt="" width="32" height="32" loading="lazy" /><h3 class="h26-h4">{t}</h3><p class="h26-body-s">{d}</p></li>)}
+		</ul>
+		<div class="hub only-m" data-hub>
+			<Fit w={342} h={164}>
+				<svg class="hub__lines" width="342" height="164" viewBox="0 0 342 164" fill="none" aria-hidden="true">
+					{lines.map((d, i) => <path d={d} data-hub-line class={i === 0 ? 'is-active' : ''} />)}
+					{lines.map((_, i) => <path d={`M${29 + 57 * i - 4.5} 90l4.5-4.5 4.5 4.5`} data-hub-tip class={i === 0 ? 'is-active' : ''} />)}
+				</svg>
+				<img class="hub__mark" src={`${I}/hub-mark.svg`} alt="" width="68" height="68" />
+				<i class="hub__pulse" data-hub-pulse aria-hidden="true"></i>
+				{apps.map(([t, , i], k) => <button type="button" class:list={['hub__app', { 'is-active': k === 0 }]} style={`left:${4.5 + 57 * k}px`} data-hub-app aria-label={t} aria-pressed={k === 0 ? 'true' : 'false'}><img src={`${I}/${i}.webp`} alt="" width="27" height="27" /></button>)}
+			</Fit>
+			<div class="hub__card" data-hub-card style="--i:0"><div class="stack">{apps.map(([t, d], k) => <div class:list={['stack__i', { 'is-on': k === 0 }]} data-hub-copy><h3 class="h26-h4">{t}</h3><p>{d}</p></div>)}</div></div>
+			<a class="h26-btn h26-btn--link" href="/microsoft-teams-integration/">Explore Microsoft integrations<span class="h26-arrow" aria-hidden="true"></span></a>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,120 @@
+---
+// "Unify the service loop with AI" illustration, rebuilt from its Figma layers
+// ("Desk 365 Website" file, frame 10571:6525, 1464×892) so its parts can animate: the ring
+// draws in, pills and connectors arrive in order around it, the direction ring turns slowly and
+// the centre glow breathes. Variants: `full` (desktop/tablet diagram), `compact` (the phone
+// layout's ring, cropped to the ring and pills as in Figma 11265:455) and `chips` (the phone
+// layout's feature list).
+import '../styles/service-loop.css';
+
+interface Props {
+  variant: 'full' | 'compact' | 'chips';
+}
+const { variant } = Astro.props;
+const L = '/assets/hero-demo/loop';
+const pills = [
+  { id: 'employee', label: 'Employee Support', icon: 'badge', x: 300, y: 146, dot: [529, 205], line: { x: 526, y: 185, w: 9, h: 26, len: 27.514, rot: -109.09, src: 'conn-employee' } },
+  { id: 'customer', label: 'Customer Support', icon: 'customer-icon', x: 869, y: 79, dot: [854, 141], line: { x: 860, y: 107, w: 26, h: 39, len: 46.872, rot: -56.31, src: 'conn-customer' } },
+  { id: 'ticketing', label: 'Ticketing', icon: 'confirmation-number', x: 938, y: 544, dot: [909, 532], line: { x: 915, y: 538, w: 44, h: 30, len: 53.254, rot: -145.71, src: 'conn-ticketing' } },
+  { id: 'workflows', label: 'Workflows', icon: 'automation', x: 363, y: 523, dot: [529, 510], line: { x: 519, y: 516, w: 16, h: 16, len: 22.627, rot: -45, src: 'conn-workflows' } },
+];
+const chips = [
+  { label: 'ITSM', icon: 'stars2' },
+  { label: 'Microsoft Teams Integration', icon: 'teams' },
+  { label: 'Knowledge Base', icon: 'kb' },
+  { label: 'Contact Management', icon: 'article-person' },
+  { label: 'Security', icon: 'security' },
+  { label: 'Asset Management', icon: 'asset' },
+  { label: 'Compliance', icon: 'verified-user' },
+];
+---
+{variant === 'chips' ? (
+	<div class="sl sl--chips" data-service-loop>
+		<ul class="sl__chips">
+			{chips.map((c, i) => (
+				<li class="sl__chip" style={`--i:${i}`}>
+					{c.icon === 'asset'
+						? <span class="sl__asset"><span><span class="sl__asset-m" style={`-webkit-mask-image:url(${L}/asset-mask.svg);mask-image:url(${L}/asset-mask.svg)`}><img src={`${L}/asset.svg`} alt="" width="32" height="32" /></span></span></span>
+						: <img src={`${L}/${c.icon}.svg`} alt="" width="32" height="32" />}
+					<span>{c.label}</span>
+				</li>
+			))}
+		</ul>
+	</div>
+) : (
+	<div class:list={['sl', `sl--${variant}`]} data-service-loop role="img" aria-label="Desk365 unifies the service loop with AI: employee support, customer support, workflows and ticketing in one platform, for internal service across IT, Sales, HR, Legal and more, and external service for MSPs, SaaS, B2B and B2C companies.">
+		<div class="sl__crop">
+			<div class="sl__stage" aria-hidden="true">
+				<img class="sl__arc-bg" src={`${L}/arc-bg.svg`} alt="" width="1428" height="1346" />
+				{variant === 'full' && (
+					<>
+						<img class="sl__side-line sl__side-line--ext" src={`${L}/ext-line.svg`} alt="" width="134" height="2" />
+						<img class="sl__side-line sl__side-line--int" src={`${L}/int-line.svg`} alt="" width="208" height="2" />
+					</>
+				)}
+				{pills.map((p, i) => (
+					<span class="sl__conn" data-conn={p.id} style={`left:${p.line.x}px;top:${p.line.y}px;width:${p.line.w}px;height:${p.line.h}px`}>
+						<img src={`${L}/${p.line.src}.svg`} alt="" style={`--w:${p.line.len}px;transform:rotate(${p.line.rot}deg)`} />
+					</span>
+				))}
+				<img class="sl__grid" src={`${L}/grid.svg`} alt="" width="430" height="430" />
+				<img class="sl__spokes" src={`${L}/ring.svg`} alt="" width="500" height="500" />
+				<img class="sl__glow-mid" src={`${L}/glow-mid.svg`} alt="" width="442" height="438" />
+				<img class="sl__ring" src={`${L}/glow-outer.png`} alt="" width="500" height="500" />
+				<span class="sl__loop"><img src={`${L}/inner-loop.svg`} alt="" width="452" height="438" /></span>
+				<span class="sl__gap sl__gap--top"></span>
+				<span class="sl__gap sl__gap--bottom"></span>
+				<img class="sl__glow-core" src={`${L}/glow-core.svg`} alt="" width="263" height="263" />
+				<p class="sl__center">Unify the service loop <b>with AI</b></p>
+				{pills.map((p, i) => (
+					<>
+						<img class="sl__dot" src={`${L}/dot.svg`} alt="" width="20" height="20" style={`left:${p.dot[0] - 4}px;top:${p.dot[1] - 4}px;--i:${i}`} data-dot={p.id} />
+						<span class:list={['sl__pill', `sl__pill--${p.id}`]} style={`left:${p.x}px;top:${p.y}px;--i:${i}`} data-pill={p.id}>
+							{p.icon === 'customer-icon'
+								? <span class="sl__pill-ic sl__pill-ic--framed"><img src={`${L}/customer-icon.svg`} alt="" width="50" height="50" /></span>
+								: <span class="sl__pill-ic"><img class:list={[{ 'is-centered': p.icon === 'confirmation-number' }]} src={`${L}/${p.icon}.svg`} alt="" width="18" height="18" /></span>}
+							<span>{p.label}</span>
+						</span>
+					</>
+				))}
+				{variant === 'full' ? (
+					<>
+						<div class="sl__side sl__side--ext"><p class="sl__side-t">External Service</p><p class="sl__side-d">Support customer and external stakeholders within MSPs, SaaS, B2B and B2C companies</p></div>
+						<div class="sl__side sl__side--int"><p class="sl__side-t">Internal Service</p><p class="sl__side-d">Service your employees and automate business workflows across teams like IT, Sales, HR, Legal and more.</p></div>
+						<ul class="sl__chips sl__chips--in">
+							{chips.map((c, i) => (
+								<li class="sl__chip" style={`--i:${i}`}>
+									{c.icon === 'asset'
+										? <span class="sl__asset"><span><span class="sl__asset-m" style={`-webkit-mask-image:url(${L}/asset-mask.svg);mask-image:url(${L}/asset-mask.svg)`}><img src={`${L}/asset.svg`} alt="" width="32" height="32" /></span></span></span>
+										: <img src={`${L}/${c.icon}.svg`} alt="" width="32" height="32" />}
+									<span>{c.label}</span>
+								</li>
+							))}
+						</ul>
+					</>
+				) : (
+					<>
+						<span class="sl__tag sl__tag--int">Internal Service</span>
+						<span class="sl__tag sl__tag--ext">External Service</span>
+					</>
+				)}
+			</div>
+		</div>
+	</div>
+)}
+
+<script>
+	// Entrance plays once when the illustration scrolls into view; continuous motion pauses offscreen.
+	const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	document.querySelectorAll<HTMLElement>('[data-service-loop]').forEach((el) => {
+		if (reduce) return;
+		el.classList.add('is-armed');
+		new IntersectionObserver(
+			([entry]) => {
+				el.classList.toggle('is-paused', !entry.isIntersecting);
+				if (entry.isIntersecting) el.classList.add('is-in');
+			},
+			{ threshold: 0.25 },
+		).observe(el);
+	});
+</script>

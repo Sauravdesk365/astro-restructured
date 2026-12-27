@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="250" height="263.002" viewBox="0 0 250 263.002" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Comet">
+<path id="Tail" d="M125.004 18.5002C142.432 18.4835 159.652 22.279 175.459 29.6206C191.265 36.9623 205.274 47.6725 216.504 61.0002" stroke-width="4.5" stroke-linecap="round" stroke="url(#paint0_linear_0_3812)"/>
+<g id="Head" filter="url(#filter0_d_0_3812)">
+<circle cx="125.003" cy="18.5" r="5.5" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_3812" x="106.503" y="-5.23869e-08" width="37" height="37" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_3812"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="5.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.282 0 0 0 0 0.788 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_3812"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_3812" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_3812" x1="125.004" y1="18.5002" x2="216.504" y2="61.0002" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

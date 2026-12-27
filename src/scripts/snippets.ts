@@ -96,6 +96,7 @@ function headerMenus() {
     if (icon) icon.style.transform = open ? 'rotate(-180deg)' : 'rotate(0deg)';
     btn.style.backgroundColor = open ? '#E8EAFA' : '';
     btn.style.borderRadius = open ? '5px' : '';
+    btn.querySelector('[role="button"]')?.setAttribute('aria-expanded', String(open));
   };
   const closeActive = () => {
     if (!activeId) return;
@@ -116,6 +117,21 @@ function headerMenus() {
       const id = ids[i];
       el.setAttribute('data-popup-id', String(id));
       el.addEventListener('mouseenter', () => show(el, id));
+      // Keyboard: the triggers are <a role="button"> without href, so make them focusable and
+      // open the menu with Enter/Space/ArrowDown, moving focus into it.
+      const trigger = el.querySelector<HTMLElement>('[role="button"]');
+      if (trigger) {
+        trigger.tabIndex = 0;
+        trigger.setAttribute('aria-haspopup', 'true');
+        trigger.setAttribute('aria-expanded', 'false');
+        trigger.addEventListener('keydown', (e) => {
+          if (!['Enter', ' ', 'ArrowDown'].includes(e.key)) return;
+          e.preventDefault();
+          if (activeId === id && e.key !== 'ArrowDown') return closeActive();
+          show(el, id);
+          requestAnimationFrame(() => modal(id)?.querySelector<HTMLElement>('.dialog-message a[href]')?.focus());
+        });
+      }
       el.addEventListener('mouseleave', () => {
         timeout = setTimeout(() => {
           if (!modal(id)?.matches(':hover')) closeActive();
@@ -143,6 +159,18 @@ function headerMenus() {
       );
     });
   };
+  // Escape returns focus to the trigger; tabbing out of an open menu closes it.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !activeId) return;
+    const trigger = $(`[data-popup-id="${activeId}"] [role="button"]`);
+    closeActive();
+    trigger?.focus();
+  });
+  document.addEventListener('focusin', (e) => {
+    if (!activeId) return;
+    const t = e.target as Element;
+    if (!t.closest(`#elementor-popup-modal-${activeId}, [data-popup-id="${activeId}"]`)) closeActive();
+  });
   setup('.showpopup', ['42123', '43016']);
   setup('.triggerModal', ['42132', '43020']);
   setup('.customTriggerPopup', ['42136']);
@@ -151,11 +179,13 @@ function headerMenus() {
   setup('.displayteams', ['42132']);
 }
 
-/** Adds the `scrolled` class to the main header after 50px of scrolling. */
+/** Adds the `scrolled` class to the main (and tablet/mobile) header after 50px of scrolling. */
 function headerScrolled() {
-  const header = $('.main-header');
-  if (!header) return;
-  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 50), { passive: true });
+  const headers = $$('.main-header, .main-header-tab');
+  if (!headers.length) return;
+  const update = () => headers.forEach((h) => h.classList.toggle('scrolled', window.scrollY > 50));
+  window.addEventListener('scroll', update, { passive: true });
+  update();
 }
 
 /** Ad click data captured by ad-tracking is forwarded to the trial sign-up link. */

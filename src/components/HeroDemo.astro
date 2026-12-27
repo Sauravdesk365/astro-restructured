@@ -1,0 +1,331 @@
+---
+// Interactive product demo for the home hero, recreated in code from the "Desk 365 Website"
+// Figma file (see src/data/hero-demo.ts for the source frames). Each screen keeps its Figma
+// frame's own pixel coordinates and is scaled as a whole with CSS zoom, so spacing, radii and
+// type stay proportional to the design. src/scripts/hero-demo.ts drives the walkthrough:
+// a customer asks the AI Agent in the chat widget → the issue arrives as a ticket → the agent
+// answers it with the in-app AI Agent → the system dashboard updates.
+import { steps, chat, ticket, rows, priorityColor, views, kpis, tasks, kbArticles } from '../data/hero-demo';
+import '../styles/hero-demo.css';
+
+const A = '/assets/hero-demo';
+const navIcons = ['nav-home', 'nav-ticket-active', 'nav-account-box', 'nav-auto-stories', 'nav-task-alt', 'nav-insert-chart', 'nav-settings'];
+const channelIcon = { teams: 'ch-teams', mail: 'ch-mail', agent: 'ch-agent', portal: 'ch-portal' } as const;
+const fmt = (n: number) => n.toLocaleString('en-US');
+---
+<figure class="hd" data-hero-demo data-step="chat" data-screen="chat">
+	<div class="hd__frame" aria-hidden="true">
+		<div class="hd__stage">
+
+			<!-- ===== A · Chat widget on the support portal (11572:5687) ===== -->
+			<div class="hd-scr" data-screen="chat">
+				<div class="hd-a">
+					<div class="hd-a__portal">
+						<div class="hd-a__backdrop"><img src={`${A}/chat/portal-backdrop.png`} alt="" width="1782" height="878" loading="lazy" decoding="async" /></div>
+						<div class="hd-a__launcher" data-launcher><img src={`${A}/chat/launcher.png`} alt="" width="90" height="96" loading="lazy" decoding="async" /></div>
+					</div>
+					<div class="hd-a__channels" data-channels>
+						{chat.channels.map((name, i) => (
+							<div class="hd-a__channel" style={`--i:${i}`}>
+								<span class="hd-a__ch-label">
+									{i === 0 && <span class="hd-a__ch-teams"><img src={`${A}/chat/teams-logo.png`} alt="" width="300" height="300" loading="lazy" /></span>}
+									{i === 1 && <img class="hd-a__ch-ad" src={`${A}/chat/ad.svg`} alt="" width="20" height="20" />}
+									{i === 2 && <img class="hd-a__ch-ai" src={`${A}/chat/message-ai-color.svg`} alt="" width="21" height="21" />}
+									<span>{name}</span>
+								</span>
+								<span class="hd-a__toggle"><img src={`${A}/chat/toggle-on.png`} alt="" width="462" height="311" loading="lazy" /></span>
+							</div>
+						))}
+					</div>
+					<div class="hd-w" data-widget>
+						<div class="hd-w__head">
+							<div class="hd-w__brand">
+								<span class="hd-w__icon"><img src={`${A}/chat/message-ai.svg`} alt="" width="16" height="16" /></span>
+								<span class="hd-w__titles">
+									<span class="hd-w__title">Chat with us</span>
+									<span class="hd-w__sub"><img src={`${A}/chat/online-dot.svg`} alt="" width="8" height="8" />We typically reply within minutes</span>
+								</span>
+							</div>
+							<span class="hd-w__actions">
+								<img src={`${A}/chat/person.svg`} alt="" width="23" height="23" />
+								<img src={`${A}/chat/close.svg`} alt="" width="23" height="23" />
+							</span>
+						</div>
+						<div class="hd-w__body" data-chat-body>
+							<div class="hd-w__msg hd-w__msg--ai">
+								<p class="hd-w__bubble">{chat.greeting}</p>
+								<span class="hd-w__time">{chat.time}</span>
+							</div>
+						</div>
+						<img class="hd-w__divider" src={`${A}/chat/divider.svg`} alt="" width="306" height="1" />
+						<div class="hd-w__input" data-chat-input-row>
+							<span class="hd-w__placeholder" data-chat-input>Type your message...</span>
+							<span class="hd-w__send" data-chat-send><img src={`${A}/chat/send.svg`} alt="" width="9" height="8" /></span>
+						</div>
+						<p class="hd-w__note">AI Agent may be inaccurate. <span>AI notice</span></p>
+					</div>
+				</div>
+			</div>
+
+			<!-- ===== B · Tickets > All Tickets (526:283) ===== -->
+			<div class="hd-scr" data-screen="ticket">
+				<div class="hd-b hd-app">
+					<header class="hd-app__head">
+						<p class="hd-app__crumb">Tickets&gt; All Tickets</p>
+						<div class="hd-app__head-right">
+							<span class="hd-app__trial">Free trial ending in <b>21 days</b></span>
+							<span class="hd-app__btn hd-app__btn--new"><img src={`${A}/list/add-circle.svg`} alt="" width="14" height="14" />New</span>
+							<span class="hd-app__btn">Get Started</span>
+							<span class="hd-app__btn">Request Demo</span>
+							<span class="hd-app__btn hd-app__btn--buy">Purchase Now</span>
+							<span class="hd-app__bell" data-bell><img src={`${A}/list/notifications.svg`} alt="" width="12" height="15" /><span class="hd-app__badge"><img src={`${A}/list/badge-ring.svg`} alt="" width="12" height="12" /><img src={`${A}/list/badge-dot.svg`} alt="" width="9" height="9" /><b>9+</b></span></span>
+							<span class="hd-app__avatar">B<img src={`${A}/list/avatar-check.svg`} alt="" width="11" height="11" /></span>
+						</div>
+					</header>
+					<nav class="hd-app__nav">
+						<span class="hd-app__nav-logo"><img src={`${A}/ticket/nav-logo.svg`} alt="" width="18" height="18" /></span>
+						{navIcons.map((n) => <span class:list={['hd-app__nav-item', { 'is-active': n === 'nav-ticket-active' }]}><img src={`${A}/ticket/${n}.svg`} alt="" width="15" height="15" /></span>)}
+					</nav>
+					<aside class="hd-b__views">
+						<p class="hd-b__views-h">Views</p>
+						<ul class="hd-b__views-list">
+							{views.map(([name, n], i) => <li class:list={{ 'is-bold': i === 0 }}><span>{name}</span><span data-view-count={i === 0 ? 'all' : undefined}>{n}</span></li>)}
+						</ul>
+						<p class="hd-b__views-h hd-b__views-h--custom">Custom View</p>
+						<p class="hd-b__views-hint">Apply a filter of your choice and save it as a custom view</p>
+						<span class="hd-b__newview"><img src={`${A}/list/add-circle-views.svg`} alt="" width="9" height="9" />New view</span>
+						<p class="hd-b__custom"><span>Custom view 1</span><span>45</span></p>
+						<div class="hd-b__skel">
+							{[54, 89, 54, 74, 49, 74, 89].map((w) => <span><i style={`width:${w}px`}></i><i></i></span>)}
+						</div>
+					</aside>
+					<div class="hd-b__toolbar">
+						<span class="hd-b__sort"><small>Sort by :</small><span class="hd-b__ctl">Created Time<img src={`${A}/list/expand-more.svg`} alt="" width="11" height="11" /></span></span>
+						<span class="hd-b__ctl hd-b__search"><img src={`${A}/list/search.svg`} alt="" width="11" height="11" />Search Tickets</span>
+						<span class="hd-b__settings">Search Settings</span>
+						<span class="hd-b__ctl hd-b__actions">Actions</span>
+						<span class="hd-b__pager" data-pager>1-30 of 84</span>
+						<span class="hd-b__arrows"><img class="hd-b__prev" src={`${A}/list/arrow-up-s.svg`} alt="" width="19" height="19" /><img src={`${A}/list/arrow-right-s.svg`} alt="" width="19" height="19" /></span>
+						<span class="hd-b__filters-toggle"><img src={`${A}/list/toggle-off.svg`} alt="" width="22" height="22" />Filters</span>
+					</div>
+					<div class="hd-b__thead">
+						<span class="hd-b__cb-col"></span><span style="width:62.19px" class="is-center">CHANNEL</span><span style="width:202.66px">SUBJECT</span><span style="width:89px">CONTACT</span><span style="width:90.1px" class="is-wide">PRIORITY</span><span style="width:91.14px" class="is-wide">STATUS</span><span style="width:99.43px">GROUP</span><span style="width:91.14px">ASSIGN TO</span><span style="width:141.37px">SLA</span>
+					</div>
+					<div class="hd-b__rows" data-rows>
+						<div class="hd-b__row hd-b__row--new" data-new-row hidden>
+							<span class="hd-b__cb"></span>
+							<img class="hd-b__ch" src={`${A}/list/ch-mail.svg`} alt="" width="21" height="25" />
+							<span class="hd-b__subject">{ticket.subject}</span>
+							<span class="hd-b__contact">{ticket.contact}</span>
+							<span class="hd-b__sel hd-b__prio"><span><i style={`background:${priorityColor.Medium}`}></i>Medium</span><img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" /></span>
+							<span class="hd-b__sel hd-b__status">Open<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" /></span>
+							<span class="hd-b__sel hd-b__group">IT Support<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" /></span>
+							<span class="hd-b__sel hd-b__agent">Agent 1<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" /></span>
+							<i class="hd-b__bar hd-b__bar--sla"></i>
+						</div>
+						{rows.map(([ch, prio, status, group, agent, subjW, contactW]) => (
+							<div class="hd-b__row">
+								<span class="hd-b__cb"></span>
+								<img class="hd-b__ch" src={`${A}/list/${channelIcon[ch]}.svg`} alt="" width="21" height="25" loading="lazy" />
+								<i class="hd-b__bar hd-b__bar--subject" style={`width:${subjW}px`}></i>
+								<i class="hd-b__bar hd-b__bar--contact" style={`width:${contactW}px`}></i>
+								<span class="hd-b__sel hd-b__prio"><span><i style={`background:${priorityColor[prio]}`}></i>{prio}</span><img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" loading="lazy" /></span>
+								<span class="hd-b__sel hd-b__status">{status}<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" loading="lazy" /></span>
+								<span class="hd-b__sel hd-b__group">{group}<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" loading="lazy" /></span>
+								<span class="hd-b__sel hd-b__agent">{agent}<img src={`${A}/list/arrow-down.svg`} alt="" width="12" height="12" loading="lazy" /></span>
+								<i class="hd-b__bar hd-b__bar--sla"></i>
+							</div>
+						))}
+					</div>
+					<div class="hd-b__filters"><img src={`${A}/list/filters.png`} alt="" width="190" height="569" loading="lazy" /><img src={`${A}/list/filters-footer.png`} alt="" width="186" height="32" loading="lazy" /></div>
+				</div>
+			</div>
+
+			<!-- ===== C · Ticket view with the in-app AI Agent (5714:4225) ===== -->
+			<div class="hd-scr" data-screen="assist">
+				<div class="hd-c hd-app">
+					<header class="hd-app__head">
+						<p class="hd-app__crumb">Tickets&gt; <span>All Tickets</span></p>
+						<div class="hd-app__head-right">
+							<span class="hd-app__trial">Free trial ending in <b>21 days</b></span>
+							<span class="hd-app__btn hd-app__btn--new"><img src={`${A}/ticket/add-circle.svg`} alt="" width="14" height="14" />New</span>
+							<span class="hd-app__avatar">B<img src={`${A}/ticket/avatar-check.svg`} alt="" width="11" height="11" /></span>
+						</div>
+					</header>
+					<nav class="hd-app__nav">
+						<span class="hd-app__nav-logo"><img src={`${A}/ticket/nav-logo.svg`} alt="" width="18" height="18" /></span>
+						{navIcons.map((n) => <span class:list={['hd-app__nav-item', { 'is-active': n === 'nav-ticket-active' }]}><img src={`${A}/ticket/${n}.svg`} alt="" width="15" height="15" /></span>)}
+					</nav>
+					<div class="hd-c__ticket">
+						<span class="hd-c__email"><img src={`${A}/ticket/email.svg`} alt="" width="23" height="17" /></span>
+						<div>
+							<p class="hd-c__subject">{ticket.subject}</p>
+							<p class="hd-c__meta">From: <span>{ticket.contact}</span><br />{ticket.created}</p>
+						</div>
+					</div>
+					<div class="hd-c__message">
+						<span class="hd-c__avatar">J</span>
+						<p class="hd-c__bubble">{ticket.message}</p>
+					</div>
+					<div class="hd-c__tabs"><span class="is-active">Conversations</span><span>Activities</span><span>Approvals (0)</span></div>
+					<div class="hd-c__editor">
+						<p class="hd-c__to">To: placeholder@company.com</p>
+						<span class="hd-c__toolbar"></span>
+						<p class="hd-c__placeholder" data-reply>Enter your message here</p>
+						<span class="hd-c__ask" data-ask><img src={`${A}/ticket/ai-icon-white.svg`} alt="" width="14" height="14" />Ask AI Agent</span>
+					</div>
+					<div class="hd-ai" data-ai-panel>
+						<div class="hd-ai__head">
+							<span class="hd-ai__brand"><img src={`${A}/ticket/ai-icon.svg`} alt="" width="16" height="16" /><span class="hd-ai__grad">AI Agent</span></span>
+							<span class="hd-ai__icons"><img src={`${A}/ticket/info.svg`} alt="" width="9" height="9" /><img src={`${A}/ticket/close.svg`} alt="" width="9" height="9" /></span>
+						</div>
+						<div class="hd-ai__intro">
+							<img src={`${A}/ticket/ai-icon-lg.svg`} alt="" width="19" height="19" />
+							<span class="hd-ai__grad">AI Agent</span>
+							<p>{ticket.aiGreeting}</p>
+						</div>
+						<div class="hd-ai__body" data-ai-body></div>
+						<div class="hd-ai__input"><span>Rephrase</span><span class="hd-ai__send"><img src={`${A}/ticket/arrow-up-long.svg`} alt="" width="9" height="9" /></span></div>
+					</div>
+				</div>
+			</div>
+
+			<!-- ===== D · System Dashboard (2078:2468) ===== -->
+			<div class="hd-scr" data-screen="dashboard">
+				<div class="hd-d">
+					<nav class="hd-d__nav">
+						<span class="hd-d__logo"><img src={`${A}/dash/home-nav-active.svg`} alt="" width="24" height="24" /></span>
+						<span class="hd-d__item is-active"><img src={`${A}/dash/home.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item"><img src={`${A}/dash/ticket.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item"><img src={`${A}/dash/account-box.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item"><span class="hd-d__assets"><span><span class="hd-d__assets-m" style={`-webkit-mask-image:url(${A}/dash/assets-mask.svg);mask-image:url(${A}/dash/assets-mask.svg)`}><img src={`${A}/dash/assets.svg`} alt="" width="20" height="17" /></span></span></span></span>
+						<span class="hd-d__item"><img src={`${A}/dash/auto-stories.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item hd-d__ai">AI</span>
+						<span class="hd-d__item"><img src={`${A}/dash/task-alt.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item"><img src={`${A}/dash/insert-chart.svg`} alt="" width="20" height="20" /></span>
+						<span class="hd-d__item"><img src={`${A}/dash/settings.svg`} alt="" width="20" height="20" /></span>
+					</nav>
+					<div class="hd-d__main">
+						<header class="hd-d__head">
+							<p class="hd-d__crumb"><span>Home &gt;</span> System Dashboard</p>
+							<div class="hd-d__head-right">
+								<span class="hd-sb"><img src={`${A}/dash/add-circle.svg`} alt="" width="14" height="14" />New</span>
+								<span class="hd-sb">Get Started</span>
+								<span class="hd-sb">Request Demo</span>
+								<span class="hd-sb hd-sb--blue">Upgrade Now</span>
+								<span class="hd-d__bell"><img src={`${A}/dash/notifications.svg`} alt="" width="13" height="14" /><span class="hd-d__badge"><img src={`${A}/dash/badge-ring.svg`} alt="" width="17" height="17" /><img src={`${A}/dash/badge-dot.svg`} alt="" width="13" height="13" /><b>9+</b></span></span>
+								<span class="hd-d__avatar">B<img src={`${A}/dash/avatar-check.svg`} alt="" width="15" height="15" /></span>
+							</div>
+						</header>
+						<div class="hd-d__body">
+							<div class="hd-d__kpi-area">
+								<div class="hd-d__kpi-head">
+									<span class="hd-d__tickets">Tickets-<span class="hd-sb hd-sb--sm">All Agents<img src={`${A}/dash/arrow-down.svg`} alt="" width="16" height="16" /></span><span class="hd-sb hd-sb--icon"><img src={`${A}/dash/settings-sm.svg`} alt="" width="12" height="12" /></span></span>
+									<span class="hd-d__kpi-actions"><span class="hd-sb hd-sb--icon hd-sb--more"><img src={`${A}/dash/more-vert.svg`} alt="" width="14" height="14" /></span><span class="hd-sb">Ticket Activities</span></span>
+								</div>
+								<div class="hd-d__kpis">
+									{kpis.map((k) => (
+										<div class="hd-d__kpi" data-kpi={k.id}>
+											<p class="hd-d__kpi-label">{k.label}{'archived' in k && <span> | Archived</span>}</p>
+											<p class="hd-d__kpi-value"><span data-kpi-value>{fmt(k.value)}</span>{'archived' in k && <span class="hd-d__archived">|{k.archived}</span>}</p>
+										</div>
+									))}
+								</div>
+							</div>
+							<div class="hd-d__panels">
+								<!-- All Tickets by priority -->
+								<section class="hd-d__panel hd-d__panel--priority">
+									<div class="hd-d__ph"><span class="hd-d__pt"><img src={`${A}/dash/ticket-24.svg`} alt="" width="24" height="24" />All Tickets by priority</span><span class="hd-sb hd-sb--sm">Last 7 days<img src={`${A}/dash/arrow-down-14.svg`} alt="" width="14" height="14" /></span></div>
+									<p class="hd-d__note">Report based on tickets that were created during the selected period.</p>
+									<div class="hd-d__donut" data-donut>
+										<img class="d-urgent" src={`${A}/dash/donut-urgent.svg`} alt="" />
+										<img class="d-high" src={`${A}/dash/donut-high.svg`} alt="" />
+										<img class="d-medium" src={`${A}/dash/donut-medium.svg`} alt="" />
+										<img class="d-medium-s" src={`${A}/dash/donut-medium-stroke.svg`} alt="" />
+										<img class="d-low" src={`${A}/dash/donut-low.svg`} alt="" />
+									</div>
+									<img class="hd-d__hole" src={`${A}/dash/donut-hole.svg`} alt="" width="120" height="120" />
+									<p class="hd-d__total"><span>75</span>All Tickets</p>
+									<span class="hd-d__dn" style="left:140px;top:108px">37</span><span class="hd-d__dn" style="left:235px;top:195px">5</span><span class="hd-d__dn" style="left:98px;top:246px">16</span><span class="hd-d__dn" style="left:194px;top:252px">17</span>
+									<ul class="hd-d__legend"><li><i style="background:#cbeed9"></i>low</li><li><i style="background:#b2b9e1"></i>Medium</li><li><i style="background:#f4d676"></i>High</li><li><i style="background:#f4abab"></i>Urgent</li></ul>
+								</section>
+								<!-- Surveys -->
+								<section class="hd-d__panel hd-d__panel--surveys">
+									<div class="hd-d__ph"><span class="hd-d__pt"><img src={`${A}/dash/mood.svg`} alt="" width="24" height="24" />Surveys</span><span class="hd-d__ph-r"><span class="hd-d__sl">Survey:</span><span class="hd-sb hd-sb--sm">Test Survey<img src={`${A}/dash/arrow-down-14.svg`} alt="" width="14" height="14" /></span><span class="hd-sb hd-sb--sm">Last 7 days<img src={`${A}/dash/arrow-down-14.svg`} alt="" width="14" height="14" /></span></span></div>
+									<div class="hd-d__survey">
+										<p class="hd-d__q">Survey question: How would you rate your overall satisfaction with the help you've received? How would you rate your overall satisfaction with the help you've received? dfbefsdfsdfsdf</p>
+										<div class="hd-d__ans">
+											<div class="hd-d__ans-n"><span>Answered:</span><b>564</b></div>
+											<div class="hd-d__split"><span class="s-pos"><span>Positive <b>+</b> (50%)</span></span><span class="s-neg"><span>N<b>-</b>(25%)</span></span><span class="s-neu"><span>Ne(25%)</span></span></div>
+										</div>
+										<div class="hd-d__unans"><span>Unanswered:</span><b>564</b></div>
+									</div>
+								</section>
+								<!-- Knowledge Base -->
+								<section class="hd-d__panel hd-d__panel--kb">
+									<div class="hd-d__ph"><span class="hd-d__pt"><img src={`${A}/dash/auto-stories-24.svg`} alt="" width="24" height="24" />Knowledge Base</span><span class="hd-sb hd-sb--sm"><img src={`${A}/dash/add-circle-16.svg`} alt="" width="16" height="16" />Add Task</span></div>
+									<div class="hd-d__kb-stats"><div><b>125</b><span>Total number of articles</span></div><div><b>17</b><span>Total number of categories</span></div></div>
+									<div class="hd-d__kb-list"><p>KB Categories</p>{kbArticles.map((a) => <span><img src={`${A}/dash/article.svg`} alt="" width="16" height="16" />{a}</span>)}</div>
+								</section>
+								<!-- Average Times -->
+								<section class="hd-d__panel hd-d__panel--times">
+									<div class="hd-d__ph"><span class="hd-d__pt"><img src={`${A}/dash/account-circle.svg`} alt="" width="24" height="24" />Average Times</span><span class="hd-d__ph-r"><span class="hd-sb hd-sb--sm hd-sb--hours">Hours<img src={`${A}/dash/arrow-down-14.svg`} alt="" width="14" height="14" /></span><span class="hd-sb hd-sb--sm">Last 7 days<img src={`${A}/dash/arrow-down-14.svg`} alt="" width="14" height="14" /></span></span></div>
+									<p class="hd-d__times-note">Average time taken to service customers (across all agents and all tickets)</p>
+									<p class="hd-d__times-cb"><img src={`${A}/dash/checkbox-12.svg`} alt="" width="12" height="12" />Use Business Hours When Applicable</p>
+									<p class="hd-d__times-y">Time</p>
+									<span class="hd-d__axis"></span>
+									<span class="hd-d__ticks">{Array.from({ length: 16 }, () => <i></i>)}</span>
+									<div class="hd-d__bar" style="left:42px;top:163px"><i style="height:153px;background:#edf3c6;border-color:#a8c107"></i><span>First Assigned</span></div>
+									<div class="hd-d__bar" style="left:169px;top:128px"><i style="height:188px;background:#fbf1d1;border-color:#ecbb1c"></i><span>First Replied</span></div>
+									<div class="hd-d__bar" style="left:295px;top:194px"><i style="height:122px;background:#cbeed9;border-color:#0dab4c"></i><span>Resolved</span></div>
+									<div class="hd-d__bar" style="left:421px;top:128px"><i style="height:188px;background:#d8dbf0;border-color:#3f51b5"></i><span>Closed</span></div>
+									<img class="hd-d__baseline" src={`${A}/dash/line-axis.svg`} alt="" />
+								</section>
+								<!-- Tasks To do -->
+								<section class="hd-d__panel hd-d__panel--tasks">
+									<div class="hd-d__ph"><span class="hd-d__pt"><img src={`${A}/dash/task-alt-24.svg`} alt="" width="24" height="24" />Tasks To do</span><span class="hd-sb hd-sb--sm"><img src={`${A}/dash/add-circle-16.svg`} alt="" width="16" height="16" />Add Task</span></div>
+									<ul class="hd-d__tasks">
+										{tasks.map((t, i) => (
+											<li>
+												<img src={`${A}/dash/checkbox-16.svg`} alt="" width="16" height="16" />
+												{i === 3 ? <span class="hd-d__task-2"><span>{t}</span><em>Due on 04/02/2025 at 9:40PM | <u>#3434</u></em></span> : <span>{t}</span>}
+												{i === 0 && <span class="hd-d__task-tools"><span class="hd-sb hd-sb--tool"><img src={`${A}/dash/account-circle-12.svg`} alt="" width="12" height="12" /></span><span class="hd-sb hd-sb--tool"><img src={`${A}/dash/pencil.svg`} alt="" width="12" height="12" /></span><span class="hd-sb hd-sb--tool"><img src={`${A}/dash/delete-bin.svg`} alt="" width="12" height="12" /></span></span>}
+											</li>
+										))}
+									</ul>
+								</section>
+								<!-- Support email & portal -->
+								<section class="hd-d__panel hd-d__panel--setup">
+									<div class="hd-d__setup">
+										<div class="hd-d__setup-row"><span class="hd-d__setup-ic"><img src={`${A}/dash/mail.svg`} alt="" width="24" height="24" /></span><div><p class="hd-d__setup-l">Your Primary Support Email is</p><span class="hd-d__pill">support@btestt.desk365.io<img src={`${A}/dash/file-copy.svg`} alt="" width="14" height="14" /></span><p class="hd-d__setup-d">Any emails sent here will automatically be converted into tickets. You can also set up a custom email from <span>settings</span>.</p></div></div>
+										<div class="hd-d__setup-row"><span class="hd-d__setup-ic"><img src={`${A}/dash/support-portal.svg`} alt="" width="24" height="24" /></span><div><p class="hd-d__setup-l">Your support portal</p><span class="hd-d__pill hd-d__pill--wide">https://bhushantest.kanidesk.com/support<img src={`${A}/dash/file-copy.svg`} alt="" width="14" height="14" /></span><p class="hd-d__setup-d">An online portal built for your customers to log tickets, browse support articles, and manage requests.</p></div></div>
+									</div>
+								</section>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<svg class="hd-cursor" data-cursor viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 7.5-6.2 1.6L10 18.5z" fill="#1f2347" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" /></svg>
+		</div>
+	</div>
+	<figcaption class="hd__controls">
+		<span class="hd__sr">Interactive Desk365 product demo: a customer asks the AI Agent in the chat widget, the issue arrives in the ticket list, the agent answers it with the in-app AI Agent, and the system dashboard updates.</span>
+		<div class="hd__steps" role="tablist" aria-label="Demo steps">
+			{steps.map((st, n) => (
+				<button type="button" role="tab" class="hd__step" data-step-btn={st.id} aria-selected={n === 0 ? 'true' : 'false'}>
+					<span class="hd__step-num">{n + 1}</span><span class="hd__step-label">{st.label}</span><span class="hd__step-bar"><i></i></span>
+				</button>
+			))}
+		</div>
+		<button type="button" class="hd__play" data-play aria-label="Pause demo" aria-pressed="false" hidden>
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path class="hd__pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /><path class="hd__play-icon" d="M7 5l12 7-12 7z" fill="currentColor" /></svg>
+		</button>
+	</figcaption>
+</figure>
+
+<script>
+	import { initHeroDemo } from '../scripts/hero-demo';
+	initHeroDemo();
+</script>
