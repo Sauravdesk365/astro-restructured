@@ -56,7 +56,7 @@ Last verification run: 2026-12-27T13:32:19.203Z
 | E-17 | ServiceLoop: the illustration rebuilt from its Figma layers (10571:6525; phone crop per 11265:455) with purposeful motion: ring draws clockwise, dots/connectors/pills arrive as it passes them, direction ring turns slowly, centre glow breathes; pill and chip hover states; paused offscreen; static under reduced motion | src/components/ServiceLoop.astro, src/styles/service-loop.css, public/assets/hero-demo/loop | I-18 |
 | E-18 | Homepage 2026: the English homepage rebuilt from the Figma frames 'Homepage 2026 – Desktop 1920' and 'Mobile 390', including banner, header, mega menus, mobile drawer, four-step demo, all sections and footer | src/pages/index.astro, src/layouts/HomepageLayout.astro, src/components/homepage/, src/styles/homepage/, src/scripts/homepage/, src/data/homepage-*.ts, public/images/homepage/ |  |
 | E-19 | Project restructure adopted: page folders by site section, purpose-named partials and styles, two CSS bundles per page, one image root; homepage and design layer renamed to the project conventions | whole project |  |
-| E-20 | Homepage feedback round: AI gradient, full-stage AI Agent chat with knowledge base lookup, interactive dashboard step, new type scale, Solutions video, plug without glow, underlined footer headings | src/components/homepage/, src/styles/homepage/, src/scripts/homepage/, src/data/homepage-navigation.ts |  |
+| E-20 | Homepage feedback round: AI gradient, full-stage AI Agent chat with knowledge base lookup, interactive dashboard step, Solutions video, plug without glow, underlined footer headings | src/components/homepage/, src/styles/homepage/, src/scripts/homepage/, src/data/homepage-navigation.ts |  |
 
 ## Outstanding issues
 
@@ -68,7 +68,6 @@ Last verification run: 2026-12-27T13:32:19.203Z
 - **O-07** — Ticket list screen: the Figma frame (526:283) uses an older light sidebar; the demo uses the newer dark "Final Nav bar" (5714:4278, also on the dashboard) on every screen for consistency. Swap back if the light sidebar is preferred.
 - **O-09** — Blog links on the 2026 homepage taken from Figma are unverified: /blog/desk365-2026-roundup/ and /blog/managing-hr-finance-tickets-for-bank-employees/ appear nowhere else in the site. Confirm the posts are published before launch.
 - **O-10** — The 2026 header and footer are on the English homepage only. The other pages and the translated homepages keep the previous design.
-- **O-11** — The new type scale (85/53/20/18/16) is on the 2026 homepage only. The other 140 pages have no 2026 Figma design; at 1440px most use H1 40-50px, H2 24-32px and body 16px.
 
 ## Pages
 

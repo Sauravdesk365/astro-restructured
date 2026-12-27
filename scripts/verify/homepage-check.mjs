@@ -83,8 +83,8 @@ parts.push(async () => { // ---- mobile, lower half
 });
 parts.push(async () => { // ---- Figma type sizes, AI gradient, footer underlines, plug
   const size = (p, s) => p.locator(s).first().evaluate((e) => parseFloat(getComputedStyle(e).fontSize));
-  const want = { '.homepage-heading-1': [85, 34], 'main .homepage-heading-2': [53, 28], '.hero__subtitle': [20, 16], 'main .homepage-body-medium': [20, 16], '.hero__actions .homepage-button': [18, 16], 'main .homepage-body-small': [16, 16], '.hero__note': [16, 16], '.why-choose .homepage-small-print': [16, 16], '.homepage-nav__link': [16], '.homepage-menu__label': [20], '.homepage-menu__description': [14] };
-  for (const [i, w] of [[0, 1920], [0, 1280], [1, 390]]) {
+  const want = { '.homepage-heading-1': [84, 34], 'main .homepage-heading-2': [56, 28], '.hero__subtitle': [24, 16], 'main .homepage-body-medium': [20, 16], '.hero__actions .homepage-button': [18, 18], 'main .homepage-body-small': [18, 16], '.hero__note': [18, 15], '.why-choose .homepage-small-print': [16, 16], '.homepage-nav__link': [18], '.homepage-menu__label': [16], '.homepage-menu__description': [14] };
+  for (const [i, w] of [[0, 1920], [2, 1280], [1, 390]]) {
     const p = await open(w, 900);
     for (const [s, v] of Object.entries(want)) if (v[i]) ok(`${s} is ${v[i]}px at ${w}`, Math.abs(await size(p, s) - v[i]) < 0.1, await size(p, s));
     const ai = await p.locator('.homepage-heading-1 .homepage-highlight-ai').evaluateAll((l) => l.map((e) => [e.textContent, getComputedStyle(e).backgroundImage, getComputedStyle(e).webkitTextFillColor]));

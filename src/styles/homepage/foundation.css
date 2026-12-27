@@ -2,7 +2,7 @@
    Source: Figma "Desk 365 Website" › Ads & Social Media › "Homepage 2026 – Desktop 1920" (12429:3559)
    and "Homepage 2026 – Mobile 390" (12559:24880). Variables and text styles mirror the Figma
    collection ("Desk365 Home / …" desktop, "Desk365 Home Mobile / …" mobile). Sizes interpolate
-   linearly from the 390 frame to the 1920 frame with --fluid-unit; type uses --type-unit. */
+   linearly from the 390 frame to the 1920 frame with --fluid-unit. */
 
 @font-face {
   font-family: 'Roboto';
@@ -50,23 +50,18 @@
   --gutter: clamp(20px, calc(20px + 180 * (100vw - 390px) / 1530), 200px);
   --section-y: clamp(56px, calc(56px + 64 * (100vw - 390px) / 1530), 120px);
 
-  /* type (mobile 390px → desktop). --type-unit reaches 1px at 1280px, so every desktop width shows
-     the sizes of the Figma text styles and tablets scale in between. */
-  --type-unit: clamp(0px, calc((100vw - 390px) / 890), 1px);
-  --font-size-h1: calc(min(34px, 9vw) + 51 * var(--type-unit));
-  --font-size-h2: calc(28px + 25 * var(--type-unit));
-  --font-size-h3: calc(22px + 10 * var(--type-unit));
-  --font-size-h4: calc(18px + 4 * var(--type-unit));
-  --font-size-body-l: calc(16px + 4 * var(--type-unit));
-  --font-size-body-m: calc(16px + 4 * var(--type-unit));
-  --font-size-body-s: 16px;
-  --font-size-eyebrow: calc(16px + 4 * var(--type-unit));
-  --font-size-label: calc(16px + 2 * var(--type-unit));
-  --font-size-label-s: 16px;
+  /* type (mobile → desktop) */
+  --font-size-h1: calc(min(34px, 9vw) + 50 * var(--fluid-unit));
+  --font-size-h2: clamp(28px, calc(28px + 28 * (100vw - 390px) / 1530), 56px);
+  --font-size-h3: clamp(22px, calc(22px + 10 * (100vw - 390px) / 1530), 32px);
+  --font-size-h4: clamp(18px, calc(18px + 4 * (100vw - 390px) / 1530), 22px);
+  --font-size-body-l: clamp(16px, calc(16px + 8 * (100vw - 390px) / 1530), 24px);
+  --font-size-body-m: clamp(16px, calc(16px + 4 * (100vw - 390px) / 1530), 20px);
+  --font-size-body-s: clamp(16px, calc(16px + 2 * (100vw - 390px) / 1530), 18px);
+  --font-size-eyebrow: clamp(16px, calc(16px + 8 * (100vw - 390px) / 1530), 24px);
+  --font-size-label: 18px;
+  --font-size-label-s: clamp(15px, calc(15px + 1 * (100vw - 390px) / 1530), 16px);
   --font-size-quote: clamp(24px, calc(24px + 24 * (100vw - 390px) / 1530), 48px);
-  --font-size-navigation: 16px;
-  --font-size-menu-title: 20px;
-  --font-size-menu-subtext: 14px;
 
   font-family: Roboto, system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-variation-settings: 'wdth' 100;
@@ -93,15 +88,15 @@ body.homepage { margin: 0; }
 .homepage-section-heading--left { align-items: flex-start; text-align: left; margin-inline: 0; }
 
 /* ---------- Type ---------- */
-.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 51.8 * var(--type-unit)); letter-spacing: calc(-2.55 * var(--type-unit)); color: var(--color-heading); }
-.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 27.5 * var(--type-unit)); letter-spacing: calc(-1.06 * var(--type-unit)); color: var(--color-heading); }
-.homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.32 * var(--type-unit)); color: var(--color-heading); }
+.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 50.7 * var(--fluid-unit)); letter-spacing: calc(-2.52 * var(--fluid-unit)); color: var(--color-heading); }
+.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 31 * var(--fluid-unit)); letter-spacing: calc(-1.12 * var(--fluid-unit)); color: var(--color-heading); }
+.homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.32 * var(--fluid-unit)); color: var(--color-heading); }
 .homepage-heading-4 { font-weight: 500; font-size: var(--font-size-h4); line-height: 1.32; color: var(--color-heading); }
 .homepage-body-large { font-size: var(--font-size-body-l); line-height: 1.5; }
 .homepage-body-medium { font-size: var(--font-size-body-m); line-height: 1.5; }
 .homepage-body-small { font-size: var(--font-size-body-s); line-height: 1.52; }
 .homepage-small-print { font-size: 16px; line-height: 24px; }
-.homepage-caption { font-size: 16px; line-height: 1.48; }
+.homepage-caption { font-size: 15px; line-height: 1.48; }
 .homepage-highlight-ai { background: var(--ai-gradient); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 
 /* ---------- Buttons (Home / Button 12429:3751) ---------- */

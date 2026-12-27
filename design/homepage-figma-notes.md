@@ -43,10 +43,9 @@ Figma file KJpwOAG5nwtbuKLoPxuNEh, page "Ads & Social Media" (3358:2943). Figma 
 brand #3f51b5, brand-hover #324191, heading #26316d, text #444963, text-muted #6c749d, surface #fff, surface-tint #f5f6ff,
 surface-soft #ebedf8, surface-band #f9faff, border #e2e3eb, skeleton #d8dbf0, ai-purple #9b23ea, success #688e0e / soft #edf5d8,
 connector #c4c7d8, card-shadow #d6d7f2. Radius sm 12, lg 24, xl 40, xs 8, full 999.
-Type (desktop, reached at 1280px; tablets scale in between; mobile in brackets): H1 85/1.08 -3% (34/40); H2 53/1.16 -2% (28/34);
-H3 32/1.26 -1% (22); H4 22/1.32 (18-22); Body 20/1.5 (16); Body S, Caption, Note, navbar 16; CTA label 18/1.3 (16); Eyebrow and
-capability chips 20 (16); menu item title 20/26, menu subtext 14/20; Quote 48/1.3 -1.5%. "AI" in the H1:
-linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
+Type: H1 84/1.08 -3%; H2 56/1.16 -2%; H3 32/1.26 -1%; H4 22/1.32; Body L 24/1.5; Body M 20/1.5; Body S 18/1.52;
+Label L 24 Reg; Label 18 Med/1.3; Label S 16 Med/1.4; Eyebrow 24 Reg/1.4; Caption 15/1.48; Small 16/24; Note 18/1.4; Quote 48/1.3 -1.5%;
+menu item title 16/22, menu subtext 14/20. "AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
 Effects: Card = 0 16 48 -8 #3F51B51A + 0 2 6 0 #3F51B50F; Live card = 0 2 8 #d6d7f2.
 Desktop side padding 200 (content 1520).
 

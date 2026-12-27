@@ -148,3 +148,7 @@ video, testimonial over the wave lines and the comparison button touching its co
 - The two unexplained captures (government page, helpdesk-notifications) are a screenshot-timing artifact: in repeat runs
   the blank image appears in either build, and matching captures are pixel-identical.
 - Throttled mobile: LCP home 216 → 128, pricing 316 → 156, features 132 → 128, SLA 172 → 108, CCKeys 148 → 132 ms; CLS equal or lower.
+
+**Font sizes reverted afterwards** (user request): the type scale of this round (85/53/20/18/16) was undone in Figma and in the
+code, and every text is back to its size before the round. The other changes of the round stay. Homepage checks: 178/178, now
+asserting the restored sizes.
