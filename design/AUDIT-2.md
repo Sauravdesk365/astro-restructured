@@ -152,3 +152,7 @@ video, testimonial over the wave lines and the comparison button touching its co
 **Font sizes reverted afterwards** (user request): the type scale of this round (85/53/20/18/16) was undone in Figma and in the
 code, and every text is back to its size before the round. The other changes of the round stay. Homepage checks: 178/178, now
 asserting the restored sizes.
+
+**Current website's desktop font sizes and menu icons** (user request): every desktop text now has the size its counterpart has on
+the current website (measured on the local copy at 1440 and 1920), and all 28 dropdown items have the current website's icon, also in
+the phone menu. The homepage checks assert each size at 1920, 1280 and 390 and each icon.

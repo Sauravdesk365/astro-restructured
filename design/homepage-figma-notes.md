@@ -43,9 +43,15 @@ Figma file KJpwOAG5nwtbuKLoPxuNEh, page "Ads & Social Media" (3358:2943). Figma 
 brand #3f51b5, brand-hover #324191, heading #26316d, text #444963, text-muted #6c749d, surface #fff, surface-tint #f5f6ff,
 surface-soft #ebedf8, surface-band #f9faff, border #e2e3eb, skeleton #d8dbf0, ai-purple #9b23ea, success #688e0e / soft #edf5d8,
 connector #c4c7d8, card-shadow #d6d7f2. Radius sm 12, lg 24, xl 40, xs 8, full 999.
-Type: H1 84/1.08 -3%; H2 56/1.16 -2%; H3 32/1.26 -1%; H4 22/1.32; Body L 24/1.5; Body M 20/1.5; Body S 18/1.52;
-Label L 24 Reg; Label 18 Med/1.3; Label S 16 Med/1.4; Eyebrow 24 Reg/1.4; Caption 15/1.48; Small 16/24; Note 18/1.4; Quote 48/1.3 -1.5%;
-menu item title 16/22, menu subtext 14/20. "AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
+Type (desktop sizes are the current website's, by role; phone sizes in brackets): H1 46/52 -3% (34); H2 32/42 -2% (28);
+H3 24/30 (22); H4 18/24; Eyebrow, Body L and Body M 18/27 (16); Body S 16/24; Label (main buttons) 16; Note 14/21.
+By section: Stat 35.2/42 (22); Channel title 20; ITSM title 22, text and link 17; Why title 19; Table 15, heading 14, button and note 12;
+Quote 21/31, name 15.5, role 13.5 (22, 16, 16); Reviewers title 24 (16); Security text 17, note 13; Blog category 13, link 14 (16);
+Navigation 14; Header buttons 15; Menu title 16/19, subtext 12/18; Footer heading 14, links 12 (14), contact 14.
+Weights stay as designed. No counterpart on the current site, so chosen to match: banner 16/14/12, capability chips 16, blog cover title 24.
+"AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
+Menu icons: 36px tiles (32px in the phone menu), components "Home / Menu icon / …", from "Lighter BG Icons Sets" (10693:251),
+files in `public/images/homepage/menu/`, set per item in `src/data/homepage-navigation.ts`.
 Effects: Card = 0 16 48 -8 #3F51B51A + 0 2 6 0 #3F51B50F; Live card = 0 2 8 #d6d7f2.
 Desktop side padding 200 (content 1520).
 

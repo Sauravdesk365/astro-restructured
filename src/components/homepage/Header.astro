@@ -4,6 +4,7 @@
 // Mobile (< 1080px): hamburger opens a full-height drawer with accordions.
 import { nav, languages, links, type NavMenu } from '../../data/homepage-navigation';
 const A = '/images/homepage/header';
+const M = '/images/homepage/menu'; // the current website's menu icons (Figma "Lighter BG Icons Sets" 10693:251)
 const itemClass = (m: NavMenu) => ['homepage-nav__item', { 'homepage-nav__item--wide': !!m.video }];
 import VideoCard from './VideoCard.astro';
 ---
@@ -29,7 +30,7 @@ import VideoCard from './VideoCard.astro';
 											{g.title && <p class="homepage-menu__title">{g.title}</p>}
 											<ul class="homepage-menu__items">
 												{g.items.map((it) => (
-													<li><a class="homepage-menu__link" href={it.href}><span class="homepage-menu__label">{it.label}</span>{it.desc && <span class="homepage-menu__description">{it.desc}</span>}</a></li>
+													<li><a class="homepage-menu__link" href={it.href}><img class="homepage-menu__icon" src={`${M}/${it.icon}`} alt="" width="36" height="36" loading="lazy" /><span class="homepage-menu__copy"><span class="homepage-menu__label">{it.label}</span>{it.desc && <span class="homepage-menu__description">{it.desc}</span>}</span></a></li>
 												))}
 											</ul>
 											{g.more && <a class="homepage-button homepage-button--link homepage-button--small homepage-menu__more" href={g.more.href}>{g.more.label}<span class="homepage-arrow" aria-hidden="true"></span></a>}
@@ -71,7 +72,7 @@ import VideoCard from './VideoCard.astro';
 					{m.groups!.map((g) => (
 						<div class="homepage-drawer__submenu">
 							{g.title && <p class="homepage-menu__title">{g.title}</p>}
-							{g.items.map((it) => <a class="homepage-drawer__item" href={it.href}>{it.label}</a>)}
+							{g.items.map((it) => <a class="homepage-drawer__item" href={it.href}><img class="homepage-menu__icon" src={`${M}/${it.icon}`} alt="" width="32" height="32" loading="lazy" />{it.label}</a>)}
 							{g.more && <a class="homepage-drawer__item homepage-drawer__item--more" href={g.more.href}>{g.more.label}</a>}
 						</div>
 					))}

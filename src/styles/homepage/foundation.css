@@ -50,18 +50,17 @@
   --gutter: clamp(20px, calc(20px + 180 * (100vw - 390px) / 1530), 200px);
   --section-y: clamp(56px, calc(56px + 64 * (100vw - 390px) / 1530), 120px);
 
-  /* type (mobile → desktop) */
-  --font-size-h1: calc(min(34px, 9vw) + 50 * var(--fluid-unit));
-  --font-size-h2: clamp(28px, calc(28px + 28 * (100vw - 390px) / 1530), 56px);
-  --font-size-h3: clamp(22px, calc(22px + 10 * (100vw - 390px) / 1530), 32px);
-  --font-size-h4: clamp(18px, calc(18px + 4 * (100vw - 390px) / 1530), 22px);
-  --font-size-body-l: clamp(16px, calc(16px + 8 * (100vw - 390px) / 1530), 24px);
-  --font-size-body-m: clamp(16px, calc(16px + 4 * (100vw - 390px) / 1530), 20px);
-  --font-size-body-s: clamp(16px, calc(16px + 2 * (100vw - 390px) / 1530), 18px);
-  --font-size-eyebrow: clamp(16px, calc(16px + 8 * (100vw - 390px) / 1530), 24px);
-  --font-size-label: 18px;
-  --font-size-label-s: clamp(15px, calc(15px + 1 * (100vw - 390px) / 1530), 16px);
-  --font-size-quote: clamp(24px, calc(24px + 24 * (100vw - 390px) / 1530), 48px);
+  /* type: phone size + difference to the current website's desktop size, reached at 900px (--type-unit: 0 → 1px) */
+  --type-unit: clamp(0px, calc((100vw - 390px) / 510), 1px);
+  --font-size-h1: calc(min(34px, 9vw) + 12 * var(--type-unit));
+  --font-size-h2: calc(28px + 4 * var(--type-unit));
+  --font-size-h3: calc(22px + 2 * var(--type-unit));
+  --font-size-h4: 18px;
+  --font-size-body-l: calc(16px + 2 * var(--type-unit));
+  --font-size-body-m: calc(16px + 2 * var(--type-unit));
+  --font-size-body-s: 16px;
+  --font-size-eyebrow: calc(16px + 2 * var(--type-unit));
+  --font-size-label: 16px;
 
   font-family: Roboto, system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-variation-settings: 'wdth' 100;
@@ -88,15 +87,15 @@ body.homepage { margin: 0; }
 .homepage-section-heading--left { align-items: flex-start; text-align: left; margin-inline: 0; }
 
 /* ---------- Type ---------- */
-.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 50.7 * var(--fluid-unit)); letter-spacing: calc(-2.52 * var(--fluid-unit)); color: var(--color-heading); }
-.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 31 * var(--fluid-unit)); letter-spacing: calc(-1.12 * var(--fluid-unit)); color: var(--color-heading); }
-.homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.32 * var(--fluid-unit)); color: var(--color-heading); }
+.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 12 * var(--type-unit)); letter-spacing: calc(-1.38 * var(--type-unit)); color: var(--color-heading); }
+.homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 8 * var(--type-unit)); letter-spacing: calc(-0.64 * var(--type-unit)); color: var(--color-heading); }
+.homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.24 * var(--type-unit)); color: var(--color-heading); }
 .homepage-heading-4 { font-weight: 500; font-size: var(--font-size-h4); line-height: 1.32; color: var(--color-heading); }
 .homepage-body-large { font-size: var(--font-size-body-l); line-height: 1.5; }
 .homepage-body-medium { font-size: var(--font-size-body-m); line-height: 1.5; }
 .homepage-body-small { font-size: var(--font-size-body-s); line-height: 1.52; }
-.homepage-small-print { font-size: 16px; line-height: 24px; }
-.homepage-caption { font-size: 15px; line-height: 1.48; }
+.homepage-small-print { font-size: 14px; line-height: 21px; }
+.homepage-caption { font-size: 14px; line-height: 21px; }
 .homepage-highlight-ai { background: var(--ai-gradient); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
 
 /* ---------- Buttons (Home / Button 12429:3751) ---------- */
@@ -131,7 +130,7 @@ body.homepage { margin: 0; }
 .homepage-button--link { --fg: var(--color-brand); }
 .homepage-button--link.homepage-button--on-brand { --fg: #fff; }
 .homepage-button--link.homepage-button--on-brand:hover { --fg: #fff; }
-.homepage-button--link.homepage-button--small { font-size: 16px; }
+.homepage-button--link.homepage-button--small { font-size: 14px; }
 .homepage-arrow {
   flex: none;
   width: 20px;
