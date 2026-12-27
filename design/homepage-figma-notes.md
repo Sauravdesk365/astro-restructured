@@ -111,3 +111,4 @@ buttons 16, the comparison table 16, notes under buttons 14, demo and artwork la
   Pages change after 7 seconds and hold on hover, focus and touch.
 - 48-120px white space between the closing panel and the footer. Banner 48px high (was 72).
 - Menu text 15px, dropdown descriptions 15px, 12px between entries (4px on screens lower than 820px). Footer links 15px, headings 16px.
+- Footer background #26316d, the banner's blue, without gradient (desktop and phone). Language menu 15px, wide names on one line.
