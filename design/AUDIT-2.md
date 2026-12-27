@@ -156,3 +156,6 @@ asserting the restored sizes.
 **Current website's desktop font sizes and menu icons** (user request): every desktop text now has the size its counterpart has on
 the current website (measured on the local copy at 1440 and 1920), and all 28 dropdown items have the current website's icon, also in
 the phone menu. The homepage checks assert each size at 1920, 1280 and 390 and each icon.
+
+**Hero title 66px and smaller product demo** (user request): the demo is 1120px wide at 1920 (was 1440) and about 1040px at 1440
+(was 1150). Labels under 16px inside its screens were set larger, so the smallest text is 11px at 1440 (was 10.4px).

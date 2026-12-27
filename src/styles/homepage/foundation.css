@@ -50,9 +50,9 @@
   --gutter: clamp(20px, calc(20px + 180 * (100vw - 390px) / 1530), 200px);
   --section-y: clamp(56px, calc(56px + 64 * (100vw - 390px) / 1530), 120px);
 
-  /* type: phone size + difference to the current website's desktop size, reached at 900px (--type-unit: 0 → 1px) */
+  /* type: phone size + difference to the desktop size (the current website's; H1 is 66), reached at 900px (--type-unit: 0 → 1px) */
   --type-unit: clamp(0px, calc((100vw - 390px) / 510), 1px);
-  --font-size-h1: calc(min(34px, 9vw) + 12 * var(--type-unit));
+  --font-size-h1: calc(min(34px, 9vw) + 32 * var(--type-unit));
   --font-size-h2: calc(28px + 4 * var(--type-unit));
   --font-size-h3: calc(22px + 2 * var(--type-unit));
   --font-size-h4: 18px;
@@ -87,7 +87,7 @@ body.homepage { margin: 0; }
 .homepage-section-heading--left { align-items: flex-start; text-align: left; margin-inline: 0; }
 
 /* ---------- Type ---------- */
-.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 12 * var(--type-unit)); letter-spacing: calc(-1.38 * var(--type-unit)); color: var(--color-heading); }
+.homepage-heading-1 { font-weight: 500; font-size: var(--font-size-h1); line-height: calc(40px + 34 * var(--type-unit)); letter-spacing: calc(-1.98 * var(--type-unit)); color: var(--color-heading); }
 .homepage-heading-2 { font-weight: 500; font-size: var(--font-size-h2); line-height: calc(34px + 8 * var(--type-unit)); letter-spacing: calc(-0.64 * var(--type-unit)); color: var(--color-heading); }
 .homepage-heading-3 { font-weight: 500; font-size: var(--font-size-h3); line-height: 1.26; letter-spacing: calc(-0.24 * var(--type-unit)); color: var(--color-heading); }
 .homepage-heading-4 { font-weight: 500; font-size: var(--font-size-h4); line-height: 1.32; color: var(--color-heading); }
