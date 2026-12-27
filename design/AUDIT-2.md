@@ -166,3 +166,6 @@ side at 75% (was 60%). Phone: ring unchanged, card titles 18 and text 16. The an
 
 **Comparison table** (user request): narrower, with the same width as the product demo and the current website's table (1120px at
 1920, was 1520; about 1040px at 1440, was 1153), so the columns are closer together and both blocks share their left and right edges.
+
+**Section titles 52px** (user request): all 12 titles below the hero, from 1180px up (were 32). They ease down to 28px on phones, and
+wrapped titles get balanced line breaks from 900px up.

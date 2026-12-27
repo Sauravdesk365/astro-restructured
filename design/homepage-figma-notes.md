@@ -43,7 +43,7 @@ Figma file KJpwOAG5nwtbuKLoPxuNEh, page "Ads & Social Media" (3358:2943). Figma 
 brand #3f51b5, brand-hover #324191, heading #26316d, text #444963, text-muted #6c749d, surface #fff, surface-tint #f5f6ff,
 surface-soft #ebedf8, surface-band #f9faff, border #e2e3eb, skeleton #d8dbf0, ai-purple #9b23ea, success #688e0e / soft #edf5d8,
 connector #c4c7d8, card-shadow #d6d7f2. Radius sm 12, lg 24, xl 40, xs 8, full 999.
-Type (desktop sizes are the current website's, by role; phone sizes in brackets): H1 66/74 -3% (34; 66 is a user choice, the current website has 46); H2 32/42 -2% (28);
+Type (desktop sizes are the current website's, by role; phone sizes in brackets): H1 66/74 -3% (34; 66 is a user choice, the current website has 46); H2 52/62 -2% (28; 52 is a user choice, the current website has 32);
 H3 24/30 (22); H4 18/24; Eyebrow, Body L and Body M 18/27 (16); Body S 16/24; Label (main buttons) 16; Note 14/21.
 By section: Stat 35.2/42 (22); Channel title 20; ITSM title 22, text and link 17; Why title 19; Table 15, heading 14, button and note 12;
 Quote 21/31, name 15.5, role 13.5 (22, 16, 16); Reviewers title 24 (16); Security text 17, note 13; Blog category 13, link 14 (16);
