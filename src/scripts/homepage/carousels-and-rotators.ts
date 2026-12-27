@@ -120,10 +120,11 @@ function ai() {
   const root = $('[data-ai-carousel]');
   if (!root) return;
   const slides = $$('[data-ai-slide]', root), mobile = $$('[data-ai-mobile-slide]', root), caps = $$('[data-ai-caption]', root);
-  cycle({ root, dots: $$('[data-dot]', root), count: slides.length, hold: 5800, show: (i) => {
+  const go = cycle({ root, dots: $$('[data-dot]', root), count: slides.length, hold: 5800, show: (i) => {
     slides.forEach((s, k) => { const d = (k - i + slides.length) % slides.length; s.dataset.pos = d === slides.length - 1 ? '-1' : String(d); });
     pick(mobile, i); pick(caps, i);
   } });
+  slides.forEach((s, k) => s.addEventListener('click', () => go(k)));
 }
 
 /** Customer reviews: pages of two (one on phones) that advance by themselves and can be swiped. */

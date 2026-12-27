@@ -174,3 +174,6 @@ wrapped titles get balanced line breaks from 900px up.
 text and button on desktop, a smaller compliance diagram with unchanged seals and labels, original blog thumbnails, no underline on footer link hover.
 
 **Body and card text 18px** (user request, desktop): all descriptions, card links and small labels; card titles 20px. Table and buttons stay 16px.
+
+**Feedback round of 28 December 2026**: see the last section of `homepage-figma-notes.md` (reviews carousel, lighter shadows, larger loop,
+narrower metrics, plain integration texts, colouring apps, roomier menus, shorter banner, footer gap and size).

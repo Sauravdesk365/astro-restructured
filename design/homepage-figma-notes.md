@@ -101,3 +101,13 @@ the posts' own thumbnails from the current website (`public/images/homepage/blog
 **Body and card text is 18/27 on desktop** (user choice, replaces the smaller sizes listed above): card descriptions, card links, blog category,
 security note, metrics labels, chips, testimonial name and role. Card titles went from 18-19 to 20/26 so they stay above the text. Unchanged:
 buttons 16, the comparison table 16, notes under buttons 14, demo and artwork labels, header, footer, and all phone sizes.
+
+**Feedback round of 28 December 2026** (user choices, replace what is written above):
+- Demo: 24-32px between the screen and its step names, names 18px in the heading colour. Metrics band 920px wide at 1920.
+- Service loop: 1160px wide from 1210px up (ring 414px); pills and side texts are scaled by 0.869 so they keep their size.
+- Every box uses `--shadow-box`: hairline plus the current website's `0 2px 8px #d6d7f2`. On the blue closing panel it is a soft dark shadow.
+- Integrations: the three texts have no card, same position. The apps are grey until the plug is in, then colour one after another.
+- Testimonials: the current website's section (8 reviews in pages of two, progress line, arrows, reviewers box) in the new type and colours.
+  Pages change after 7 seconds and hold on hover, focus and touch.
+- 48-120px white space between the closing panel and the footer. Banner 48px high (was 72).
+- Menu text 15px, dropdown descriptions 15px, 12px between entries (4px on screens lower than 820px). Footer links 15px, headings 16px.
