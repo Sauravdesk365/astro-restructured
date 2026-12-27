@@ -2,8 +2,10 @@
 // Header (Figma 12430:3569 desktop, 12559:24881 mobile). Dropdown contents are the site's
 // existing mega-menu entries (src/data/homepage-navigation.ts). Desktop: hover/focus/click panels.
 // Mobile (< 1080px): hamburger opens a full-height drawer with accordions.
-import { nav, languages, links } from '../../data/homepage-navigation';
+import { nav, languages, links, type NavMenu } from '../../data/homepage-navigation';
 const A = '/images/homepage/header';
+const itemClass = (m: NavMenu) => ['homepage-nav__item', { 'homepage-nav__item--wide': !!m.video }];
+import VideoCard from './VideoCard.astro';
 ---
 <header class="homepage-header" data-header>
 	<div class="homepage-header__bar homepage-container">
@@ -13,7 +15,7 @@ const A = '/images/homepage/header';
 		<nav class="homepage-nav" aria-label="Main">
 			<ul class="homepage-nav__list">
 				{nav.map((m, i) => (
-					<li class="homepage-nav__item" data-nav-item>
+					<li class:list={itemClass(m)} data-nav-item>
 						{m.href ? (
 							<a class="homepage-nav__link" href={m.href}>{m.label}</a>
 						) : (
@@ -33,6 +35,7 @@ const A = '/images/homepage/header';
 											{g.more && <a class="homepage-button homepage-button--link homepage-button--small homepage-menu__more" href={g.more.href}>{g.more.label}<span class="homepage-arrow" aria-hidden="true"></span></a>}
 										</div>
 									))}
+									{m.video && <VideoCard {...m.video} />}
 								</div>
 							</>
 						)}
@@ -72,6 +75,7 @@ const A = '/images/homepage/header';
 							{g.more && <a class="homepage-drawer__item homepage-drawer__item--more" href={g.more.href}>{g.more.label}</a>}
 						</div>
 					))}
+					{m.video && <div class="homepage-drawer__submenu"><VideoCard {...m.video} /></div>}
 				</details>
 			))}
 			<details class="homepage-drawer__group">
@@ -88,3 +92,8 @@ const A = '/images/homepage/header';
 		</div>
 	</div>
 </header>
+
+<dialog class="homepage-video-lightbox" aria-label="Video" data-video-lightbox>
+	<button type="button" class="homepage-video-lightbox__close" aria-label="Close video" data-video-close></button>
+	<div class="homepage-video-lightbox__frame" data-video-frame></div>
+</dialog>

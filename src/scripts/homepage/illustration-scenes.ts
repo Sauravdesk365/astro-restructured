@@ -103,7 +103,6 @@ function plug() {
     });
     looping(root, 8900, [
       cable('Black plug and cable', 30, -10), cable('Desk365 plug and cable', -14, 5),
-      ['[data-layer="Spark"]', [[1500, { opacity: 0, transform: 'scale(0.5)', easing: OUT }], [1750, { opacity: 1, transform: 'none' }], [2300, { opacity: 0.55, transform: 'none' }], [8000, { opacity: 0.55, transform: 'none' }], [8400, { opacity: 0, transform: 'scale(0.6)' }]]],
       ...app(['Teams', 'Jira', 'Copilot'], 1850), ...app(['Power BI', 'Entra ID', 'Power Automate'], 2450), ...app(['Intune', 'Asana'], 3050),
     ], 3900);
   }

@@ -1,11 +1,13 @@
-// Functional, keyboard, overflow and link checks for the 2026 homepage (local only; externals blocked).
+// Functional, keyboard, overflow, link and design checks for the 2026 homepage (local only; externals
+// blocked). The parts are independent, each with its own page, and run at the same time.
 import { chromium } from 'playwright'; import fs from 'node:fs'; import path from 'node:path';
 const base = 'http://localhost:4371/'; let pass = 0; const fails = [];
 const ok = (n, c, x = '') => { c ? pass++ : fails.push(n + (x !== '' ? ` → ${JSON.stringify(x)}` : '')); };
 const b = await chromium.launch(); const errs = [];
 const open = async (w, h, o = {}) => { const c = await b.newContext({ viewport: { width: w, height: h }, ...o }); const p = await c.newPage(); await p.route('**/*', (r) => { const u = new URL(r.request().url()); return u.hostname === 'localhost' || u.protocol === 'data:' ? r.continue() : r.abort(); }); p.on('pageerror', (e) => errs.push(`${w}: ${e.message}`)); p.on('console', (m) => m.type() === 'error' && !/ERR_FAILED/.test(m.text()) && errs.push(`${w}: ${m.text()}`)); p.on('response', (r) => r.status() >= 400 && errs.push(`${w}: ${r.status()} ${r.url()}`)); await p.goto(base); return p; };
 const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
-{ // ---- desktop
+const parts = [];
+parts.push(async () => { // ---- header and banner
   const p = await open(1440, 900);
   ok('banner visible', await p.isVisible('.homepage-banner'));
   await p.click('[data-banner-dot] >> nth=2'); ok('banner dot', await p.locator('[data-banner-msg]').nth(2).evaluate((e) => e.classList.contains('is-active')));
@@ -24,13 +26,19 @@ const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
   await p.keyboard.press('Escape'); await p.waitForTimeout(250); ok('escape closes and refocuses', !(await p.locator('.homepage-nav [data-nav-panel]').first().isVisible()) && await p.evaluate(() => document.activeElement.matches('[data-nav-toggle]')));
   await p.locator('.homepage-language button').click(); await p.waitForTimeout(260); ok('language menu', await p.isVisible('#homepage-language-menu') && (await p.locator('#homepage-language-menu a').count()) === 14); await p.keyboard.press('Escape');
   await p.click('[data-banner-close]'); await p.waitForTimeout(500); ok('banner closes', !(await p.isVisible('.homepage-banner'))); await p.reload(); ok('banner stays closed in session', !(await p.isVisible('.homepage-banner')));
-  // demo
+  await p.context().close();
+});
+parts.push(async () => { // ---- product demo
+  const p = await open(1440, 900);
   await see(p, '.product-demo__controls');
   for (const i of [1, 2, 3, 0]) { await p.locator('[data-demo-tab]').nth(i).click(); await p.waitForTimeout(500); ok(`demo tab ${i}`, await p.locator('[data-demo-stage="desktop"] [data-screen]').nth(i).isVisible() && (await p.locator('[data-demo-stage="desktop"] [data-screen].is-on').count()) === 1); }
   await p.click('[data-demo-pause]'); await p.waitForTimeout(60); const w1 = await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform); await p.waitForTimeout(500); ok('demo pauses', w1 === await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform)); await p.click('[data-demo-pause]'); await p.waitForTimeout(400); ok('demo resumes', w1 !== await p.locator('[data-demo-fill]').first().evaluate((e) => getComputedStyle(e).transform));
-  await p.waitForTimeout(8300); ok('demo auto-advances', await p.locator('[data-demo-tab]').nth(1).evaluate((e) => e.classList.contains('is-active')));
+  await p.waitForTimeout(10600); ok('demo auto-advances', await p.locator('[data-demo-tab]').nth(1).evaluate((e) => e.classList.contains('is-active')));
   await p.evaluate(() => scrollTo(0, 0)); const h0 = await p.locator('.hero__word.is-in').textContent(); await p.waitForTimeout(3400); ok('headline rotates', h0 !== await p.locator('.hero__word.is-in').textContent());
-  // carousels
+  await p.context().close();
+});
+parts.push(async () => { // ---- carousels
+  const p = await open(1440, 900);
   await see(p, '.customer-logos--desktop'); await p.locator('.customer-logos--desktop [data-dot]').nth(1).click(); await p.waitForTimeout(950); ok('logo page 2', await p.locator('.customer-logos--desktop [data-layer="LDF"]').evaluate((e) => { const r = e.getBoundingClientRect(); return r.right < innerWidth && r.left > 0; }));
   await see(p, '.service-loop'); const a0 = await p.locator('.service-loop .is-active[data-layer^="Pill"]').first().getAttribute('data-layer'); await p.waitForTimeout(3400); ok('loop advances', a0 !== await p.locator('.service-loop .is-active[data-layer^="Pill"]').first().getAttribute('data-layer'));
   await see(p, '.channel-showcase'); for (const i of [3, 4, 1, 2, 0]) { await p.locator('[data-channel-btn]').nth(i).click(); await p.waitForTimeout(1700); ok(`channel ${i}`, await p.locator('[data-channel-scene]').nth(i).locator('.channel-showcase__card > div').isVisible() && await p.locator('.channel-showcase__more').nth(i).isVisible() && (await p.locator('.channel-showcase__item.is-active').count()) === 1); }
@@ -39,7 +47,10 @@ const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
   await see(p, '.testimonials__inner'); await p.locator('.testimonials [data-dot]').nth(2).click(); await p.waitForTimeout(500); ok('quote 3', await p.locator('[data-quote]').nth(2).isVisible() && !(await p.locator('[data-quote]').nth(0).isVisible()));
   await see(p, '.blog-carousel'); ok('blog 4 positions', (await p.locator('[data-blog-dots] button').count()) === 4); ok('blog prev disabled', await p.locator('[data-blog-prev]').isDisabled());
   for (let i = 0; i < 3; i++) { await p.click('[data-blog-next]'); await p.waitForTimeout(700); } ok('blog reaches end', await p.locator('[data-blog-next]').isDisabled()); await p.click('[data-blog-prev]'); await p.waitForTimeout(700); ok('blog goes back', await p.locator('[data-blog-dots] button').nth(2).evaluate((e) => e.classList.contains('is-active')));
-  // links
+  await p.context().close();
+});
+parts.push(async () => { // ---- links, images, accessible names
+  const p = await open(1440, 900);
   const links = await p.evaluate(() => [...new Set([...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')))]);
   const internal = links.filter((l) => l.startsWith('/')), missing = internal.filter((l) => !fs.existsSync(path.join('dist', l.split('#')[0], 'index.html')));
   console.log('links', links.length, 'internal', internal.length, 'not in build:', missing.join(' '));
@@ -48,8 +59,8 @@ const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
   const a11y = await p.evaluate(() => { const out = []; const ids = [...document.querySelectorAll('[id]')].map((e) => e.id); ids.filter((x, i) => ids.indexOf(x) !== i).forEach((x) => out.push('dup id ' + x)); document.querySelectorAll('a,button').forEach((e) => { if (e.closest('[aria-hidden=true]') ) { if (e.tabIndex >= 0 && e.checkVisibility()) out.push('focusable in aria-hidden: ' + (e.textContent.trim() || e.outerHTML.slice(0, 80))); return; } const n = e.getAttribute('aria-label') || e.textContent.trim() || [...e.querySelectorAll('img')].map((i) => i.alt).join(''); if (!n) out.push('no name ' + e.outerHTML.slice(0, 100)); }); document.querySelectorAll('img:not([alt])').forEach((i) => out.push('no alt ' + i.src)); const hs = [...document.querySelectorAll('h1,h2,h3,h4')].map((h) => +h.tagName[1]); if (hs.filter((h) => h === 1).length !== 1) out.push('h1 count'); hs.forEach((h, i) => i && h - hs[i - 1] > 1 && out.push('heading jump at ' + i)); return out; });
   ok('a11y', a11y.length === 0, a11y);
   await p.context().close();
-}
-{ // ---- mobile
+});
+parts.push(async () => { // ---- mobile
   const p = await open(390, 844, { hasTouch: true, isMobile: true });
   await p.click('[data-drawer-toggle]'); ok('drawer opens', await p.isVisible('[data-drawer]')); await p.locator('.homepage-drawer summary').first().click(); ok('drawer group', await p.locator('.homepage-drawer__item').first().isVisible()); ok('page locked', await p.evaluate(() => document.querySelector('main').inert));
   await p.keyboard.press('Escape'); ok('drawer escape', !(await p.isVisible('[data-drawer]')));
@@ -57,6 +68,10 @@ const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
   await see(p, '.customer-logos--mobile .carousel-dots'); await p.locator('.customer-logos--mobile [data-dot]').nth(6).click(); await p.waitForTimeout(950); ok('m logos', await p.locator('.customer-logos--mobile [data-layer="LDF"]').evaluate((e) => { const r = e.getBoundingClientRect(); return r.left > 0 && r.right <= innerWidth; }));
   await see(p, '.mobile-channels__tabs'); for (const i of [2, 4, 1, 3, 0]) { await p.locator('[data-mobile-channel-tab]').nth(i).click(); await p.waitForTimeout(3200); const s = await p.evaluate((i) => { const n = ['Microsoft Teams', 'Email', 'Support Portal', 'Web Widget', 'Web Form'][i]; const row = document.querySelector(`.mobile-channels [data-layer="Row / ${n}"]`), box = document.querySelector('.mobile-channels [data-layer="Rows"]'); return { d: Math.round(row.getBoundingClientRect().top - box.getBoundingClientRect().top), o: getComputedStyle(row).opacity }; }, i); ok(`m channel ${i} lands on top`, Math.abs(s.d) < 2 && s.o === '1' && await p.locator('[data-mobile-channel-description]').nth(i).isVisible(), s); }
   await see(p, '.ai-carousel__footer'); await p.locator('.ai-carousel [data-dot]').nth(2).click(); await p.waitForTimeout(800); ok('m ai', await p.locator('[data-ai-mobile-slide]').nth(2).evaluate((e) => getComputedStyle(e).opacity === '1'));
+  await p.context().close();
+});
+parts.push(async () => { // ---- mobile, lower half
+  const p = await open(390, 844, { hasTouch: true, isMobile: true });
   await see(p, '.microsoft-hub'); await p.locator('[data-hub-app]').nth(4).click(); await p.waitForTimeout(600); ok('m hub', await p.locator('[data-hub-copy]').nth(4).isVisible() && !(await p.locator('[data-hub-copy]').nth(0).isVisible()));
   await see(p, '.itsm .segmented-control'); await p.locator('.itsm [data-switch-btn]').nth(1).click(); await p.waitForTimeout(500); ok('m itsm', await p.locator('.itsm__card').nth(1).isVisible() && !(await p.locator('.itsm__card').nth(0).isVisible()));
   await see(p, '.feature-tabs'); for (let i = 0; i < 9; i++) { await p.locator('.feature-tab').nth(i).click(); await p.waitForTimeout(430); ok(`m chip ${i}`, await p.locator('.feature-tabs [data-switch-pane]').nth(i).isVisible() && (await p.locator('.feature-tab').nth(i).textContent()) === (await p.locator('.feature-tabs [data-switch-pane] h3').nth(i).textContent())); }
@@ -65,16 +80,57 @@ const see = (p, s) => p.locator(s).first().scrollIntoViewIfNeeded();
   await see(p, '.blog-carousel .carousel-dots'); ok('m blog 6 dots', (await p.locator('[data-blog-dots] button').count()) === 6); for (let i = 0; i < 5; i++) { await p.click('[data-blog-next]'); await p.waitForTimeout(650); } ok('m blog end', await p.locator('[data-blog-next]').isDisabled());
   const small = await p.evaluate(() => [...document.querySelectorAll('button')].filter((e) => e.checkVisibility() && !e.closest('[hidden]')).map((e) => [e.getAttribute('aria-label') || e.textContent.trim(), Math.round(e.getBoundingClientRect().width), Math.round(e.getBoundingClientRect().height)]).filter(([, w, h]) => w < 20 || h < 24)); ok('m targets ≥ 24', small.length === 0, small);
   await p.context().close();
-}
-for (const w of [320, 360, 414, 600, 768, 899, 900, 1024, 1179, 1180, 1280, 1366, 1536, 1728, 2560]) {
+});
+parts.push(async () => { // ---- Figma type sizes, AI gradient, footer underlines, plug
+  const size = (p, s) => p.locator(s).first().evaluate((e) => parseFloat(getComputedStyle(e).fontSize));
+  const want = { '.homepage-heading-1': [85, 34], 'main .homepage-heading-2': [53, 28], '.hero__subtitle': [20, 16], 'main .homepage-body-medium': [20, 16], '.hero__actions .homepage-button': [18, 16], 'main .homepage-body-small': [16, 16], '.hero__note': [16, 16], '.why-choose .homepage-small-print': [16, 16], '.homepage-nav__link': [16], '.homepage-menu__label': [20], '.homepage-menu__description': [14] };
+  for (const [i, w] of [[0, 1920], [0, 1280], [1, 390]]) {
+    const p = await open(w, 900);
+    for (const [s, v] of Object.entries(want)) if (v[i]) ok(`${s} is ${v[i]}px at ${w}`, Math.abs(await size(p, s) - v[i]) < 0.1, await size(p, s));
+    const ai = await p.locator('.homepage-heading-1 .homepage-highlight-ai').evaluateAll((l) => l.map((e) => [e.textContent, getComputedStyle(e).backgroundImage, getComputedStyle(e).webkitTextFillColor]));
+    ok(`AI gradient ${w}`, ai.length === 1 && ai[0][0] === 'AI' && ai[0][1] === 'linear-gradient(121deg, rgb(255, 72, 201) 2.61%, rgb(155, 35, 234) 100.95%)' && ai[0][2] === 'rgba(0, 0, 0, 0)', ai);
+    const lines = await p.locator('.homepage-footer__heading').evaluateAll((l) => l.filter((e) => e.checkVisibility()).map((e) => { const c = getComputedStyle(e); return `${c.borderBottomWidth} ${c.borderBottomColor} ${c.paddingBottom} ${c.marginBottom}`; }));
+    ok(`footer underlines ${w}`, lines.length === 8 && new Set(lines).size === 1 && lines[0].startsWith('1px rgba(255, 255, 255, 0.32)'), lines);
+    ok(`no glow behind the plug ${w}`, (await p.locator('[data-layer="Spark"]').count()) === 0);
+    await p.context().close();
+  }
+});
+parts.push(async () => { // ---- Solutions video
+  const p = await open(1440, 900), frame = p.locator('[data-video-frame] iframe');
+  ok('video not loaded before click', (await p.locator('iframe').count()) === 0);
+  await p.locator('.homepage-nav [data-nav-toggle]').nth(1).hover(); await p.waitForTimeout(260); await p.locator('.homepage-menu [data-video]').click(); await p.waitForTimeout(350);
+  ok('video opens', await p.locator('[data-video-lightbox]').isVisible() && /embed\/Kkq67vfs5YY\?autoplay=1/.test(await frame.getAttribute('src')));
+  await p.click('[data-video-close]'); await p.waitForTimeout(300); ok('video closes, player removed, focus on menu button', !(await p.locator('[data-video-lightbox]').isVisible()) && (await frame.count()) === 0 && await p.evaluate(() => /Solutions/.test(document.activeElement.textContent) && document.activeElement.matches('[data-nav-toggle]')));
+  await p.context().close();
+  const m = await open(390, 844, { hasTouch: true, isMobile: true }); await m.click('[data-drawer-toggle]'); await m.locator('.homepage-drawer summary', { hasText: 'Solutions' }).click(); await m.locator('.homepage-drawer [data-video]').click(); await m.waitForTimeout(350);
+  ok('m video opens', await m.locator('[data-video-frame]').evaluate((e) => { const r = e.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && Math.abs(r.width / r.height - 16 / 9) < 0.02; }));
+  await m.keyboard.press('Escape'); await m.waitForTimeout(200); ok('m video closes', !(await m.locator('[data-video-lightbox]').isVisible()) && await m.isVisible('[data-drawer]')); await m.context().close();
+});
+parts.push(async () => { // ---- demo: chat fills the stage, dashboard interactions
+  for (const [w, stage, end] of [[1440, 'desktop', { All: '21 12 7 4 0 | 9 3' }], [390, 'mobile', { All: '21 12 7 4' }]]) {
+    const p = await open(w, 900), at = (t) => p.evaluate((t) => { for (const a of document.querySelector('.product-demo').getAnimations({ subtree: true })) if (!(a instanceof CSSAnimation) && !(a instanceof CSSTransition)) { a.pause(); a.currentTime = t; } }, t), q = `[data-demo-stage="${stage}"] [data-screen].is-on `;
+    const text = () => p.locator(q + '[data-filtered]').allTextContents().then((l) => l.join(' ')), shown = (l) => p.locator(q + `[data-layer="${l}"]`).first().evaluate((e) => getComputedStyle(e).opacity === '1');
+    await see(p, '.product-demo__controls'); await p.waitForTimeout(300);
+    if (stage === 'desktop') { ok('chat page fills the stage', await p.evaluate(() => { const a = document.querySelector('[data-demo-stage="desktop"]').getBoundingClientRect(), b = document.querySelector('.ai-chat-screen__support-portal').getBoundingClientRect(); return Math.abs(a.width - b.width) < 2 && Math.abs(a.height - b.height) < 2; })); await at(6700); ok('knowledge match shown', await shown('Knowledge match') && await shown('Match label') && await shown('Article token')); }
+    else { await at(4400); ok('m knowledge cue shown', await shown('Knowledge cue')); }
+    await p.locator('[data-demo-tab]').nth(3).click(); await p.waitForTimeout(400); await at(1500); await p.waitForTimeout(80); ok(`${stage} all agents`, /^52 30 17 10/.test(await text()) && await shown('Filter all'), await text());
+    await at(3200); ok(`${stage} filter menu open`, await shown('Agent menu'));
+    await at(4400); await p.waitForTimeout(80); ok(`${stage} filtered`, (await text()) === end.All && await shown('Filter group') && !(await shown('Agent menu')), await text());
+    if (stage === 'desktop') { await at(5900); ok('chart tooltip', await shown('Chart tooltip')); await at(7700); ok('task ticked', await shown('Task check')); }
+    await p.context().close();
+  }
+});
+const widths = [320, 360, 414, 600, 768, 899, 900, 1024, 1179, 1180, 1280, 1366, 1536, 1728, 2560];
+for (const start of [0, 1, 2]) parts.push(async () => { for (const w of widths.filter((_, i) => i % 3 === start)) {
   const p = await open(w, 900); const o = await p.evaluate(() => { const vw = document.documentElement.clientWidth; const clip = (e) => { for (let x = e.parentElement; x && x !== document.body; x = x.parentElement) { const s = getComputedStyle(x); if (/hidden|clip|auto|scroll/.test(s.overflowX)) return true; } return false; }; document.querySelectorAll('[data-reveal]').forEach((e) => e.classList.add('is-in')); return { sw: document.body.scrollWidth > vw + 1, els: [...document.querySelectorAll('h1,h2,h3,p,a,button,th,td,.hero__word')].filter((e) => e.checkVisibility({ visibilityProperty: true }) && !e.closest('.scaled-artboard') && !clip(e)).filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.right > vw + 1 || r.left < -1); }).slice(0, 4).map((e) => e.className + ':' + e.textContent.trim().slice(0, 30)), head: (() => { const l = document.querySelector('.homepage-nav__list'), a = document.querySelector('.homepage-header__actions'); if (!a.checkVisibility()) return 'drawer'; const r = l.getBoundingClientRect(), q = a.getBoundingClientRect(), g = document.querySelector('.homepage-header__logo').getBoundingClientRect(); return Math.round(Math.min(q.left - r.right, r.left - g.right)); })() }; });
   ok(`no overflow ${w}`, !o.sw && !o.els.length, o); ok(`header fits ${w}`, o.head === 'drawer' || o.head >= 8, o.head); if (o.head !== 'drawer') console.log(w, 'header gap', o.head);
   const words = await p.evaluate(() => { const h = document.querySelector('.hero__rotator'), c = document.querySelector('.hero__panel').clientWidth, s = document.createElement('span'); h.append(s); s.style.cssText = 'position:absolute;white-space:nowrap;visibility:hidden'; const r = JSON.parse(h.dataset.words).map((x) => (s.textContent = x, s.offsetWidth)); s.remove(); return [Math.max(...r), c]; }); ok(`headline fits ${w}`, words[0] <= words[1], words);
   await p.context().close();
-}
-{ // ---- reduced motion + no JS
+} });
+parts.push(async () => { // ---- reduced motion + no JS
   const p = await open(1440, 900, { reducedMotion: 'reduce' }); ok('rm: no hidden reveal', await p.evaluate(() => [...document.querySelectorAll('[data-reveal]')].every((e) => e.closest('.only-mobile') || getComputedStyle(e).opacity === '1'))); const t = await p.locator('.hero__word').textContent(); await p.waitForTimeout(3500); ok('rm: headline static', t === await p.locator('.hero__word').textContent()); ok('rm: answer shown', await p.locator('[data-demo-stage="desktop"] [data-screen].is-on [data-layer="Answer bubble"]').evaluate((e) => getComputedStyle(e).opacity === '1')); await p.locator('[data-demo-tab]').nth(2).click(); ok('rm: tabs work', await p.locator('[data-demo-stage="desktop"] [data-screen]').nth(2).evaluate((e) => e.classList.contains('is-on'))); await p.context().close();
   const q = await open(1440, 900, { javaScriptEnabled: false }); ok('no-js: content visible', await q.locator('.why-choose__grid li').first().evaluate((e) => getComputedStyle(e).opacity === '1').catch(() => 'n/a') !== false); await q.context().close();
-}
+});
+await Promise.all(parts.map((f, i) => f().catch((e) => fails.push(`part ${i + 1} stopped: ${e.message.split('\n')[0]}`))));
 ok('no console/page/404 errors', errs.length === 0, [...new Set(errs)]);
 console.log(`${pass} passed, ${fails.length} failed`); fails.forEach((f) => console.log(' ✗', f)); await b.close();

@@ -1,0 +1,13 @@
+---
+// Video card of the Solutions menu (Figma "Home / Menu video card" 12629:31733). Opens in the lightbox;
+// without JavaScript the link goes to the video on YouTube.
+import type { NavVideo } from '../../data/homepage-navigation';
+const { title, youtubeId, image } = Astro.props as NavVideo;
+---
+<a class="homepage-video-card" href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" rel="noopener" data-video={youtubeId} data-video-title={title}>
+	<img src={image} alt="" width="559" height="347" loading="lazy" />
+	<span class="homepage-video-card__copy">
+		<span class="homepage-video-card__title">{title}</span>
+		<span class="homepage-video-card__action">Watch video</span>
+	</span>
+</a>

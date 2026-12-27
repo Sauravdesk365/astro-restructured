@@ -17,8 +17,8 @@ const ways = [
 		</div>
 		<div class="integrations__body">
 			<div class="integrations__plug" role="img" aria-label="Desk365 plugs into Teams, Jira, Power BI, Intune, Microsoft Entra ID, Asana, Power Automate and Microsoft Copilot.">
-				<ScaledArtboard w={1240} h={620} class="only-desktop" data-plug="d" aria-hidden="true"><Plug /><i class="integration-plug__spark" data-layer="Spark"></i></ScaledArtboard>
-				<ScaledArtboard w={342} h={248} class="only-mobile" data-plug="m" aria-hidden="true"><MPlug /><i class="integration-plug__spark integration-plug__spark--mobile" data-layer="Spark"></i></ScaledArtboard>
+				<ScaledArtboard w={1240} h={620} class="only-desktop" data-plug="d" aria-hidden="true"><Plug /></ScaledArtboard>
+				<ScaledArtboard w={342} h={248} class="only-mobile" data-plug="m" aria-hidden="true"><MPlug /></ScaledArtboard>
 			</div>
 			<ul class="integration-options only-desktop">{ways.map(([t, d, i], k) => <li class="integration-option" data-reveal style={`--rd:${k * 0.1}s`}><h3 class="homepage-heading-4"><img src={`${I}/${i}`} alt="" width="32" height="32" loading="lazy" />{t}</h3><p class="homepage-body-small">{d}</p></li>)}</ul>
 			<div class="integration-accordion only-mobile" data-accordion>{ways.map(([t, d, i], k) => <div class:list={['integration-accordion__item', { 'is-open': k === 0 }]}><h3><button type="button" aria-expanded={k === 0 ? 'true' : 'false'} data-accordion-button><img src={`${I}/${i}`} alt="" width="24" height="24" />{t}<span class="integration-accordion__chevron" aria-hidden="true"></span></button></h3><div class="integration-accordion__panel"><p>{d}</p></div></div>)}</div>

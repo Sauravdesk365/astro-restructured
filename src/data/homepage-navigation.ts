@@ -4,7 +4,8 @@
 
 export interface NavItem { label: string; href: string; desc?: string }
 export interface NavGroup { title?: string; items: NavItem[]; more?: NavItem }
-export interface NavMenu { label: string; href?: string; groups?: NavGroup[] }
+export interface NavVideo { title: string; youtubeId: string; image: string }
+export interface NavMenu { label: string; href?: string; groups?: NavGroup[]; video?: NavVideo }
 
 export const nav: NavMenu[] = [
   {
@@ -29,6 +30,8 @@ export const nav: NavMenu[] = [
   },
   {
     label: 'Solutions',
+    // same video and card as the original site's Solutions menu (src/content/partials/popups/menu-solutions.html)
+    video: { title: 'Getting Started with Desk365: Your Modern Helpdesk Ticketing System', youtubeId: 'Kkq67vfs5YY', image: '/images/2025/05/Demovideo_image-1.png.webp' },
     groups: [
       {
         title: 'Industries',

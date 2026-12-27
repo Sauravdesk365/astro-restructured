@@ -124,3 +124,27 @@ The finished `Folder-restructure` layout from `../desk365-astro` was merged into
 design layer and homepage were moved onto its conventions: descriptive file, class and image names,
 images under `/images`, homepage CSS through the page's `styles` list. The first-version hero demo and
 service loop, and the previous homepage's markup, were removed (they are in git history).
+
+## Round 6: homepage feedback (Dec 27)
+
+Designed in Figma first, then coded from it: exact "AI" gradient, demo steps 1 and 4 reworked, new type scale, the
+Solutions menu's video, plug without the purple glow, underlined footer headings.
+
+| Check | Result |
+|---|---|
+| Homepage checks (now also type sizes, gradient, underlines, video, demo states) | 189/189 |
+| Functional suite, all pages | 141/141 |
+| SEO parity | 141/141 |
+| Other pages against the previous build | 141/141 identical |
+| Type check / unused files | 0 errors, 0 warnings / 0 |
+
+**Fixed during the audit:** heading letter-spacing tighter than Figma, section gaps 20-40px short, focus lost after closing the
+video, testimonial over the wave lines and the comparison button touching its column at 900-1180px.
+
+**Restructure checks completed in this round** (build before the restructure → current build)
+
+- Computed styles, 140 pages at 1440px and 390px, about 230,000 elements per width, 29 properties: no differences except up to 5
+  pages per width where a script-driven animation or carousel was read mid-run (the pages change from run to run).
+- The two unexplained captures (government page, helpdesk-notifications) are a screenshot-timing artifact: in repeat runs
+  the blank image appears in either build, and matching captures are pixel-identical.
+- Throttled mobile: LCP home 216 → 128, pricing 316 → 156, features 132 → 128, SLA 172 → 108, CCKeys 148 → 132 ms; CLS equal or lower.

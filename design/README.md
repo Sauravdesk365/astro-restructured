@@ -52,8 +52,10 @@ leaks into other pages. Node IDs, tokens and timings: [homepage-figma-notes.md](
 
 - Class names follow `<component>__<part>`. In illustrations the part is the Figma layer name.
 - `data-layer` marks the few illustration parts that scripts or CSS animate; keep those names in sync.
-- Sizes scale between the two frames through `--fluid-unit`. The desktop layout starts at 900px and
-  the full header at 1180px.
+- Spacing scales between the two frames through `--fluid-unit`. Type scales through `--type-unit`, which
+  reaches the desktop sizes at 1280px. The desktop layout starts at 900px and the full header at 1180px.
+- The Solutions menu's video is set in `src/data/homepage-navigation.ts` (`video`). `VideoCard.astro` renders it and the
+  player loads only when the card is clicked.
 - After changing homepage copy or links, run `PIN=home node scripts/verify/seo-check.mjs` and review
   the diff of `design/seo-accepted.json`. Title, meta, canonical, hreflang and JSON-LD are always
   held to the original.

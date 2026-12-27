@@ -3,7 +3,8 @@
 Figma file KJpwOAG5nwtbuKLoPxuNEh, page "Ads & Social Media" (3358:2943). Figma session 07fe70bb-6346-48a8-8939-cce402e7238c.
 - Desktop 1920: 12429:3559 (1920×17748)
 - Mobile 390: 12559:24880 (390×12915)
-- Component sheets: 12429:3560, rounds 3–7 (12516:7660, 12550:10632, 12571:30284, 12581:29324, 12596:30242)
+- Component sheets: 12429:3560, rounds 3–8 (12516:7660, 12550:10632, 12571:30284, 12581:29324, 12596:30242, 12629:31725)
+- Navbar menus, Solutions video card and lightbox: 12629:31725 (panels 12629:31742, 31811, 31780, 31791; lightbox 12629:32001)
 - Product UI components (page 12543:70 "Desk365 Product UI (editable)"): Hero L / Tickets list 12574:941, rows 12574:1055,
   new row 12574:1205, conversation 12574:1227, dashboard 12574:1502, support center 12574:1780
 
@@ -42,8 +43,10 @@ Figma file KJpwOAG5nwtbuKLoPxuNEh, page "Ads & Social Media" (3358:2943). Figma 
 brand #3f51b5, brand-hover #324191, heading #26316d, text #444963, text-muted #6c749d, surface #fff, surface-tint #f5f6ff,
 surface-soft #ebedf8, surface-band #f9faff, border #e2e3eb, skeleton #d8dbf0, ai-purple #9b23ea, success #688e0e / soft #edf5d8,
 connector #c4c7d8, card-shadow #d6d7f2. Radius sm 12, lg 24, xl 40, xs 8, full 999.
-Type: H1 84/1.08 -3 Medium; H2 56/1.16 -2; H3 32/1.26 -1; H4 22/1.32; Body L 24/1.5; Body M 20/1.5; Body S 18/1.52;
-Label L 24 Reg; Label 18 Med/1.3; Label S 16 Med/1.4; Eyebrow 24 Reg/1.4; Caption 15/1.48; Small 16/24; Note 18/1.4; Quote 48/1.3 -1.5.
+Type (desktop, reached at 1280px; tablets scale in between; mobile in brackets): H1 85/1.08 -3% (34/40); H2 53/1.16 -2% (28/34);
+H3 32/1.26 -1% (22); H4 22/1.32 (18-22); Body 20/1.5 (16); Body S, Caption, Note, navbar 16; CTA label 18/1.3 (16); Eyebrow and
+capability chips 20 (16); menu item title 20/26, menu subtext 14/20; Quote 48/1.3 -1.5%. "AI" in the H1:
+linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
 Effects: Card = 0 16 48 -8 #3F51B51A + 0 2 6 0 #3F51B50F; Live card = 0 2 8 #d6d7f2.
 Desktop side padding 200 (content 1520).
 
@@ -77,3 +80,8 @@ AI Agent | Build, train, and deploy multiple AI Agents that answer simple, repet
 AI Agent in Microsoft Teams | Give employees instant answers inside Teams. The AI Agent uses your organization’s knowledge and creates support tickets for review. | Learn about the Teams AI Agent
 AI Copilot: Summarize Ticket | Get clear, concise ticket summaries without having to read through lengthy threads. | Learn about AI Copilot
 AI Copilot: Generate KB Article | Create comprehensive knowledge base articles based on ticket details. | Learn about AI Copilot
+- Hero demo step 1 (10.6 s): cursor opens the chat from the launcher → customer types and sends → the AI Agent checks the
+  knowledge base (ring moves Quick Start → Email and Accounts, "Found in your knowledge base", article travels to the chat) → answer.
+- Hero demo step 4 (9.5 s): Tickets filter "ALL AGENTS" → "All IT Support Agents", ticket counts update → status chart tooltip →
+  a task is ticked. Average Times and the status chart keep their values: in the product they have their own filters.
+- Mobile: step 1 shows the knowledge cue beside the typing dots; step 4 taps the Tickets filter and picks a group.

@@ -321,6 +321,12 @@
    "title": "Project restructure adopted: page folders by site section, purpose-named partials and styles, two CSS bundles per page, one image root; homepage and design layer renamed to the project conventions",
    "where": "whole project",
    "resolves": []
+  },
+  {
+   "id": "E-20",
+   "title": "Homepage feedback round: AI gradient, full-stage AI Agent chat with knowledge base lookup, interactive dashboard step, new type scale, Solutions video, plug without glow, underlined footer headings",
+   "where": "src/components/homepage/, src/styles/homepage/, src/scripts/homepage/, src/data/homepage-navigation.ts",
+   "resolves": []
   }
  ],
  "outstanding": [
@@ -355,6 +361,10 @@
   {
    "id": "O-10",
    "text": "The 2026 header and footer are on the English homepage only. The other pages and the translated homepages keep the previous design."
+  },
+  {
+   "id": "O-11",
+   "text": "The new type scale (85/53/20/18/16) is on the 2026 homepage only. The other 140 pages have no 2026 Figma design; at 1440px most use H1 40-50px, H2 24-32px and body 16px."
   }
  ],
  "pages": [

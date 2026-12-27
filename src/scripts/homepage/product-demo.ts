@@ -2,24 +2,41 @@
 // "Mobile hero demo (readable)" (12576:30677).
 import { $, $$, animate, INOUT, OUT, reduced, whileVisible, type Track } from './animation-engine';
 
-interface Scene { d: number; tracks: Track[]; count?: string }
+/** `filterAt`: when the dashboard's ticket filter is applied, in ms. */
+interface Scene { d: number; tracks: Track[]; filterAt?: number }
 const show = (ms: number, y = 10, dur = 450): Track[1] => [[ms, { opacity: 0, transform: `translateY(${y}px)`, easing: OUT }], [ms + dur, { opacity: 1, transform: 'none' }]];
 const dots = (from: number, to: number): Track => ['[data-layer="Typing dots"]', [[0, { opacity: 0 }], [from, { opacity: 0 }], [from + 200, { opacity: 1 }], [to - 100, { opacity: 1 }], [to, { opacity: 0 }]]];
 const bar = (name: string, ms: number, dur: number): Track => [`[data-layer="Bar / ${name}"]`, [[ms, { transform: 'scaleY(0.01)', easing: OUT }], [ms + dur, { transform: 'none' }]]];
+/** The dashboard's Tickets dropdown: opens, highlights a group, then applies it to the KPI cards. */
+const filter = (open: number, hover: number, apply: number): Track[] => [
+  ['[data-layer="Agent menu"]', [[open, { opacity: 0, transform: 'translateY(-10px)', easing: OUT }], [open + 250, { opacity: 1, transform: 'none' }], [apply, { opacity: 1, transform: 'none' }], [apply + 200, { opacity: 0, transform: 'none' }]]],
+  ['[data-layer="Agent option"]', [[hover, { backgroundColor: '#ebedf800', color: '#333d55' }], [hover + 120, { backgroundColor: '#ebedf8', color: '#3f51b5' }]]],
+  ['[data-layer="Tickets filter"]', [[open, { borderColor: '#c9cee0' }], [open + 150, { borderColor: '#3f51b5' }], [apply, { borderColor: '#3f51b5' }], [apply + 250, { borderColor: '#c9cee0' }]]],
+  ['[data-layer="Filter all"]', [[apply, { opacity: 1 }], [apply + 120, { opacity: 0 }]]],
+  ['[data-layer="Filter group"]', [[apply + 80, { opacity: 0 }], [apply + 250, { opacity: 1 }]]],
+  ['[data-layer^="KPI /"]', [[apply, { borderColor: '#e3e6ef', boxShadow: '0 6px 16px #3f51b500' }], [apply + 350, { borderColor: '#3f51b5', boxShadow: '0 6px 16px #3f51b529' }], [apply + 1250, { borderColor: '#3f51b5', boxShadow: '0 6px 16px #3f51b529' }], [apply + 1700, { borderColor: '#e3e6ef', boxShadow: '0 6px 16px #3f51b500' }]]],
+];
 
 const DESKTOP: Scene[] = [
-  { d: 8200, tracks: [
-    ...['Microsoft Teams', 'Support Portal', 'Chat Widget'].map((n, i): Track => [`[data-layer="Channel / ${n}"]`, [[100 + i * 120, { opacity: 0, transform: 'translateX(-16px)', easing: OUT }], [500 + i * 120, { opacity: 1, transform: 'none' }]]]),
-    ['[data-layer="Composer"]', [[600, { top: '587.97px', height: '49.6px' }], [750, { top: '568px', height: '69.4px' }], [3400, { top: '568px', height: '69.4px' }], [3600, { top: '587.97px', height: '49.6px' }]]],
-    ['[data-layer="Placeholder"]', [[600, { opacity: 1 }], [700, { opacity: 0 }], [3400, { opacity: 0 }], [3600, { opacity: 1 }]]],
-    ['[data-layer="Composer divider"]', [[600, { top: '570.3px' }], [750, { top: '551px' }], [3400, { top: '551px' }], [3600, { top: '570.3px' }]]],
-    ['[data-layer="Typed line 1"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [750, { opacity: 1, width: '0px', easing: 'linear' }], [1750, { opacity: 1, width: '298px' }], [3400, { opacity: 1, width: '298px' }], [3420, { opacity: 0, width: '298px' }]]],
-    ['[data-layer="Typed line 2"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [1750, { opacity: 1, width: '0px', easing: 'linear' }], [2700, { opacity: 1, width: '288px' }], [3400, { opacity: 1, width: '288px' }], [3420, { opacity: 0, width: '288px' }]]],
-    ['[data-layer="Send button"]', [[600, { top: '596.8px', backgroundColor: '#9ca6d9' }], [750, { top: '587px', backgroundColor: '#3f51b5' }], [3150, { top: '587px', backgroundColor: '#3f51b5' }], [3250, { top: '587px', backgroundColor: '#282c81' }], [3400, { top: '587px', backgroundColor: '#3f51b5' }], [3600, { top: '596.8px', backgroundColor: '#9ca6d9' }]]],
-    ['[data-layer="Cursor"]', [[2300, { opacity: 0, transform: 'translate(27px, 32px)', easing: INOUT }], [3000, { opacity: 1, transform: 'translate(0, 0)' }], [3150, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [3250, { opacity: 1, transform: 'translate(0, 0) scale(0.87)' }], [3400, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [3700, { opacity: 0, transform: 'translate(0, 0) scale(1)' }]]],
-    ['[data-layer="Customer bubble"]', show(3450)],
-    dots(4000, 5600),
-    ['[data-layer="Answer bubble"]', show(5600)],
+  // the customer opens the chat, asks a question, and the AI Agent finds the answer in the knowledge base
+  { d: 10600, tracks: [
+    ['[data-layer="Cursor"]', [
+      [100, { opacity: 0, transform: 'translate(-177px, -107px)', easing: INOUT }], [900, { opacity: 1, transform: 'translate(19px, 125px)' }], [1000, { opacity: 1, transform: 'translate(19px, 125px) scale(0.87)' }], [1150, { opacity: 1, transform: 'translate(19px, 125px)' }], [1450, { opacity: 0, transform: 'translate(19px, 125px)' }],
+      [1500, { opacity: 0, transform: 'translate(27px, 32px)' }], [3400, { opacity: 0, transform: 'translate(27px, 32px)', easing: INOUT }], [4100, { opacity: 1, transform: 'translate(0, 0)' }], [4250, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [4350, { opacity: 1, transform: 'translate(0, 0) scale(0.87)' }], [4500, { opacity: 1, transform: 'translate(0, 0) scale(1)' }], [4800, { opacity: 0, transform: 'translate(0, 10px) scale(1)' }],
+    ]],
+    ['[data-layer="Chat widget"]', show(1050, 60, 500)],
+    ['[data-layer="Composer"]', [[1700, { top: '587.97px', height: '49.6px' }], [1850, { top: '568px', height: '69.4px' }], [4500, { top: '568px', height: '69.4px' }], [4700, { top: '587.97px', height: '49.6px' }]]],
+    ['[data-layer="Placeholder"]', [[1700, { opacity: 1 }], [1800, { opacity: 0 }], [4500, { opacity: 0 }], [4700, { opacity: 1 }]]],
+    ['[data-layer="Composer divider"]', [[1700, { top: '570.3px' }], [1850, { top: '551px' }], [4500, { top: '551px' }], [4700, { top: '570.3px' }]]],
+    ['[data-layer="Typed line 1"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [1850, { opacity: 1, width: '0px', easing: 'linear' }], [2850, { opacity: 1, width: '298px' }], [4500, { opacity: 1, width: '298px' }], [4520, { opacity: 0, width: '298px' }]]],
+    ['[data-layer="Typed line 2"]', [[0, { opacity: 1, width: '0px', easing: 'linear' }], [2850, { opacity: 1, width: '0px', easing: 'linear' }], [3800, { opacity: 1, width: '288px' }], [4500, { opacity: 1, width: '288px' }], [4520, { opacity: 0, width: '288px' }]]],
+    ['[data-layer="Send button"]', [[1700, { top: '596.8px', backgroundColor: '#9ca6d9' }], [1850, { top: '587px', backgroundColor: '#3f51b5' }], [4250, { top: '587px', backgroundColor: '#3f51b5' }], [4350, { top: '587px', backgroundColor: '#282c81' }], [4500, { top: '587px', backgroundColor: '#3f51b5' }], [4700, { top: '596.8px', backgroundColor: '#9ca6d9' }]]],
+    ['[data-layer="Customer bubble"]', show(4550)],
+    dots(5100, 7600),
+    ['[data-layer="Knowledge match"]', [[5100, { opacity: 0, transform: 'translateX(-455px)' }], [5450, { opacity: 1, transform: 'translateX(-455px)', easing: INOUT }], [6050, { opacity: 1, transform: 'none' }]]],
+    ['[data-layer="Match label"]', show(6050, 8, 300)],
+    ['[data-layer="Article token"]', [[6200, { opacity: 0, transform: 'translate(-116px, -160px) scale(0.6)', easing: OUT }], [6550, { opacity: 1, transform: 'translate(-116px, -160px)' }], [6750, { opacity: 1, transform: 'translate(-116px, -160px)', easing: INOUT }], [7400, { opacity: 1, transform: 'none' }], [7650, { opacity: 0, transform: 'scale(0.6)' }]]],
+    ['[data-layer="Answer bubble"]', show(7600)],
   ] },
   { d: 4200, tracks: [
     ['[data-layer="Ticket rows"]', [[700, { transform: 'translateY(-77.5px)', easing: OUT }], [1400, { transform: 'none' }]]],
@@ -35,21 +52,34 @@ const DESKTOP: Scene[] = [
     dots(2700, 4000),
     ['[data-layer="Answer bubble"]', show(4000)],
   ] },
-  { d: 4200, count: '[data-layer^="KPI /"]', tracks: [
+  // the agent filters the counts by group, inspects the status chart and completes a task
+  { d: 9500, filterAt: 3600, tracks: [
     ['[data-layer^="KPI /"]', show(0, 8, 350)],
     bar('First Assigned', 300, 900), bar('First Replied', 380, 900), bar('Resolved', 460, 900), bar('Closed', 540, 900),
     ['[data-layer="Donut"]', [[200, { opacity: 0, transform: 'rotate(-40deg) scale(0.92)', easing: OUT }], [1100, { opacity: 1, transform: 'none' }]]],
+    ['[data-layer="Cursor"]', [
+      [1800, { opacity: 0, transform: 'translate(900px, 420px)', easing: INOUT }], [2500, { opacity: 1, transform: 'translate(384px, 102px)' }], [2600, { opacity: 1, transform: 'translate(384px, 102px) scale(0.87)' }], [2750, { opacity: 1, transform: 'translate(384px, 102px)' }], [2950, { opacity: 1, transform: 'translate(384px, 102px)', easing: INOUT }],
+      [3450, { opacity: 1, transform: 'translate(330px, 254px)' }], [3600, { opacity: 1, transform: 'translate(330px, 254px) scale(0.87)' }], [3750, { opacity: 1, transform: 'translate(330px, 254px)' }], [4850, { opacity: 1, transform: 'translate(330px, 254px)', easing: INOUT }],
+      [5650, { opacity: 1, transform: 'translate(776px, 520px)' }], [6550, { opacity: 1, transform: 'translate(776px, 520px)', easing: INOUT }], [7250, { opacity: 1, transform: 'translate(1018px, 338px)' }], [7350, { opacity: 1, transform: 'translate(1018px, 338px) scale(0.87)' }], [7500, { opacity: 1, transform: 'translate(1018px, 338px)' }], [8100, { opacity: 1, transform: 'translate(1018px, 338px)' }], [8500, { opacity: 0, transform: 'translate(1018px, 360px)' }],
+    ]],
+    ...filter(2550, 3300, 3600),
+    ['[data-layer="Chart tooltip"]', [[5500, { opacity: 0, transform: 'translateY(8px)', easing: OUT }], [5800, { opacity: 1, transform: 'none' }], [6550, { opacity: 1, transform: 'none' }], [6750, { opacity: 0, transform: 'none' }]]],
+    ['[data-layer="Donut other"]', [[5500, { opacity: 1 }], [5800, { opacity: 0.35 }], [6550, { opacity: 0.35 }], [6850, { opacity: 1 }]]],
+    ['[data-layer="Donut open"]', [[5500, { filter: 'none' }], [5800, { filter: 'brightness(0.92) saturate(2.3)' }], [6550, { filter: 'brightness(0.92) saturate(2.3)' }], [6850, { filter: 'none' }]]],
+    ['[data-layer="Task check"]', [[7350, { opacity: 0 }], [7500, { opacity: 1 }]]],
+    ['[data-layer="Task text"]', [[7350, { textDecorationColor: 'transparent' }], [7600, { textDecorationColor: '#333d55' }]]],
   ] },
 ];
 
 const MOBILE: Scene[] = [
-  { d: 7550, tracks: [
+  { d: 8250, tracks: [
     ['[data-layer="Composer"] > p', [[850, { opacity: 1 }], [900, { opacity: 0 }], [2550, { opacity: 0 }], [2750, { opacity: 1 }]]],
     ['[data-layer="Typed text"]', [[900, { width: '0px', opacity: 1, easing: 'linear' }], [2400, { width: '222px', opacity: 1 }], [2700, { width: '222px', opacity: 1 }], [2750, { width: '222px', opacity: 0 }]]],
     ['[data-layer="Send"]', [[850, { backgroundColor: '#a9b0d8' }], [950, { backgroundColor: '#3f51b5' }], [2550, { backgroundColor: '#3f51b5', transform: 'none' }], [2650, { backgroundColor: '#282c81', transform: 'scale(0.9)' }], [2750, { backgroundColor: '#a9b0d8', transform: 'none' }]]],
     ['[data-layer="Customer bubble"]', [[2750, { opacity: 0, transform: 'none', easing: OUT }], [3150, { opacity: 1, transform: 'translateY(-18px)' }]]],
-    dots(3150, 4200),
-    ['[data-layer="Answer bubble"]', [[4200, { opacity: 0, transform: 'none', easing: OUT }], [4650, { opacity: 1, transform: 'translateY(-14px)' }]]],
+    dots(3150, 4900),
+    ['[data-layer="Knowledge cue"]', [[3500, { opacity: 0, transform: 'translateX(-10px)', easing: OUT }], [3850, { opacity: 1, transform: 'none' }], [4800, { opacity: 1, transform: 'none' }], [4950, { opacity: 0, transform: 'none' }]]],
+    ['[data-layer="Answer bubble"]', [[4900, { opacity: 0, transform: 'none', easing: OUT }], [5350, { opacity: 1, transform: 'translateY(-14px)' }]]],
   ] },
   { d: 3900, tracks: [
     ['[data-layer="Ticket rows"]', [[1000, { transform: 'translateY(-66px)', easing: OUT }], [1700, { transform: 'none' }]]],
@@ -61,18 +91,25 @@ const MOBILE: Scene[] = [
     dots(1700, 2700),
     ['[data-layer="Answer bubble"]', show(2700, 14)],
   ] },
-  { d: 4300, count: '[data-layer^="KPI /"]', tracks: [
+  { d: 6700, filterAt: 3800, tracks: [
+    ...filter(2500, 3600, 3800),
+    ['[data-layer="Tap"]', [[2100, { opacity: 0, transform: 'translate(246px, 56px) scale(1.3)' }], [2350, { opacity: 1, transform: 'translate(246px, 56px)' }], [2500, { opacity: 1, transform: 'translate(246px, 56px) scale(0.85)' }], [2700, { opacity: 0, transform: 'translate(246px, 56px)' }], [3390, { opacity: 0, transform: 'translate(246px, 56px)' }], [3400, { opacity: 0, transform: 'translate(130px, 209px) scale(1.3)' }], [3650, { opacity: 1, transform: 'translate(130px, 209px)' }], [3800, { opacity: 1, transform: 'translate(130px, 209px) scale(0.85)' }], [4000, { opacity: 0, transform: 'translate(130px, 209px)' }]]],
     bar('First Assigned', 400, 900), bar('First Replied', 440, 900), bar('Resolved', 480, 900), bar('Closed', 520, 900),
   ] },
 ];
 
-/** Counts the KPI numbers up, following the scene clock so it pauses with the scene. */
-function countUp(root: HTMLElement, selector: string, clock: Animation) {
-  const items = $$(selector, root).flatMap((k) => $$('p', k).filter((p) => p.children.length === 0 && /^\d+$/.test((p.dataset.v ??= p.textContent!.trim()))));
+/** Counts the KPI numbers up, then moves them to the filtered values. Follows the scene clock, so it
+    pauses with the scene. */
+function countTickets(root: HTMLElement, filterAt: number, clock: Animation) {
+  const items = $$('[data-filtered]', root).map((el) => {
+    const all = (el.dataset.all ??= el.textContent!.trim()), last = (v: string) => Number(v.match(/\d+$/)![0]);
+    return { el, prefix: all.replace(/\d+$/, ''), all: last(all), filtered: last(el.dataset.filtered!) };
+  });
+  const ease = (from: number, ms: number) => 1 - (1 - Math.min(1, Math.max(0, (Number(clock.currentTime) - from) / ms))) ** 3;
   const tick = () => {
-    const t = Math.min(1, Math.max(0, (Number(clock.currentTime) - 150) / 900)), e = 1 - (1 - t) ** 3;
-    for (const p of items) p.textContent = String(Math.round(Number(p.dataset.v) * e));
-    if (t < 1 && clock.playState !== 'idle') requestAnimationFrame(tick);
+    const up = ease(150, 900), down = ease(filterAt, 350);
+    for (const i of items) i.el.textContent = i.prefix + Math.round(i.all * up + (i.filtered - i.all) * down);
+    if (down < 1 && clock.playState !== 'idle') requestAnimationFrame(tick);
   };
   tick();
 }
@@ -103,8 +140,9 @@ export function initDemo() {
     anims = animate(screens[step], scene.d, scene.tracks);
     clock = fills[step].animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: scene.d, fill: 'both' });
     anims.push(clock);
-    if (finish) { anims.forEach((a) => a.finish()); return; }
-    if (scene.count) countUp(screens[step], scene.count, clock);
+    if (finish) anims.forEach((a) => a.finish());
+    if (scene.filterAt) countTickets(screens[step], scene.filterAt, clock);
+    if (finish) return;
     clock.onfinish = () => go(step + 1);
     sync();
   };

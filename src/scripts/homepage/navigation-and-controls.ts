@@ -87,4 +87,34 @@ function reveal() {
   els.forEach((e) => io.observe(e));
 }
 
-export function initUi() { header(); switches(); blog(); reveal(); }
+/** Opens `[data-video]` links in the lightbox. The player only loads on click. */
+function video() {
+  const box = $<HTMLDialogElement>('[data-video-lightbox]');
+  if (!box) return;
+  const frame = $('[data-video-frame]', box)!;
+  let opener: HTMLElement | undefined;
+  for (const link of $$('[data-video]')) {
+    link.addEventListener('click', (e) => {
+      if ((e as MouseEvent).metaKey || (e as MouseEvent).ctrlKey || (e as MouseEvent).shiftKey) return;
+      e.preventDefault();
+      opener = link;
+      const player = document.createElement('iframe');
+      player.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1&rel=0`;
+      player.title = link.dataset.videoTitle!;
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      box.setAttribute('aria-label', player.title);
+      frame.replaceChildren(player);
+      box.showModal();
+    });
+  }
+  $('[data-video-close]', box)!.addEventListener('click', () => box.close());
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  box.addEventListener('close', () => {
+    frame.replaceChildren();
+    // the menu that held the link has closed by now, so focus goes to its button
+    if (opener?.checkVisibility({ visibilityProperty: true })) opener.focus(); else $('[data-nav-toggle]', opener?.closest<HTMLElement>('[data-nav-item]') ?? document)?.focus();
+  });
+}
+
+export function initUi() { header(); switches(); blog(); reveal(); video(); }
