@@ -159,3 +159,7 @@ the phone menu. The homepage checks assert each size at 1920, 1280 and 390 and e
 
 **Hero title 66px and smaller product demo** (user request): the demo is 1120px wide at 1920 (was 1440) and about 1040px at 1440
 (was 1150). Labels under 16px inside its screens were set larger, so the smallest text is 11px at 1440 (was 10.4px).
+
+**Service loop diagram** (user request): same size as on the current website (360px ring, was 500px) with its 16px labels and 17px
+text; medium weight and the page's heading and text colours instead of bold and grey; the AI gradient in the centre; the inactive
+side at 75% (was 60%). Phone: ring unchanged, card titles 18 and text 16. The animation is unchanged.

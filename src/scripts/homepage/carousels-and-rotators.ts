@@ -109,7 +109,7 @@ function loop() {
     rays.forEach((r) => (r.style.rotate = `${n * 15}deg`));
     aura.forEach((a) => (a.style.scale = n % 2 ? '1.06' : '1'));
     pills.forEach((p) => p.classList.toggle('is-active', p.dataset.layer === `Pill / ${order[i]}`));
-    sides.forEach((s) => (s.style.opacity = s.dataset.layer!.includes('External') === external ? '1' : '0.6'));
+    sides.forEach((s) => (s.style.opacity = s.dataset.layer!.includes('External') === external ? '1' : '0.75'));
     cards.forEach((c) => c.classList.toggle('is-active', c.dataset.layer!.includes('External') === external));
   };
   paint();

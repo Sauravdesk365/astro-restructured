@@ -107,7 +107,8 @@
 
 /* ---------- Workflow platform ---------- */
 .workflow-platform { padding-block: calc(40px + 40 * var(--fluid-unit)) calc(40px + 80 * var(--fluid-unit)); }
-.service-loop { width: min(1400px, 100vw - 48px); position: relative; left: 50%; translate: -50% 0; margin-block: calc(24px + 24 * var(--fluid-unit)) calc(16px + 32 * var(--fluid-unit)); }
+/* 1008px = the current website's diagram size: 360px ring, 16px labels, 17px text */
+.service-loop { width: min(1008px, 100vw - 48px); position: relative; left: 50%; translate: -50% 0; margin-block: calc(24px + 24 * var(--fluid-unit)) calc(16px + 32 * var(--fluid-unit)); }
 .service-loop [data-layer='Rays'], .service-loop [data-layer='Aura'], .service-loop [data-loop-comet] { transition: rotate 0.9s cubic-bezier(0.45, 0, 0.2, 1), scale 0.9s cubic-bezier(0.45, 0, 0.2, 1); }
 .service-loop [data-layer^='Pill /'] { background-image: none !important; background-color: var(--color-brand) !important; transition: scale 0.9s var(--ease-out), filter 0.9s; isolation: isolate; }
 .service-loop [data-layer^='Pill /']::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(100deg, #ff48c9, #9b23ea); opacity: 0; transition: opacity 0.9s ease-out; }

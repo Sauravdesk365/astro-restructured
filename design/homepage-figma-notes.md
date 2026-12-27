@@ -48,6 +48,8 @@ H3 24/30 (22); H4 18/24; Eyebrow, Body L and Body M 18/27 (16); Body S 16/24; La
 By section: Stat 35.2/42 (22); Channel title 20; ITSM title 22, text and link 17; Why title 19; Table 15, heading 14, button and note 12;
 Quote 21/31, name 15.5, role 13.5 (22, 16, 16); Reviewers title 24 (16); Security text 17, note 13; Blog category 13, link 14 (16);
 Navigation 14; Header buttons 15; Menu title 16/19, subtext 12/18; Footer heading 14, links 12 (14), contact 14.
+Service loop: shown at 1008px (artboard 1400 x 0.72, 360px ring), labels 16 Medium, side titles 17 Medium, text and centre 17
+(phone: labels 14, card titles 18, card text 16/24); inactive side at 75%.
 Weights stay as designed. No counterpart on the current site, so chosen to match: banner 16/14/12, capability chips 16, blog cover title 24.
 "AI" in the H1: linear-gradient(121deg, #FF48C9 2.61%, #9B23EA 100.95%).
 Menu icons: 36px tiles (32px in the phone menu), components "Home / Menu icon / …", from "Lighter BG Icons Sets" (10693:251),
