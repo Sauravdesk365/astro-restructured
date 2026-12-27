@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "build:production": "INDEXABLE=1 astro build",
-    "build:preview": "PREVIEW=1 astro build && node scripts/deploy/preview-rebase.mjs /desk365_astro",
+    "build:preview": "PREVIEW=1 astro build && node scripts/deploy/preview-rebase.mjs /astro-restructured",
     "build:cloudfront": "node scripts/deploy/build-cloudfront-function.mjs",
     "preview": "astro preview",
     "astro": "astro",

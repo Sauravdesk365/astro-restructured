@@ -9,10 +9,10 @@ https://www.desk365.io/page-sitemap.xml), built with Astro and no CMS or WordPre
 
 ## Shareable preview
 `.github/workflows/pages.yml` builds a preview and publishes it with GitHub Pages. It runs only
-on the `Sauravdesk365/desk365_astro` mirror, and is currently disabled there (the repository is
-private). Build the same preview locally with `npm run build:preview`.
+on the private `Sauravdesk365/astro-restructured` repository (GitHub Pages on a private repository
+needs a paid GitHub plan, and the published pages are public). Build the same preview locally with `npm run build:preview`.
 
-The preview is the same site with three differences: it is served under `/desk365_astro/`
+The preview is the same site with three differences: it is served under `/astro-restructured/`
 (URLs are rebased by `scripts/deploy/preview-rebase.mjs`), it is `noindex` with a `Disallow: /`
 robots.txt so it never competes with www.desk365.io in search, and analytics/ads/cookie-banner
 tags are left out. Links to the blog go to the live site. Forms don't submit from the preview.
