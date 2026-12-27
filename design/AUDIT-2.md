@@ -117,3 +117,10 @@ purposeful micro-interactions only.
 
 **Fixed during the audit:** overflow at 320px and 1180px, integration cards covering their heading and the closing
 banner clipping its text at 1024px, an uneven last feature card at 1024px.
+
+## Round 5: project restructure (Dec 27)
+
+The finished `Folder-restructure` layout from `../desk365-astro` was merged into this copy, and the
+design layer and homepage were moved onto its conventions: descriptive file, class and image names,
+images under `/images`, homepage CSS through the page's `styles` list. The first-version hero demo and
+service loop, and the previous homepage's markup, were removed (they are in git history).

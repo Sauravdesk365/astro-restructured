@@ -7,7 +7,9 @@ import Header from '../components/header/Header.astro';
 import Footer from '../components/footer/Footer.astro';
 import Partial from '../components/Partial.astro';
 import DesignSystem from '../components/design-system/DesignSystem.astro';
+import { pageStyleIds } from '../lib/design';
 import { pageBody } from '../lib/partials';
+import { pageSeo, preview } from '../lib/seo';
 import { pageStyles } from '../lib/styles';
 
 interface Props {
@@ -16,15 +18,8 @@ interface Props {
   file: string;
 }
 const { page, file } = Astro.props;
-// Shareable preview builds (PREVIEW=1) must not be indexed or send analytics.
-const preview = process.env.PREVIEW === '1';
-// Every build is "noindex, nofollow" until the site goes live: build with INDEXABLE=1 to
-// keep the original Rank Math robots tags (index, follow) for the production cut-over.
-const noindex = preview || process.env.INDEXABLE !== '1';
-const seo = noindex
-  ? { ...page.seo, metas: [{ name: 'robots', content: 'noindex, nofollow' }, ...page.seo.metas.filter((m) => m.name !== 'robots')] }
-  : page.seo;
-const styles = pageStyles(page.styles);
+const seo = pageSeo(page.seo);
+const styles = pageStyles(pageStyleIds(page));
 // Prefetches of images further down the page or in tabs wait until the page has loaded
 // (src/scripts/idle-prefetch.ts), so they never compete with the first render.
 const idlePrefetch = page.hints.filter((h) => /rel="prefetch"/.test(h));

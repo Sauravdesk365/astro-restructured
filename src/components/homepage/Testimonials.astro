@@ -1,0 +1,26 @@
+---
+// Testimonials (12435:5437 / 12560:26166).
+import ScaledArtboard from './ScaledArtboard.astro';
+import Waves from './illustrations/TestimonialWaves.astro';
+const I = '/images/homepage/icons';
+const quotes = [
+	['Truly an outstanding product with a knowledgeable, prompt and courteous staff.', 'Ryan Geiler', 'IT Director, Community Medical Center'],
+	['They really make you feel they are part of your team.', 'Jeroen H', 'Scientist, Sensortechnologies'],
+	['Desk365 has got all the right ingredients that a Helpdesk solution needs under its belt.', 'Jugal Piplani', 'Technical Solutions Manager, Gapcloud'],
+];
+const badges = [['g2-easiest.svg', 'G2 Easiest To Do Business With, Spring 2026'], ['g2-support.svg', 'G2 Best Support, Mid-Market, Spring 2026'], ['g2-performer.svg', 'G2 High Performer, Spring 2026'], ['g2-love.webp', 'G2 Users Love Us']];
+---
+<section class="testimonials" aria-label="What customers say">
+	<ScaledArtboard w={1920} h={480} class="testimonials__waves only-desktop" aria-hidden="true"><Waves /></ScaledArtboard>
+	<div class="testimonials__inner" data-quotes role="group" aria-roledescription="carousel" aria-label="Customer quotes">
+		<div class="crossfade" aria-live="polite">{quotes.map(([q, n, r], i) => <figure class:list={['crossfade__item testimonial', { 'is-on': i === 0 }]} data-quote><blockquote>“{q}”</blockquote><figcaption><strong>{n}</strong><span>{r}</span></figcaption></figure>)}</div>
+		<div class="carousel-dots">{quotes.map(([, n], i) => <button type="button" class:list={['carousel-dots__button', { 'is-active': i === 0 }]} data-dot aria-label={`Show quote from ${n}`} aria-current={i === 0 ? 'true' : undefined}><i></i></button>)}</div>
+	</div>
+	<div class="review-badges">
+		<p>Trusted by industry reviewers</p>
+		<a class="review-badges__row" href="https://www.g2.com/products/desk365/reviews" target="_blank" rel="noopener" aria-label="Read Desk365 reviews on G2 (opens in a new tab)">
+			<img class="review-badges__caption" src={`${I}/capterra.webp`} alt="Capterra rating 4.9" width="139" height="45" loading="lazy" />
+			{badges.map(([s, a]) => <img src={`${I}/${s}`} alt={a} width="74" height="85" loading="lazy" />)}
+		</a>
+	</div>
+</section>

@@ -20,6 +20,8 @@ src/content/pages/<section>/<page>/      one folder per page, all of its files t
 src/content/partials/popups/<name>.html  menus, mobile menu, language switcher, video popups
 src/content/partials/sections/<name>.html  reusable sections (testimonials, logos, CTAs…)
 src/components/<component>/              Astro component + its markup/.css (header, footer, seo…)
+src/components/homepage/                 the homepage's sections, illustrations and demo screens; its CSS
+                                         is in src/styles/homepage/, listed in home.json
 src/styles/                              shared CSS: base/, global/ (design tokens, utilities),
                                          fonts/, icons/, framework/, partials/, shared/
 public/images/<year>/<month>/<file>      every image (favicons in public/images/favicons/)

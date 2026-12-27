@@ -1,14 +1,15 @@
 // Design QA screenshots: node scripts/design/shoot.mjs <baseUrl> <outDir> <slug,slug|all> [widths]
 // Full-page captures cut into viewport-tall segments so each one can be reviewed at full resolution.
 import { chromium } from 'playwright';
-import { mkdir, readdir } from 'node:fs/promises';
+import { pageSlugs } from '../lib/pages.mjs';
+import { mkdir } from 'node:fs/promises';
 import { PNG } from 'pngjs';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 
 const [base, out, which = 'home', widthArg = '1440,820,390'] = process.argv.slice(2);
 const widths = widthArg.split(',').map(Number);
 const slugs = which === 'all'
-  ? (await readdir('src/content/pages')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
+  ? pageSlugs()
   : which.split(',');
 const BLOCK = /googletagmanager|google-analytics|googleadservices|doubleclick|cookieyes|clarity\.ms|facebook|linkedin|hotjar|zoho|tally\.so|youtube/;
 

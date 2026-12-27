@@ -1,0 +1,69 @@
+---
+// Homepage (Figma "Homepage 2026 – Desktop 1920" / "– Mobile 390"). Replaces the Elementor
+// markup for "/" only; keeps the page's SEO data, analytics, consent and ad-tracking runtime.
+import type { CollectionEntry } from 'astro:content';
+import Analytics from '../components/analytics/Analytics.astro';
+import SeoHead from '../components/seo/SeoHead.astro';
+import Favicons from '../components/seo/Favicons.astro';
+import AnnouncementBanner from '../components/homepage/AnnouncementBanner.astro';
+import Header from '../components/homepage/Header.astro';
+import Hero from '../components/homepage/Hero.astro';
+import CustomerLogosAndMetrics from '../components/homepage/CustomerLogosAndMetrics.astro';
+import WorkflowPlatform from '../components/homepage/WorkflowPlatform.astro';
+import SupportChannels from '../components/homepage/SupportChannels.astro';
+import AiFeatures from '../components/homepage/AiFeatures.astro';
+import MicrosoftIntegrations from '../components/homepage/MicrosoftIntegrations.astro';
+import AssetAndChangeManagement from '../components/homepage/AssetAndChangeManagement.astro';
+import FeatureOverview from '../components/homepage/FeatureOverview.astro';
+import CompetitorComparison from '../components/homepage/CompetitorComparison.astro';
+import TechStackIntegrations from '../components/homepage/TechStackIntegrations.astro';
+import Testimonials from '../components/homepage/Testimonials.astro';
+import WhyChooseDesk365 from '../components/homepage/WhyChooseDesk365.astro';
+import SecurityCompliance from '../components/homepage/SecurityCompliance.astro';
+import FeaturedBlogPosts from '../components/homepage/FeaturedBlogPosts.astro';
+import ClosingCta from '../components/homepage/ClosingCta.astro';
+import Footer from '../components/homepage/Footer.astro';
+import { pageStyleIds } from '../lib/design';
+import { pageSeo, preview } from '../lib/seo';
+import { pageStyles } from '../lib/styles';
+
+interface Props { page: CollectionEntry<'pages'>['data'] }
+const { page } = Astro.props;
+const seo = pageSeo(page.seo);
+// The homepage's stylesheets (src/styles/homepage), in the order listed in home.json.
+const styles = pageStyles(pageStyleIds(page));
+---
+<!doctype html>
+<html lang={seo.lang} dir={seo.dir} prefix="og: https://ogp.me/ns#">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<Analytics />
+		<SeoHead seo={seo} schema={page.schema} />
+		<Fragment set:html={page.hints.join('\n')} />
+		<link rel="preload" href="/fonts/google/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2" as="font" type="font/woff2" crossorigin />
+		{styles.map(({ href }) => <link rel="stylesheet" href={href} media="all" />)}
+		<Favicons />
+		<Fragment set:html={page.headScripts.join('\n')} />
+		<script is:inline>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('d-motion');</script>
+	</head>
+	<body class={page.bodyClass}>
+		{!preview && !import.meta.env.DEV && (
+			<>
+				<!-- Google Tag Manager (noscript) -->
+				<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5THKF8Z" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+				<!-- End Google Tag Manager (noscript) -->
+			</>
+		)}
+		<a class="homepage-skip-link" href="#main">Skip to content</a>
+		<AnnouncementBanner />
+		<Header />
+		<main id="main">
+			<Hero /><CustomerLogosAndMetrics /><WorkflowPlatform /><SupportChannels /><AiFeatures /><MicrosoftIntegrations /><AssetAndChangeManagement /><FeatureOverview /><CompetitorComparison /><TechStackIntegrations /><Testimonials /><WhyChooseDesk365 /><SecurityCompliance /><FeaturedBlogPosts /><ClosingCta />
+		</main>
+		<Footer />
+		<script>
+			import '../scripts/homepage/index';
+		</script>
+	</body>
+</html>

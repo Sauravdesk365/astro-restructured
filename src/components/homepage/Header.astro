@@ -1,0 +1,90 @@
+---
+// Header (Figma 12430:3569 desktop, 12559:24881 mobile). Dropdown contents are the site's
+// existing mega-menu entries (src/data/homepage-navigation.ts). Desktop: hover/focus/click panels.
+// Mobile (< 1080px): hamburger opens a full-height drawer with accordions.
+import { nav, languages, links } from '../../data/homepage-navigation';
+const A = '/images/homepage/header';
+---
+<header class="homepage-header" data-header>
+	<div class="homepage-header__bar homepage-container">
+		<a class="homepage-header__logo" href="/" aria-label="Desk365 home">
+			<img src={`${A}/logo.svg`} alt="Desk365" width="225" height="51" />
+		</a>
+		<nav class="homepage-nav" aria-label="Main">
+			<ul class="homepage-nav__list">
+				{nav.map((m, i) => (
+					<li class="homepage-nav__item" data-nav-item>
+						{m.href ? (
+							<a class="homepage-nav__link" href={m.href}>{m.label}</a>
+						) : (
+							<>
+								<button type="button" class="homepage-nav__link" aria-expanded="false" aria-controls={`homepage-menu-${i}`} data-nav-toggle>
+									{m.label}<span class="homepage-nav__chevron" aria-hidden="true"></span>
+								</button>
+								<div class:list={['homepage-menu', `homepage-menu--${m.groups!.length > 1 ? 'columns' : (m.groups![0].items.length > 6 ? 'grid' : 'list')}`]} id={`homepage-menu-${i}`} data-nav-panel>
+									{m.groups!.map((g) => (
+										<div class="homepage-menu__group">
+											{g.title && <p class="homepage-menu__title">{g.title}</p>}
+											<ul class="homepage-menu__items">
+												{g.items.map((it) => (
+													<li><a class="homepage-menu__link" href={it.href}><span class="homepage-menu__label">{it.label}</span>{it.desc && <span class="homepage-menu__description">{it.desc}</span>}</a></li>
+												))}
+											</ul>
+											{g.more && <a class="homepage-button homepage-button--link homepage-button--small homepage-menu__more" href={g.more.href}>{g.more.label}<span class="homepage-arrow" aria-hidden="true"></span></a>}
+										</div>
+									))}
+								</div>
+							</>
+						)}
+					</li>
+				))}
+			</ul>
+		</nav>
+		<div class="homepage-header__actions">
+			<a class="homepage-icon-button" href={links.login} aria-label="Log in to Desk365"><img src={`${A}/person.svg`} alt="" width="24" height="24" /></a>
+			<div class="homepage-language" data-nav-item>
+				<button type="button" class="homepage-icon-button" aria-label="Language" aria-expanded="false" aria-controls="homepage-language-menu" data-nav-toggle><img src={`${A}/language.svg`} alt="" width="24" height="24" /></button>
+				<div class="homepage-menu homepage-menu--language" id="homepage-language-menu" data-nav-panel>
+					<ul class="homepage-menu__items">
+						{languages.map(([name, href], i) => <li><a class="homepage-menu__lang" href={href} lang={['en','de','es','pt','es','pt-BR','fr','it','nl','pl','sv','ja','ko','zh'][i]} aria-current={i === 0 ? 'page' : undefined}>{name}</a></li>)}
+					</ul>
+				</div>
+			</div>
+			<a class="homepage-button homepage-button--small homepage-button--secondary" href={links.demo}>Book a demo</a>
+			<a class="homepage-button homepage-button--small" href={links.trial}>Free trial</a>
+		</div>
+		<button type="button" class="homepage-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="homepage-drawer" data-drawer-toggle>
+			<span></span><span></span><span></span>
+		</button>
+	</div>
+
+	<div class="homepage-drawer" id="homepage-drawer" data-drawer hidden>
+		<nav class="homepage-drawer__nav" aria-label="Main (mobile)">
+			{nav.map((m) => m.href ? (
+				<a class="homepage-drawer__link" href={m.href}>{m.label}</a>
+			) : (
+				<details class="homepage-drawer__group">
+					<summary class="homepage-drawer__link">{m.label}<span class="homepage-nav__chevron" aria-hidden="true"></span></summary>
+					{m.groups!.map((g) => (
+						<div class="homepage-drawer__submenu">
+							{g.title && <p class="homepage-menu__title">{g.title}</p>}
+							{g.items.map((it) => <a class="homepage-drawer__item" href={it.href}>{it.label}</a>)}
+							{g.more && <a class="homepage-drawer__item homepage-drawer__item--more" href={g.more.href}>{g.more.label}</a>}
+						</div>
+					))}
+				</details>
+			))}
+			<details class="homepage-drawer__group">
+				<summary class="homepage-drawer__link">Language<span class="homepage-nav__chevron" aria-hidden="true"></span></summary>
+				<div class="homepage-drawer__submenu homepage-drawer__submenu--languages">
+					{languages.map(([name, href]) => <a class="homepage-drawer__item" href={href}>{name}</a>)}
+				</div>
+			</details>
+			<a class="homepage-drawer__link" href={links.login}>Log in</a>
+		</nav>
+		<div class="homepage-drawer__actions">
+			<a class="homepage-button" href={links.trial}>Start your free trial</a>
+			<a class="homepage-button homepage-button--secondary" href={links.demo}>Book a demo</a>
+		</div>
+	</div>
+</header>

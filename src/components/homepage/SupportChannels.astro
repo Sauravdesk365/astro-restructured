@@ -1,0 +1,58 @@
+---
+// Channels (12431:4056 / 12559:25308). Desktop: list + product window + new-ticket card.
+// Mobile: "Channels to one inbox" – customer message, channel tabs, unified inbox.
+import ScaledArtboard from './ScaledArtboard.astro';
+import ChTeams from './illustrations/TeamsChannel.astro'; import ChEmail from './illustrations/EmailChannel.astro'; import ChPortal from './illustrations/PortalChannel.astro'; import ChWidget from './illustrations/WidgetChannel.astro'; import ChForm from './illustrations/WebFormChannel.astro';
+import CardTeams from './illustrations/TeamsTicketNotification.astro'; import CardEmail from './illustrations/EmailTicketNotification.astro'; import CardPortal from './illustrations/PortalTicketNotification.astro'; import CardWidget from './illustrations/WidgetTicketNotification.astro'; import CardForm from './illustrations/WebFormTicketNotification.astro';
+import MTeams from './illustrations/MobileTeamsChannel.astro'; import MEmail from './illustrations/MobileEmailChannel.astro'; import MPortal from './illustrations/MobilePortalChannel.astro'; import MWidget from './illustrations/MobileWidgetChannel.astro'; import MForm from './illustrations/MobileWebFormChannel.astro';
+import MInbox from './illustrations/MobileUnifiedInbox.astro';
+const I = '/images/homepage/icons';
+const channels = [
+	{ n: 'Microsoft Teams', s: 'Teams', d: 'Your customers can create tickets, receive notifications, check on statuses and respond back to your agents, all without leaving Teams.', icon: 'channel-teams.webp', micon: 'channel-teams.webp', W: ChTeams, C: CardTeams, M: MTeams, send: null },
+	{ n: 'Email', s: 'Email', d: 'Customer emails get converted into tickets. Agent responses are sent via email and are also visible on your customer support portal.', icon: 'channel-email.svg', micon: 'mobile-channel-email.svg', W: ChEmail, C: CardEmail, M: MEmail, send: ['Send', 128, 84] },
+	{ n: 'Support Portal', s: 'Portal', d: 'Provide your customers with a web portal where they can create and manage tickets and view solution articles from your Knowledge Base.', icon: 'channel-portal.svg', micon: 'mobile-channel-portal.svg', W: ChPortal, C: CardPortal, M: MPortal, send: ['Create Ticket', 126, 128] },
+	{ n: 'Web Widget', s: 'Widget', d: 'Web widget that can be easily configured to fit into your website or web product. A powerful way for your customers to send in-context information while creating tickets.', icon: 'channel-widget.svg', micon: 'mobile-channel-widget.svg', W: ChWidget, C: CardWidget, M: MWidget, send: ['Send', 126, 84] },
+	{ n: 'Web Form', s: 'Form', d: 'Prefer an iframe form to a web widget? No worries, we got you covered with a configurable web form that you can add to your website.', icon: 'channel-form.svg', micon: 'mobile-channel-form.svg', W: ChForm, C: CardForm, M: MForm, send: ['Send', 120, 84] },
+];
+---
+<section class="support-channels" aria-labelledby="channels-title">
+	<div class="homepage-container">
+		<div class="homepage-section-heading" data-reveal>
+			<h2 class="homepage-heading-2" id="channels-title">Meet your customers where they already are</h2>
+			<p class="homepage-body-medium section-subtitle">From Microsoft Teams to email to a branded support portal – every channel feeds into one unified inbox. No channel-switching, no missed tickets.</p>
+		</div>
+		<div class="channel-showcase only-desktop" data-channels>
+			<div class="channel-showcase__list">
+				{channels.map((c, i) => (
+					<div class:list={['channel-showcase__item', { 'is-active': i === 0 }]} data-channel>
+						<h3 class="channel-showcase__heading"><button type="button" class="channel-showcase__button" data-channel-btn aria-expanded={i === 0 ? 'true' : 'false'}><span class="channel-showcase__tile"><img src={`${I}/${c.icon}`} alt="" width="24" height="24" /></span>{c.n}</button></h3>
+						<div class="channel-showcase__more"><p class="homepage-body-small">{c.d}</p></div>
+						<span class="channel-showcase__progress" aria-hidden="true"><i></i></span>
+					</div>
+				))}
+			</div>
+			<ScaledArtboard w={992} h={660} class="channel-showcase__stage" aria-hidden="true">
+				{channels.map((c, i) => (
+					<div class:list={['channel-showcase__scene', { 'is-active': i === 0 }]} data-channel-scene>
+						<div class="channel-showcase__window"><c.W /></div>
+						<div class="channel-showcase__card"><c.C /></div>
+					</div>
+				))}
+			</ScaledArtboard>
+		</div>
+		<div class="mobile-channels only-mobile" data-mobile-channels>
+			<ScaledArtboard w={342} h={176} class="mobile-channels__top" aria-hidden="true">{channels.map((c, i) => <div class:list={['mobile-channels__message', { 'is-on': i === 0 }]} data-mobile-channel-message><c.M />{c.send && <span class="mobile-channels__send" style={`top:${c.send[1]}px;width:${c.send[2]}px`}>{c.send[0]}</span>}</div>)}</ScaledArtboard>
+			<div class="mobile-channels__tabs">
+				<span class="mobile-channels__pointer mobile-channels__pointer--down" aria-hidden="true"></span>
+				{channels.map((c, i) => (
+					<button type="button" class:list={['mobile-channels__tab', { 'is-active': i === 0 }]} data-mobile-channel-tab aria-label={c.n} aria-pressed={i === 0 ? 'true' : 'false'}>
+						<span class="mobile-channels__tile"><img src={`${I}/${c.micon}`} alt="" width="26" height="26" /></span><span class="mobile-channels__title">{c.s}</span><span class="mobile-channels__track"><i></i></span>
+					</button>
+				))}
+				<span class="mobile-channels__pointer mobile-channels__pointer--up" aria-hidden="true"></span>
+			</div>
+			<ScaledArtboard w={342} h={208} class="mobile-channels__inbox" aria-hidden="true"><MInbox /></ScaledArtboard>
+			<div class="crossfade mobile-channels__description">{channels.map((c, i) => <p class:list={['crossfade__item homepage-body-small', { 'is-on': i === 0 }]} data-mobile-channel-description><strong>{c.n}.</strong> {c.d}</p>)}</div>
+		</div>
+	</div>
+</section>

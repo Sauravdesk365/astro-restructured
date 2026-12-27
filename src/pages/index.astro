@@ -1,9 +1,9 @@
 ---
-// "/" has its own route so the 2026 homepage CSS and the site-wide layout CSS never load together
-// (Astro bundles CSS per route).
+// "/" has its own layout: the homepage is built from components (src/components/homepage) instead of
+// page-builder markup. Its SEO data and stylesheet list are in src/content/pages/home/home.json.
 import { getEntry } from 'astro:content';
-import Home2026 from '../layouts/Home2026.astro';
+import HomepageLayout from '../layouts/HomepageLayout.astro';
 const entry = await getEntry('pages', 'home');
 if (!entry) throw new Error('Content entry "home" is missing');
 ---
-<Home2026 page={entry.data} />
+<HomepageLayout page={entry.data} />

@@ -5,10 +5,11 @@
 // Run it against the baseline build (scripts/design/serve.mjs _baseline/dist 4400): the
 // classification must see the original styles, not the enhanced ones.
 import { chromium } from 'playwright';
-import { readdir, writeFile, mkdir } from 'node:fs/promises';
+import { pageSlugs } from '../lib/pages.mjs';
+import { writeFile, mkdir } from 'node:fs/promises';
 
 const BASE = process.argv[2] ?? 'http://localhost:4400';
-const slugs = (await readdir('src/content/pages')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
+const slugs = pageSlugs();
 const BLOCK = /googletagmanager|google-analytics|googleadservices|doubleclick|cookieyes|clarity\.ms|zoho|tally\.so|youtube|snitcher|factors\.ai|apollo\.io|g2\.com|licdn|bing\.com|reddit|facebook/;
 
 function classify() {

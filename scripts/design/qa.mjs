@@ -4,12 +4,13 @@
 // page height, focusable-control and image-alt counts. Writes _audit/qa-report.json, which
 // scripts/design/tracker.mjs turns into the per-page verification columns.
 import { chromium } from 'playwright';
-import { readdir, writeFile } from 'node:fs/promises';
+import { pageSlugs } from '../lib/pages.mjs';
+import { writeFile } from 'node:fs/promises';
 
 const [ENH = 'http://localhost:4322', BASE = 'http://localhost:4400', ...only] = process.argv.slice(2);
 const WIDTHS = { desktop: 1440, laptop: 1280, tablet: 820, mobile: 390 };
 const BLOCK = /googletagmanager|google-analytics|googleadservices|doubleclick|cookieyes|clarity\.ms|zoho|tally\.so|youtube|snitcher|factors\.ai|apollo\.io|g2\.com|licdn|bing\.com|reddit|facebook|openai\.com/;
-const slugs = only.length ? only : (await readdir('src/content/pages')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
+const slugs = only.length ? only : pageSlugs();
 const pathOf = (slug) => (slug === 'home' ? '/' : `/${slug.replaceAll('__', '/')}/`);
 
 function measure() {

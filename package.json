@@ -15,6 +15,7 @@
     "assets:unused": "node scripts/assets/unused-assets.mjs",
     "assets:optimize-images": "node scripts/assets/optimize-images.mjs",
     "verify:functional": "node scripts/verify/functional-check.mjs",
+    "verify:homepage": "node scripts/verify/homepage-check.mjs",
     "verify:seo": "node scripts/verify/seo-check.mjs",
     "verify:slashes": "node scripts/verify/trailing-slash-audit.mjs",
     "verify:regression": "node scripts/verify/regression-compare.mjs",

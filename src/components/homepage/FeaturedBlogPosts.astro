@@ -1,0 +1,31 @@
+---
+// Featured blog posts (12443:6680 / 12560:26284).
+const I = '/images/homepage/icons';
+const posts = [
+	{ c: 'indigo', ct: 'Zendesk Alternatives', k: 'Blog · Helpdesk', t: 'Thinking of Moving Away from Zendesk? 8 Alternatives to Consider', d: 'Discover the best Zendesk alternatives and competitors to consider for 2026.', h: '/blog/zendesk-alternatives/' },
+	{ c: 'gradient', ct: 'Microsoft Teams Ticketing System', k: 'Blog · Microsoft Teams', t: 'Microsoft Teams Ticketing System: The Complete Setup Guide (2026)', d: 'Learn how to turn Microsoft Teams into a fully functional ticketing system.', h: '/blog/microsoft-teams-ticketing-system/' },
+	{ c: 'soft', ct: '', k: 'Case study', t: 'How Concurrent used Desk365 to streamline operations', d: 'Concurrent stays organized, efficient, and accountable by using Desk365.', h: '/customers/concurrent/' },
+	{ c: 'purple', ct: 'Desk365 2026 Roundup', k: 'Blog · Product Updates', t: 'Desk365 2026 Roundup: Everything We Shipped This Year', d: 'As 2026 comes to a close, a look back at everything new in Desk365.', h: '/blog/desk365-2026-roundup/' },
+	{ c: 'indigo', ct: 'HR and Finance Tickets for Banks', k: 'Blog · Help Desk', t: 'Managing HR and Finance Tickets for Bank Employees', d: 'Why a ticketing system is essential for HR and finance teams, especially at banks.', h: '/blog/managing-hr-finance-tickets-for-bank-employees/' },
+	{ c: 'gradient', ct: 'Product Updates December 2026', k: 'Blog · Product Updates', t: 'Desk365 Product Updates – December 2026', d: 'A ticket that lands with an agent who’s finished the day sits untouched until morning.', h: '/blog/desk365-product-updates-december-2026/' },
+];
+---
+<section class="featured-blog" aria-labelledby="blog-title">
+	<div class="homepage-container featured-blog__head"><h2 class="homepage-heading-2" id="blog-title">Featured blog posts</h2><a class="homepage-button homepage-button--link only-desktop" href="/blog/" aria-label="Read more blog posts">Read more<span class="homepage-arrow" aria-hidden="true"></span></a></div>
+	<div class="blog-carousel" data-blog role="group" aria-roledescription="carousel" aria-label="Featured blog posts">
+		<div class="blog-carousel__view" data-blog-view tabindex="0" aria-label="Blog posts, scrollable">
+			<ul class="blog-carousel__track">
+				{posts.map((p) => (
+					<li class="blog-post" data-blog-post><a href={p.h}>
+						<span class={`blog-post__cover blog-post__cover--${p.c}`}><span class="blog-post__mark" aria-hidden="true"></span>{p.ct ? <span class="blog-post__cover-title" aria-hidden="true">{p.ct}</span> : <img src={`${I}/concurrent.webp`} alt="Concurrent" width="245" height="87" loading="lazy" />}</span>
+						<span class="blog-post__category">{p.k}</span><h3 class="homepage-heading-4">{p.t}</h3><span class="blog-post__description homepage-body-small">{p.d}</span><span class="blog-post__more">Read more</span>
+					</a></li>
+				))}
+			</ul>
+		</div>
+		<button type="button" class="blog-carousel__arrow blog-carousel__arrow--previous" data-blog-prev aria-label="Previous posts" disabled><i aria-hidden="true"></i></button>
+		<div class="carousel-dots carousel-dots--blog" data-blog-dots></div>
+		<button type="button" class="blog-carousel__arrow blog-carousel__arrow--next" data-blog-next aria-label="Next posts"><i aria-hidden="true"></i></button>
+	</div>
+	<div class="centered-action only-mobile"><a class="homepage-button homepage-button--link" href="/blog/" aria-label="Read more blog posts">Read more<span class="homepage-arrow" aria-hidden="true"></span></a></div>
+</section>

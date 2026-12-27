@@ -15,7 +15,7 @@ const DIST = path.join(ROOT, 'dist');
 const urls = fs.readFileSync(path.join(ROOT, '_reference/urls.txt'), 'utf8').trim().split('\n');
 const slugOf = (p) => (p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '__'));
 const only = process.argv.slice(2);
-// Intentional differences from the design layer (e.g. the home hero image replaced by HeroDemo),
+// Intentional differences from the design layer (e.g. the redesigned homepage),
 // each with a reason; only the listed values are excused.
 const accepted = fs.existsSync(path.join(ROOT, 'design/seo-accepted.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'design/seo-accepted.json'), 'utf8')) : {};
 
@@ -99,7 +99,7 @@ for (const url of urls) {
   if (norm(a('title').text()) !== norm(b('title').text())) problems.title = [a('title').text(), b('title').text()];
   const ma = metas(a);
   const mb = metas(b);
-  // Pre-launch builds are deliberately "noindex, nofollow" (see PageLayout.astro); robots
+  // Pre-launch builds are deliberately "noindex, nofollow" (see src/lib/seo.ts); robots
   // parity with the live site is checked on an INDEXABLE=1 build.
   if (mb.robots?.join() === 'noindex, nofollow') delete ma.robots, delete mb.robots;
   for (const k of new Set([...Object.keys(ma), ...Object.keys(mb)])) {

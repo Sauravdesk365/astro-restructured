@@ -1,0 +1,43 @@
+---
+// Footer (12436:5371 desktop, 12560:26649 mobile). One DOM; the mobile frame reorders the same
+// groups with CSS grid and adds the compliance seals, HIPAA card and G2 badges.
+import { footer, type FooterGroup } from '../../data/homepage-footer';
+import FtSeals from './illustrations/FooterComplianceSeals.astro';
+const I = '/images/homepage/icons';
+const cols: (keyof typeof footer)[][] = [['features'], ['microsoft', 'teams'], ['industries'], ['company', 'alternatives'], ['resources', 'customers']];
+const G: Record<string, FooterGroup> = footer;
+const badges = [['g2-easiest.svg', 'G2 Easiest To Do Business With, Spring 2026'], ['g2-support.svg', 'G2 Best Support, Mid-Market, Spring 2026'], ['g2-performer.svg', 'G2 High Performer, Spring 2026'], ['g2-love.webp', 'G2 Users Love Us']];
+---
+<footer class="homepage-footer">
+	<div class="homepage-footer__columns">
+		<div class="homepage-footer__brand">
+			<a class="homepage-footer__logo" href="/" aria-label="Desk365 home"><img src="/images/homepage/footer/logo-white.svg" alt="Desk365" width="225" height="51" loading="lazy" /></a>
+			<ul>
+				<li><a href="mailto:info@desk365.io">info@desk365.io</a></li>
+				<li><a href="https://www.linkedin.com/company/desk365/" target="_blank" rel="noopener">LinkedIn</a></li>
+				<li><a href="https://www.youtube.com/@desk365/" target="_blank" rel="noopener">YouTube</a></li>
+				<li><a href="https://twitter.com/Desk365Official/" target="_blank" rel="noopener">X</a></li>
+			</ul>
+		</div>
+		{cols.map((c) => <div class="homepage-footer__column">{c.map((k) => (
+			<div class:list={['homepage-footer__group', `homepage-footer__group--${k}`, { 'homepage-footer__group--inline': G[k].inline }]}>
+				<h2 class="homepage-footer__heading">{G[k].title}</h2>
+				<ul>{G[k].items.map(([l, h]) => <li><a href={h}>{l}</a></li>)}</ul>
+			</div>
+		))}</div>)}
+	</div>
+	<div class="homepage-footer__trust only-mobile">
+		<a class="homepage-footer__seals" href="/security/" aria-label="SOC 2 Type 2 and GDPR: read about Desk365 security"><FtSeals /></a>
+		<a class="homepage-footer__hipaa" href="/security/"><img src={`${I}/shield.svg`} alt="" width="24" height="24" loading="lazy" /><span><strong>HIPAA-ready</strong><span>BAA on qualifying Premium Plan annual contracts</span></span><img src={`${I}/arrow-light.svg`} alt="" width="20" height="20" loading="lazy" /></a>
+		<a class="homepage-footer__review-badges" href="https://www.g2.com/products/desk365/reviews" target="_blank" rel="noopener" aria-label="Read Desk365 reviews on G2 (opens in a new tab)">{badges.map(([s, a]) => <img src={`${I}/${s}`} alt={a} width="72" height="83" loading="lazy" />)}</a>
+	</div>
+	<div class="homepage-footer__legal">
+		<p>© 2026 Kani Technologies Inc. All rights reserved</p>
+		<ul>
+			<li><a class="cky-banner-element" href="javascript:void(0);">Do Not Sell or Share My Personal Information</a></li>
+			<li><a href="/security/">Security</a></li>
+			<li><a href="/privacy-policy/">Privacy Policy</a></li>
+			<li><a href="/terms-of-service/">Terms of Service</a></li>
+		</ul>
+	</div>
+</footer>

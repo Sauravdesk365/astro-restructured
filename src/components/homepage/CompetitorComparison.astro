@@ -1,0 +1,30 @@
+---
+// Comparison (12435:5237 / 12560:25909). One table: three columns on desktop, Freshdesk/Zendesk switch on mobile.
+import { links } from '../../data/homepage-navigation';
+const Y = true, N = false;
+const rows: [string, true | string, boolean | string, boolean | string][] = [
+	['Omni-channel ticketing', Y, Y, Y], ['Microsoft Teams native integration', Y, 'Add-on', '3rd party only'], ['AI Agent (no-code)', Y, 'Higher plans only', 'Add-on, costly'], ['AI Copilot for agents', Y, 'Add-on', 'Add-on'],
+	['IT Asset Management', Y, 'Separate product (Freshservice)', N], ['Change Management', Y, 'Separate product (Freshservice)', N], ['Knowledge base', Y, Y, Y], ['SLA Management', Y, 'Pro plans and above', 'Pro plans and above'],
+	['Setup time', 'Minutes', 'Hours to days', 'Days to weeks'], ['Dedicated support', 'Real humans, fast', 'Varies by plan', 'Varies by plan'], ['Most popular plan', '$22/agent/month', '$55/agent/month', '$115/agent/month'],
+];
+---
+<section class="comparison homepage-container" aria-labelledby="cmp-title">
+	<div class="homepage-section-heading" data-reveal>
+		<h2 class="homepage-heading-2" id="cmp-title">The cleaner alternative to Freshdesk &amp; Zendesk</h2>
+		<p class="homepage-body-medium section-subtitle section-subtitle--narrow">Get more features for less, and move from your existing tool to Desk365 with smooth data migration.</p>
+	</div>
+	<div class="comparison__box" data-comparison data-vs="0">
+		<div class="segmented-control only-mobile" role="group" aria-label="Compare Desk365 with">{['vs Freshdesk', 'vs Zendesk'].map((t, i) => <button type="button" class:list={['segmented-control__button', { 'is-active': i === 0 }]} data-comparison-button aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}</div>
+		<div class="comparison__wrap" data-reveal>
+			<table class="comparison__table">
+				<thead><tr><td></td><th scope="col">Desk365</th><th scope="col" class="comparison-column-freshdesk">Freshdesk</th><th scope="col" class="comparison-column-zendesk">Zendesk</th></tr></thead>
+				<tbody>
+					{rows.map(([l, ...cells]) => (
+						<tr><th scope="row">{l}</th>{cells.map((c, i) => <td class:list={[{ 'comparison-column-freshdesk': i === 1, 'comparison-column-zendesk': i === 2 }]}>{typeof c === 'string' ? c.split(/(?<=\/)/).map((p, j) => <>{j > 0 && <wbr />}{p}</>) : <span class:list={['comparison-mark', { 'comparison-mark--missing': !c }]}><i aria-hidden="true"></i><span class="sr-only">{c ? 'Included' : 'Not available'}</span></span>}</td>)}</tr>
+					))}
+				</tbody>
+			</table>
+			<div class="comparison__action"><a class="homepage-button" href={links.trial}>Start your free trial</a><p>No credit card required</p></div>
+		</div>
+	</div>
+</section>

@@ -1,9 +1,6 @@
 ---
-// Design layer: tokens, global refinements and component styles. Rendered at the
-// end of <head> so it follows every Elementor/theme stylesheet in the cascade.
-import '../../styles/design-system/tokens.css';
-import '../../styles/design-system/enhance.css';
-import '../../styles/design-system/components.css';
+// Motion switch of the design layer (src/styles/design-system, src/scripts/motion.ts). The layer's
+// stylesheets are the last ones in every page's bundle: see designStyles in src/lib/design.ts.
 ---
 <script is:inline>
 	// Motion is opt-in per visitor: set before first paint so revealed content never flashes.

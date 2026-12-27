@@ -1,0 +1,68 @@
+---
+// Hero (Figma 12430:3619 desktop, 12559:24902 mobile) with the four-step product demo.
+import ScaledArtboard from './ScaledArtboard.astro';
+import ScreenChat from './demo-screens/AiChatScreen.astro';
+import ScreenTicket from './demo-screens/TicketListScreen.astro';
+import ScreenAssist from './demo-screens/AiReplyScreen.astro';
+import ScreenDash from './demo-screens/DashboardScreen.astro';
+import MobileChat from './demo-screens/MobileAiChatScreen.astro';
+import MobileTickets from './demo-screens/MobileTicketListScreen.astro';
+import MobileAssist from './demo-screens/MobileAiReplyScreen.astro';
+import MobileDash from './demo-screens/MobileDashboardScreen.astro';
+import { links } from '../../data/homepage-navigation';
+const words = ['for customer service', 'for IT admins', 'for Microsoft Teams', 'for MSPs', 'for teams of all sizes'];
+const steps = [
+	{ label: 'AI Agent chat', desc: 'A customer asks the AI Agent about a password reset and gets an instant answer with a help article.' },
+	{ label: 'New ticket', desc: 'A new ticket arrives in the shared ticket list.' },
+	{ label: 'AI-assisted reply', desc: 'An agent asks the AI panel for help and gets a suggested reply.' },
+	{ label: 'Dashboard', desc: 'The dashboard shows ticket counts, average times and tickets by status.' },
+];
+---
+<section class="hero" aria-labelledby="hero-title">
+	<div class="hero__panel">
+		<div class="hero__copy">
+			<p class="hero__eyebrow">One platform for customer support and IT</p>
+			<h1 class="homepage-heading-1 hero__title" id="hero-title">
+				<span class="hero__line-one"><span class="homepage-highlight-ai">AI</span>-powered helpdesk</span>
+				<span class="hero__rotator" data-rotator data-words={JSON.stringify(words)}><span class="hero__word is-in">{words[0]}</span></span>
+			</h1>
+			<p class="hero__subtitle homepage-body-large">Tickets, assets, Microsoft Teams, and AI agents all in a single workspace. Built for teams who’ve outgrown basic ticketing but don’t need the complexity of Zendesk or ServiceNow.</p>
+			<div class="hero__actions">
+				<a class="homepage-button" href={links.trial}>Start your free trial</a>
+				<a class="homepage-button homepage-button--link" href={links.demo}>Book a demo<span class="homepage-arrow" aria-hidden="true"></span></a>
+			</div>
+			<p class="hero__note">21 days free. No credit card required.</p>
+		</div>
+
+		<div class="product-demo" data-demo role="group" aria-label="Interactive product demo">
+			<div class="product-demo__stage product-demo__stage--desktop" data-demo-stage="desktop" aria-hidden="true">
+				<ScaledArtboard w={1440} h={810}>
+					<div class="product-demo__screen is-on" data-screen><ScreenChat /></div>
+					<div class="product-demo__screen" data-screen><ScreenTicket /></div>
+					<div class="product-demo__screen" data-screen><ScreenAssist /></div>
+					<div class="product-demo__screen" data-screen><ScreenDash /></div>
+				</ScaledArtboard>
+			</div>
+			<div class="product-demo__stage product-demo__stage--mobile" data-demo-stage="mobile" aria-hidden="true">
+				<ScaledArtboard w={342} h={452}>
+					<div class="product-demo__screen is-on" data-screen><MobileChat /></div>
+					<div class="product-demo__screen" data-screen><MobileTickets /></div>
+					<div class="product-demo__screen" data-screen><MobileAssist /></div>
+					<div class="product-demo__screen" data-screen><MobileDash /></div>
+				</ScaledArtboard>
+			</div>
+			<div class="product-demo__controls">
+				<div class="product-demo__tabs">
+					{steps.map((s, i) => (
+						<button type="button" class:list={['product-demo__tab', { 'is-active': i === 0 }]} data-demo-tab aria-pressed={i === 0 ? 'true' : 'false'}>
+							<span class="product-demo__name"><span class="product-demo__number">{i + 1}</span><span class="product-demo__label">{s.label}</span></span>
+							<span class="sr-only">{s.desc}</span>
+							<span class="product-demo__track"><i data-demo-fill></i></span>
+						</button>
+					))}
+				</div>
+				<button type="button" class="product-demo__pause" data-demo-pause aria-label="Pause the demo"><span aria-hidden="true"></span></button>
+			</div>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,6 @@
+---
+// Scales a fixed-size Figma artboard to its container width with CSS only (no layout shift, no JS).
+interface Props { w: number; h: number; class?: string; [k: string]: unknown }
+const { w, h, class: cls, ...rest } = Astro.props;
+---
+<div class:list={['scaled-artboard', cls]} style={`--w:${w};--h:${h}`} {...rest}><div class="scaled-artboard__inner"><slot /></div></div>

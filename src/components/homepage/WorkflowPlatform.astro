@@ -1,0 +1,22 @@
+---
+// Workflow platform (12442:6696 / 12559:25161): animated service loop and capability pills.
+import ScaledArtboard from './ScaledArtboard.astro';
+import Loop from './illustrations/ServiceLoop.astro';
+import MLoop from './illustrations/MobileServiceLoop.astro';
+const I = '/images/homepage/icons';
+const caps = [['ITSM', 'itsm', '/it-help-desk/'], ['Microsoft Teams Integration', 'teams', '/microsoft-teams-integration/'], ['Knowledge Base', 'knowledge-base', '/knowledge-base/'], ['Contact Management', 'contacts', '/contact-management/'], ['Security', 'security', '/security/'], ['Asset Management', 'assets', '/asset-management/'], ['Compliance', 'compliance', '/helpdesk-security/']];
+---
+<section class="workflow-platform homepage-container" aria-labelledby="platform-title">
+	<div class="homepage-section-heading" data-reveal>
+		<h2 class="homepage-heading-2" id="platform-title">Complete workflow platform that <br class="only-desktop" />all teams of your business can use</h2>
+		<p class="homepage-body-medium section-subtitle">Desk365 brings everything Support, IT, HR, Finance, Ops and other teams need into one reliable platform so you can move faster without juggling tools.</p>
+	</div>
+	<div class="service-loop" data-loop data-state="0" role="img" aria-label="The Desk365 service loop: customer support, employee support, workflows and ticketing are unified with AI. Internal service: service your employees and automate business workflows across teams. External service: support customers and external stakeholders.">
+		<ScaledArtboard w={1400} h={690} class="only-desktop" aria-hidden="true"><Loop /></ScaledArtboard>
+		<ScaledArtboard w={342} h={528} class="only-mobile" aria-hidden="true"><MLoop /></ScaledArtboard>
+	</div>
+	<div class="capability-strip">
+		<ul class="capability-list">{caps.map(([t, i, h]) => <li><a class="capability" href={h}><img src={`${I}/capability-${i}.svg`} alt="" width="32" height="32" loading="lazy" />{t}</a></li>)}</ul>
+		<ul class="capability-list capability-list--duplicate" aria-hidden="true">{caps.map(([t, i]) => <li><span class="capability"><img src={`${I}/capability-${i}.svg`} alt="" width="32" height="32" loading="lazy" />{t}</span></li>)}</ul>
+	</div>
+</section>

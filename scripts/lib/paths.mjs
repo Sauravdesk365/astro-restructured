@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 export const ROOT = path.resolve(import.meta.dirname, '../..');
-export const VISUAL_DIR = process.env.VISUAL_DIR || path.join(os.homedir(), 'Library/Caches/desk365-astro/visual');
+export const VISUAL_DIR = process.env.VISUAL_DIR || path.join(os.homedir(), 'Library/Caches/desk365-astro-enhanced/visual');
 export const VISUAL_REPORT = path.join(ROOT, '_reference/visual-report.json');
 
 // Files referenced by pages but missing on the live site too (recorded by the asset

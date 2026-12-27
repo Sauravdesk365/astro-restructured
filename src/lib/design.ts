@@ -2,6 +2,14 @@
 // as imported; these run when a page is rendered.
 import components from '../data/design-components.json';
 
+/** Stylesheets of the design layer. They load after a page's own stylesheets, which they refine. */
+const designStyles = ['styles/design-system/tokens', 'styles/design-system/enhance', 'styles/design-system/components'];
+
+/** Every stylesheet a page loads, in cascade order. The homepage has its own design, without the layer. */
+export function pageStyleIds(page: { path: string; styles: string[] }): string[] {
+  return page.path === '/' ? page.styles : [...page.styles, ...designStyles];
+}
+
 const byId: Record<string, string[]> = components.byId;
 const byClass: Record<string, string[]> = components.byClass;
 
@@ -39,43 +47,4 @@ export function refineMarkup(html: string): string {
   return html
     .replace(/(<span class="elementor-button-text">)([^<]+)(<\/span>)/g, (_, open: string, text: string, close: string) => open + sentenceCase(text) + close)
     .replace(/(<a\b[^>]*class="[^"]*(?:button|btn|buy__now)[^"]*"[^>]*>)([^<]+)(<\/a>)/g, (_, open: string, text: string, close: string) => open + sentenceCase(text) + close);
-}
-
-// Page markup replaced by server-rendered components (PageLayout renders each component in
-// place of its match). `dropHints` removes <head> preloads for what was replaced.
-export type EmbedKey = 'hero-demo' | 'loop-full' | 'loop-compact' | 'loop-chips';
-const EMBEDS: Record<string, { key: EmbedKey; pattern: RegExp; dropHints?: RegExp }[]> = {
-  home: [
-    // Hero: the dashboard screenshot becomes the interactive HeroDemo.
-    { key: 'hero-demo', pattern: /<!-- Preload the hero image -->\s*<img\b[^>]*home-page-hero[^>]*>/, dropHints: /home-page-hero/ },
-    // "Unify the service loop with AI": the flattened illustration becomes the animated ServiceLoop
-    // (desktop/tablet diagram, and the phone layout's ring and feature list).
-    { key: 'loop-full', pattern: /<img\b[^>]*Frame-21802-1-scaled-1\.png[^>]*>/ },
-    { key: 'loop-compact', pattern: /<img\b[^>]*Group-20840\.png[^>]*>/ },
-    { key: 'loop-chips', pattern: /<img\b[^>]*Frame-21596\.png[^>]*>/ },
-  ],
-};
-
-export type BodyPart = { html: string } | { embed: EmbedKey };
-
-/** Page markup split around its embed points, in document order. */
-export function splitEmbeds(slug: string, html: string): BodyPart[] {
-  const parts: BodyPart[] = [];
-  const found = (EMBEDS[slug] ?? [])
-    .map((e) => ({ e, m: html.match(e.pattern) }))
-    .filter((x): x is { e: (typeof EMBEDS)[string][number]; m: RegExpMatchArray } => !!x.m && x.m.index !== undefined)
-    .sort((a, b) => a.m.index! - b.m.index!);
-  let at = 0;
-  for (const { e, m } of found) {
-    parts.push({ html: html.slice(at, m.index) }, { embed: e.key });
-    at = m.index! + m[0].length;
-  }
-  parts.push({ html: html.slice(at) });
-  return parts;
-}
-
-/** Head hints minus the preloads of content an embed replaced. */
-export function embedHints(slug: string, hints: string[]): string[] {
-  const drops = (EMBEDS[slug] ?? []).map((e) => e.dropHints).filter((d): d is RegExp => !!d);
-  return hints.filter((h) => !drops.some((d) => d.test(h)));
 }

@@ -34,6 +34,7 @@ src/
     404.astro                   404 page (dist/404.html)
     css/[bundle].css.ts         stylesheet bundles: shared chunk + page remainder (src/lib/styles.ts)
     page-sitemap.xml.ts, sitemap_index.xml.ts
+  layouts/HomepageLayout.astro  the homepage: components in components/homepage (see design/README.md)
   layouts/PageLayout.astro      <html>/<head> shell: SEO, stylesheet, header, body, footer, popups
   components/
     header/                     Header.astro + header.html (markup) + header.css

@@ -1,7 +1,7 @@
 # Desk365 website → Astro migration
 
 > **This folder is the design-enhancement copy** (`desk365-astro-enhanced`, branch
-> `design-enhancement`; git pushes are disabled). The original project is `../desk365-astro`.
+> `Folder-restructure`; git pushes are disabled; `design-enhancement` is the state before the restructure). The original project is `../desk365-astro`.
 > Design layer docs: `design/README.md`; tracker: `design/design-progress.json` → `DESIGN-PROGRESS.md`.
 > Design classes come from `scripts/design/classify-components.mjs`, which must run against the
 > frozen original build in `_baseline/dist` (served on :4400).
@@ -37,6 +37,8 @@ src/content/partials/{popups,sections} shared markup, placed with <!--@partial:s
 src/components/{header,footer}/        Header/Footer components: .astro + markup .html + .css
 src/styles/                            all other CSS (base, global, fonts, icons, framework, pages, partials)
 src/lib/styles.ts                      concatenates a page's stylesheets, in order, into 2 files under /css/
+src/components/homepage/                the homepage (Figma design), with HomepageLayout.astro; see design/README.md
+src/components/design-system/          design layer for all other pages: styles/design-system/, lib/design.ts
 src/styles/shared/, global/utilities.css  repeated inline CSS, as shared files and classes
 public/images/                         every image (WebP where smaller), public/fonts/ fonts
 ```

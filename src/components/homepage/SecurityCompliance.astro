@@ -1,0 +1,19 @@
+---
+// Security (12589:30635 / 12560:26254).
+import ScaledArtboard from './ScaledArtboard.astro';
+import Compliance from './illustrations/ComplianceOrbit.astro'; import MSeals from './illustrations/MobileComplianceSeals.astro';
+---
+<section class="security" aria-labelledby="sec-title">
+	<div class="homepage-container security__inner">
+		<div class="security__copy" data-reveal>
+			<h2 class="homepage-heading-2" id="sec-title">Security, Safety and Compliance</h2>
+			<p class="homepage-body-medium">Keeping your data secure is our top priority. We follow stringent policies and controls that meet leading industry standards, with data centers in both the US and EU.</p>
+			<p class="homepage-body-small only-desktop">HIPAA-ready controls on the Premium Plan. BAA on qualifying annual contracts.</p>
+		</div>
+		<a class="security__artwork" href="/security/" aria-label="SOC 2 Type 2, GDPR compliant and HIPAA ready: read about Desk365 security">
+			<ScaledArtboard w={836} h={520} class="only-desktop" aria-hidden="true"><Compliance /></ScaledArtboard>
+			<div class="only-mobile security__seals" aria-hidden="true"><MSeals /></div>
+		</a>
+		<p class="homepage-caption only-mobile security__note">HIPAA-ready controls on the Premium Plan. BAA on qualifying annual contracts.</p>
+	</div>
+</section>

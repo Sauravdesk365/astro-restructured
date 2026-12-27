@@ -1,0 +1,35 @@
+---
+// AI carousel (12432:4885 / 12559:25378).
+import ScaledArtboard from './ScaledArtboard.astro';
+import AiAgent from './illustrations/AiAgentChat.astro'; import AiTeams from './illustrations/AiAgentInTeams.astro'; import AiSummary from './illustrations/AiTicketSummary.astro'; import AiKb from './illustrations/AiKnowledgeBaseArticle.astro';
+import MA from './illustrations/MobileAiAgentChat.astro'; import MT from './illustrations/MobileAiAgentInTeams.astro'; import MS from './illustrations/MobileAiTicketSummary.astro'; import MK from './illustrations/MobileAiKnowledgeBaseArticle.astro';
+const slides = [
+	{ t: 'AI Agent', d: 'Build, train, and deploy multiple AI Agents that answer simple, repetitive questions on your website, support portal, and Microsoft Teams.', l: 'Learn about AI Agent', h: '/ai-agent/', A: AiAgent, M: MA },
+	{ t: 'AI Agent in Microsoft Teams', d: 'Give employees instant answers inside Teams. The AI Agent uses your organization’s knowledge and creates support tickets for review.', l: 'Learn about the Teams AI Agent', h: '/microsoft-teams-ai-agent/', A: AiTeams, M: MT },
+	{ t: 'AI Copilot: Summarize Ticket', d: 'Get clear, concise ticket summaries without having to read through lengthy threads.', l: 'Learn about AI Copilot', h: '/ai-agent/', A: AiSummary, M: MS },
+	{ t: 'AI Copilot: Generate KB Article', d: 'Create comprehensive knowledge base articles based on ticket details.', l: 'Learn about AI Copilot', h: '/ai-agent/', A: AiKb, M: MK },
+];
+---
+<section class="ai-features" aria-labelledby="ai-title">
+	<div class="homepage-container"><div class="homepage-section-heading" data-reveal>
+		<h2 class="homepage-heading-2" id="ai-title">Less busywork. More human support.</h2>
+		<p class="homepage-body-medium section-subtitle">Desk365’s AI works in the background to reduce workload and steps in to automate repetitive tasks, so agents can do what they do best: be human.</p>
+	</div></div>
+	<div class="ai-carousel" data-ai-carousel role="group" aria-roledescription="carousel" aria-label="Desk365 AI features">
+		<div class="ai-carousel__stage only-desktop" aria-hidden="true">
+			{slides.map((s, i) => <div class="ai-carousel__slide" data-ai-slide data-pos={i === 0 ? '0' : i === 1 ? '1' : i === 3 ? '-1' : '2'}><ScaledArtboard w={1000} h={640}><s.A /></ScaledArtboard></div>)}
+		</div>
+		<div class="ai-carousel__mobile only-mobile" aria-hidden="true"><ScaledArtboard w={342} h={457}>{slides.map((s, i) => <div class:list={['ai-carousel__mobile-slide', { 'is-on': i === 0 }]} data-ai-mobile-slide><s.M /></div>)}</ScaledArtboard></div>
+		<div class="ai-carousel__footer">
+			<div class="crossfade ai-carousel__captions" aria-live="polite">
+				{slides.map((s, i) => (
+					<div class:list={['crossfade__item', { 'is-on': i === 0 }]} data-ai-caption>
+						<h3 class="homepage-heading-3">{s.t}</h3><p class="homepage-body-small">{s.d}</p>
+						<a class="homepage-button homepage-button--link" href={s.h}>{s.l}<span class="homepage-arrow" aria-hidden="true"></span></a>
+					</div>
+				))}
+			</div>
+			<div class="carousel-dots">{slides.map((s, i) => <button type="button" class:list={['carousel-dots__button', { 'is-active': i === 0 }]} data-dot aria-label={`Show ${s.t}`} aria-current={i === 0 ? 'true' : undefined}><i></i></button>)}</div>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,29 @@
+---
+// Features (12435:5163 / 12560:25857): card grid on desktop, chip picker on mobile.
+const I = '/images/homepage/icons';
+const f = [
+	['Unified Inbox', 'Every ticket from every channel in one shared inbox. Filter, assign, and collaborate without switching tabs.', 'inbox', '/features/'],
+	['SLAs', 'Define SLAs by ticket type, priority, or customer segment. Get alerts before breaches happen, not after.', 'slas', '/sla-management/'],
+	['Knowledge Base', 'Publish solution articles internally or publicly. AI Copilot can generate drafts from resolved tickets.', 'knowledge-base', '/knowledge-base/'],
+	['Ticket Notifications', 'Get notified on Teams and email about tickets you should not miss, with push alerts for every ticketing action.', 'notifications', '/helpdesk-notifications/'],
+	['Canned Responses', 'Create a library of canned responses to make it easy to respond to routine requests quickly.', 'canned', '/features/'],
+	['Automations', 'Trigger automations on ticket creation, updates, or time-based events. Route tickets without manual effort.', 'automations', '/automated-help-desk/'],
+	['Round Robin Assignment', 'Distribute tickets across agents automatically. Balance workloads and keep response times consistent.', 'roundrobin', '/round-robin-ticket-assignment/'],
+	['Reports and Analytics', 'Track resolution times, agent performance, ticket volume, and SLA compliance, with Power BI integration.', 'reports', '/helpdesk-reporting-analytics/'],
+	['Multi-Department Access', 'Configure departments with separate queues, email addresses, and permission levels, all from one account.', 'departments', '/features/'],
+];
+const order = [0, 3, 2, 4, 1, 6, 5, 7, 8]; // chip order in the mobile frame
+---
+<section class="feature-overview" aria-labelledby="features-title">
+	<div class="homepage-container">
+		<h2 class="homepage-heading-2 feature-overview__title" id="features-title" data-reveal>Everything you’d expect. <br class="only-desktop" />Plus what others charge extra for.</h2>
+		<ul class="feature-overview__grid only-desktop">
+			{f.map(([t, d, i, h], k) => <li data-reveal style={`--rd:${(k % 3) * 0.08}s`}><a class="feature-card" href={h}><span class="feature-card__tile"><img src={`${I}/feature-${i}.svg`} alt="" width="32" height="32" loading="lazy" /></span><h3 class="homepage-heading-4">{t}</h3><p class="homepage-body-small">{d}</p></a></li>)}
+		</ul>
+		<div class="feature-tabs only-mobile" data-switch>
+			<div class="feature-tabs__row" role="group" aria-label="Features">{order.map((k, i) => <button type="button" class:list={['feature-tab', { 'is-active': i === 0 }]} data-switch-btn aria-pressed={i === 0 ? 'true' : 'false'}><i style={`--m:url('${I}/feature-${f[k][2]}.svg')`} aria-hidden="true"></i>{f[k][0]}</button>)}</div>
+			<div class="feature-tabs__card"><div class="crossfade">{order.map((k, i) => <div class:list={['crossfade__item', { 'is-on': i === 0 }]} data-switch-pane><h3 class="homepage-heading-4">{f[k][0]}</h3><p>{f[k][1]}</p></div>)}</div></div>
+		</div>
+		<div class="centered-action"><a class="homepage-button homepage-button--secondary feature-overview__all" href="/features/">Explore all features</a></div>
+	</div>
+</section>

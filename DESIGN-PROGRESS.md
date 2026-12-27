@@ -54,7 +54,8 @@ Last verification run: 2026-12-27T13:32:19.203Z
 | E-15 | Space reserved for linked lazy images (no late growth) | enhance.css | I-15 |
 | E-16 | Centred hero: heading, intro and CTA centred above a full-width (max 1240px) interactive product screen; phones and tablets get the chat widget at a legible size | src/styles/hero-demo.css (scoped with :has([data-hero-demo])) | I-17 |
 | E-17 | ServiceLoop: the illustration rebuilt from its Figma layers (10571:6525; phone crop per 11265:455) with purposeful motion: ring draws clockwise, dots/connectors/pills arrive as it passes them, direction ring turns slowly, centre glow breathes; pill and chip hover states; paused offscreen; static under reduced motion | src/components/ServiceLoop.astro, src/styles/service-loop.css, public/assets/hero-demo/loop | I-18 |
-| E-18 | Homepage 2026: the English homepage rebuilt from the Figma frames 'Homepage 2026 – Desktop 1920' and 'Mobile 390', including banner, header, mega menus, mobile drawer, four-step demo, all sections and footer | src/pages/index.astro, src/layouts/Home2026.astro, src/components/home26/, src/styles/home26/, src/scripts/home26/, src/data/home26-*.ts, public/assets/home26/ |  |
+| E-18 | Homepage 2026: the English homepage rebuilt from the Figma frames 'Homepage 2026 – Desktop 1920' and 'Mobile 390', including banner, header, mega menus, mobile drawer, four-step demo, all sections and footer | src/pages/index.astro, src/layouts/HomepageLayout.astro, src/components/homepage/, src/styles/homepage/, src/scripts/homepage/, src/data/homepage-*.ts, public/images/homepage/ |  |
+| E-19 | Project restructure adopted: page folders by site section, purpose-named partials and styles, two CSS bundles per page, one image root; homepage and design layer renamed to the project conventions | whole project |  |
 
 ## Outstanding issues
 
@@ -64,10 +65,8 @@ Last verification run: 2026-12-27T13:32:19.203Z
 - **O-05** — Pre-existing: CookieYes rejects non-production hosts (console error on localhost); unchanged.
 - **O-06** — HeroDemo and ServiceLoop are English-only; the 12 localised home pages keep the original screenshot and illustration images.
 - **O-07** — Ticket list screen: the Figma frame (526:283) uses an older light sidebar; the demo uses the newer dark "Final Nav bar" (5714:4278, also on the dashboard) on every screen for consistency. Swap back if the light sidebar is preferred.
-- **O-08** — Figma asset URLs used to download /public/assets/hero-demo expire after 7 days; the files are now local. Re-export from the Figma file if the designs change.
 - **O-09** — Blog links on the 2026 homepage taken from Figma are unverified: /blog/desk365-2026-roundup/ and /blog/managing-hr-finance-tickets-for-bank-employees/ appear nowhere else in the site. Confirm the posts are published before launch.
 - **O-10** — The 2026 header and footer are on the English homepage only. The other pages and the translated homepages keep the previous design.
-- **O-11** — HeroDemo and ServiceLoop (round 3) are no longer rendered on any page; their code, CSS and public/assets/hero-demo (920 KB) can be removed once the 2026 homepage is approved.
 
 ## Pages
 
